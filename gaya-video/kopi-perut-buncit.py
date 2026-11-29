@@ -89,11 +89,13 @@ INTRO, T_ROW0, STEP = 2.8, 3.6, 1.5
 LIST_END = T_ROW0 + 4 * STEP + 3.8; TOTAL = LIST_END + 4.2
 PH = PHOTO.convert("RGBA")
 yy2 = np.linspace(0, 1, H)[:, None]
-TOPG = Image.fromarray(np.dstack([np.zeros((H, W, 3), np.uint8), (np.clip(1 - yy2 / 0.42, 0, 1) ** 1.5 * 150).astype(np.uint8).repeat(W, 1)[..., None]]), "RGBA")
-HOOK = Image.new("RGBA", (W, 420), (0, 0, 0, 0))
-shadow_text(HOOK, (CXH := (W - 60) / 2, 80), "Kopi kegemaran awak", F(PF, 66), WHITE)
-shadow_text(HOOK, (CXH, 200), "buat perut buncit?", F(BLK, 92), (255, 214, 120))
-shadow_text(HOOK, (CXH, 320), "Jom semak!", F(GV, 110), (255, 160, 190))
+TOPG = Image.fromarray(np.dstack([np.zeros((H, W, 3), np.uint8), (np.clip(1 - yy2 / 0.55, 0, 1) ** 1.2 * 175).astype(np.uint8).repeat(W, 1)[..., None]]), "RGBA")
+HOOK = Image.new("RGBA", (W, 820), (0, 0, 0, 0))
+CXH = (W - 60) / 2
+shadow_text(HOOK, (CXH, 90), "Kopi kegemaran awak", F(PF, 92), WHITE)
+shadow_text(HOOK, (CXH, 270), "BUAT PERUT", F(BLK, 150), WHITE, stroke=2)
+shadow_text(HOOK, (CXH, 450), "BUNCIT?", F(BLK, 200), (255, 214, 120), stroke=2)
+shadow_text(HOOK, (CXH, 660), "Jom semak!", F(GV, 160), (255, 160, 190))
 def kb(t, z0, z1, dur):
     z = z0 + (z1 - z0) * min(t / dur, 1); cw, ch = int(W / z), int(H / z); x0 = (W - cw) // 2; y0 = int((H - ch) * 0.55)
     return PH.crop((x0, y0, x0 + cw, y0 + ch)).resize((W, H), Image.BILINEAR)
@@ -104,7 +106,7 @@ for n in range(int(TOTAL * FPS)):
     t = n / FPS
     if t < INTRO + 0.5:                         # hook on the coach photo
         img = kb(t, 1.0, 1.06, INTRO); img.alpha_composite(TOPG)
-        p = ease((t - 0.2) / 0.5); paste(img, HOOK, 0, 170 + 30 * (1 - p), p * ease((INTRO - t) / 0.35))
+        p = ease((t - 0.2) / 0.5); paste(img, HOOK, 0, 110 + 30 * (1 - p), p * ease((INTRO - t) / 0.35))
         if t > INTRO: img = Image.blend(img, BG, ease((t - INTRO) / 0.5))
     elif t < LIST_END + 0.5:
         img = BG.copy(); tt = t - INTRO
