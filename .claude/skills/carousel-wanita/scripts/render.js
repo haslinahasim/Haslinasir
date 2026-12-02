@@ -122,6 +122,15 @@ b{font-weight:600}
 .divider{width:120px;height:2px;background:${t.accent};opacity:.6;margin:34px 0}
 .center .divider{margin:34px auto}
 
+/* photo cover */
+.photo{position:absolute;inset:0;background-size:cover;z-index:1}
+.photo-fade{position:absolute;inset:0;z-index:2;background:
+  linear-gradient(180deg,${t.bg1}F5 0%,${t.bg1}D0 10%,${t.bg1}00 22%,${t.bg1}00 46%,${t.bg1}E6 64%,${t.bg1} 76%,${t.bg2} 100%)}
+.area-photo{position:absolute;left:100px;right:100px;bottom:150px;z-index:4;display:flex;flex-direction:column}
+.area-photo .title{font-size:84px}
+.area-photo .kicker{margin-bottom:24px;background:${t.bg1}}
+.area-photo .subtitle{margin-top:20px;font-size:32px}
+
 /* point slide */
 .num{font-family:'Playfair';font-style:italic;font-size:200px;line-height:.9;color:${t.accent};opacity:.9}
 .ptitle{font-family:'Playfair';font-weight:700;font-size:76px;line-height:1.15;margin-top:14px}
@@ -152,6 +161,12 @@ b{font-weight:600}
 `;
 }
 
+// resolve an image path (relative to the content JSON) to a file:// URL
+function imgUrl(p, cfg) {
+  if (/^(https?|file|data):/.test(p)) return p;
+  return 'file://' + path.resolve(cfg._dir || '.', p);
+}
+
 // darken a #rrggbb colour a little for gradients
 function shade(hex, amt = -28) {
   const n = parseInt(hex.slice(1), 16);
@@ -180,6 +195,15 @@ function chrome(i, total, handle, label, cfgAvatar = 'H') {
 function slideBody(s, cfg) {
   switch (s.type) {
     case 'cover':
+      if (s.image) return `
+      <div class="photo" style="background-image:url('${imgUrl(s.image, cfg)}');background-position:${s.imagePosition || '50% 25%'}"></div>
+      <div class="photo-fade"></div>
+      <div class="area-photo center">
+        ${s.kicker ? `<div class="kicker">${rich(s.kicker)}</div>` : ''}
+        ${s.script ? `<div class="script">${rich(s.script)}</div>` : ''}
+        <div class="title" data-fit="330">${rich(s.title)}</div>
+        ${s.subtitle ? `<div class="subtitle">${rich(s.subtitle)}</div>` : ''}
+      </div>`;
       return `
       <div class="arch"></div>
       <span class="spark" style="left:150px;top:300px">✦</span>
@@ -276,6 +300,7 @@ async function main() {
   if (!cfg.handle.startsWith('@')) cfg.handle = '@' + cfg.handle;
   cfg.label = cfg.label || 'Coach Haslina';
   cfg.cta = cfg.cta || 'kurus';
+  cfg._dir = path.dirname(path.resolve(input));
   const t = THEMES[cfg.theme] || THEMES.blush;
 
   const slides = [...(cfg.slides || [])];

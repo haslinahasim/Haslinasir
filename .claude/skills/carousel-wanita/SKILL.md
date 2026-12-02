@@ -65,6 +65,8 @@ tentang masalah dan topik wanita. Setiap slide:
 | `avatar` | Huruf dalam bulatan avatar. Default "H". |
 | `theme` | `blush`, `mauve`, `nude`, `lavender`, `peach`, `sage`, `plum`. |
 | `cta` | `kurus` atau `coaching` — teks slide akhir. |
+| `cover.image` | Gambar latar penuh untuk cover (path relatif kepada fail JSON). Jika user hantar gambar, salin ke folder JSON dan guna di sini. |
+| `cover.imagePosition` | CSS background-position, default `50% 25%` (naikkan/turunkan % kedua supaya muka tak terlindung teks). |
 | `list.numbered` | `false` untuk tanda ✓ ganti nombor. |
 | `cta` slide | Boleh override: `variant`, `lead`, `script`, `title`, `sub`, `button` (HTML, guna `<b>`), `note`. |
 
