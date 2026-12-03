@@ -60,7 +60,7 @@ _d.rounded_rectangle([90, 4, W - 150, 86], 18, fill=(0, 0, 0, 170))
 _d.text((CX + 30 - 30, 26), "Produk ini tidak bertujuan untuk mendiagnosis, merawat,", font=F(XB, 24), fill=(235, 235, 240), anchor="mm")
 _d.text((CX + 30 - 30, 60), "menyembuh atau mencegah sebarang penyakit.", font=F(XB, 24), fill=(235, 235, 240), anchor="mm")
 END = [(txt("Nak dapatkan produk", F(PF, 76), WHITE), 520, 0.0), (txt("Herbalife ORIGINAL?", F(BLK, 96), GOLD), 650, 0.3),
-       (txt("Boleh hubungi saya", F(GV, 130), PINK, True), 800, 0.6), (pill("DM “CANTIK”", 440), 950, 0.9), (DISC, 1500, 1.0)]
+       (txt("Boleh hubungi saya", F(GV, 130), PINK, True), 800, 0.6), (pill("DM “PRODUK”", 480), 950, 0.9), (DISC, 1500, 1.0)]
 TAG = tag()
 
 yy = np.linspace(0, 1, H)[:, None]
