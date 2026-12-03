@@ -1,0 +1,47 @@
+{
+  "handle": "@coach_haslina.nasir",
+  "theme": "blush",
+  "cta": "kurus",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "Khas untuk wanita",
+      "title": "5 Sebab Berat Badan *Susah Turun* Lepas Umur 30",
+      "subtitle": "No. 3 ramai wanita tak perasan…"
+    },
+    {
+      "type": "point",
+      "number": 1,
+      "title": "Kurang *tidur* berkualiti",
+      "body": "Tidur kurang 6 jam naikkan hormon lapar (ghrelin) — sebab tu awak asyik teringin makanan manis keesokan harinya."
+    },
+    {
+      "type": "point",
+      "number": 2,
+      "title": "Makan terlalu *sedikit*",
+      "body": "Skip makan buat badan masuk 'mode jimat tenaga'. Metabolisma jadi perlahan, lemak lebih susah dibakar."
+    },
+    {
+      "type": "point",
+      "number": 3,
+      "title": "Stres & hormon *kortisol*",
+      "body": "Stres berpanjangan simpan lemak di bahagian perut. Bukan salah awak — ini respon semula jadi badan wanita."
+    },
+    {
+      "type": "list",
+      "kicker": "Mula hari ini",
+      "title": "Langkah *kecil*, hasil besar",
+      "items": [
+        "Tidur sebelum jam 11 malam",
+        "Sarapan tinggi protein setiap pagi",
+        "Minum 2–3 liter air sehari",
+        "Jalan kaki 20 minit selepas makan"
+      ]
+    },
+    {
+      "type": "quote",
+      "text": "Badan awak bukan *musuh*. Dia cuma perlukan cara yang betul.",
+      "by": "Coach Haslina"
+    }
+  ]
+}
