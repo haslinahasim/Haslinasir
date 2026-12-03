@@ -51,10 +51,10 @@ def badge():
     d.rounded_rectangle([CX - 300 + 30, 15, CX + 300 + 30, 155], 70, fill=(30, 120, 60), outline=GOLD, width=5)
     d.text((CX + 30, 70), "100% ORIGINAL", font=F(XB, 64), fill=WHITE, anchor="mm")
     d.text((CX + 30, 125), "terus dari HQ", font=F(PFI, 40), fill=GOLD, anchor="mm"); return im
-LABELS = [(6.0, 11.0, label("Herbalife HQ Kuala Lumpur"), 1400), (11.5, 16.9, label("Stok produk dah sampai!"), 1400), (17.6, 19.6, label("Siap untuk pelanggan!"), 1400)]
+LABELS = [(6.0, 11.0, label("Herbalife HQ Kuala Lumpur"), 1400), (11.5, 16.9, label("Stok produk dah sampai!"), 1400), (17.6, 19.9, label("Siap untuk pelanggan!"), 1400), (20.7, 23.4, label("Angkut balik, jom hantar!"), 380)]
 GAG_END = 16.9
 GAG = [(12.3, badge(), 420)]
-END_AT = 19.8
+END_AT = 23.6
 DISC = Image.new("RGBA", (W, 90), (0, 0, 0, 0)); _d = ImageDraw.Draw(DISC)
 _d.rounded_rectangle([90, 4, W - 150, 86], 18, fill=(0, 0, 0, 170))
 _d.text((CX + 30 - 30, 26), "Produk ini tidak bertujuan untuk mendiagnosis, merawat,", font=F(XB, 24), fill=(235, 235, 240), anchor="mm")

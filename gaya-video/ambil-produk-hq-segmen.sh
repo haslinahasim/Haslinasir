@@ -5,4 +5,5 @@ p(){ ffmpeg -loglevel error -y -loop 1 -i $1 -an -vf "scale=2160:3840:force_orig
 v c1.mov 0.0 6.2 s01.mp4
 v c2.mov 0.3 6.0 s02.mp4
 v c3.mov 0.5 6.5 s03.mp4
-p p1.jpg 70 s04.mp4
+p p1.jpg 35 s04.mp4
+p p2.jpg 70 s05.mp4
