@@ -7,4 +7,4 @@ v c2.mov 1.0 7.3 s02.mp4
 v c3.mov 0.3 6.2 s03.mp4
 v c4.mov 0.0 2.2 s04.mp4
 v c5.mov 0.0 3.4 s05.mp4
-p p_pills.jpg 95 s06.mp4
+p p_pills.jpg 160 s06.mp4
