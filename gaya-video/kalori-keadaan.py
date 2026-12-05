@@ -116,6 +116,6 @@ for n in range(int(TOTAL * FPS)):
         p = ease((t - Q_AT) / 0.5); dim = Image.new("RGBA", (W, H), (10, 8, 12, int(228 * p))); img.alpha_composite(dim)
         paste(img, QUEST, 0, 640 + 30 * (1 - p), p * ease((CTA_AT + 0.3 - t) / 0.3))
     if t >= CTA_AT:
-        p = ease((t - CTA_AT - 0.2) / 0.6); img.alpha_composite(Image.new("RGBA", (W, H), (10, 8, 12, int(150 * ease((t - CTA_AT) / 0.5))))); paste(img, CTA, 0, 620 + 40 * (1 - p), p)
+        p = ease((t - CTA_AT - 0.2) / 0.6); img.alpha_composite(Image.new("RGBA", (W, H), (10, 8, 12, int(150 * ease((t - CTA_AT) / 0.5))))); paste(img, CTA, 0, 840 + 40 * (1 - p), p)
     enc.stdin.write(img.convert("RGB").tobytes())
 enc.stdin.close(); enc.wait(); print("->", OUT, round(TOTAL, 1), "s")
