@@ -71,6 +71,15 @@ tentang masalah dan topik wanita. Setiap slide:
 | `list.numbered` | `false` untuk tanda ✓ ganti nombor. |
 | `cta` slide | Boleh override: `variant`, `lead`, `script`, `title`, `sub`, `button` (HTML, guna `<b>`), `note`. |
 
+### Gambar user (penting untuk warna)
+
+- **Sentiasa** tukar gambar ke sRGB dulu: `python3 .claude/skills/carousel-wanita/scripts/to_srgb.py in.jpg out.jpg`.
+  Gambar iPhone guna profil Display P3. Jika dipotong/dikaburkan dengan PIL tanpa langkah ini,
+  profil hilang dan warna kulit/baju jadi pucat & berubah. Bila save selepas edit, kekalkan `icc_profile`.
+- Pastikan **muka berada di atas ~45% slide** (atau guna `compact: true`) supaya lapisan fade krim
+  tidak menutup muka. Semak dengan membandingkan warna muka di slide vs gambar asal.
+- Kaburkan wajah orang lain jika diminta, dan label penghantaran/alamat/nombor telefon secara automatik.
+
 Format teks: `*italic berwarna*`, `**tebal**`, `\n` untuk baris baru.
 
 ### CTA preset
