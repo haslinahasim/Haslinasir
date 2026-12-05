@@ -67,6 +67,7 @@ tentang masalah dan topik wanita. Setiap slide:
 | `cta` | `kurus` atau `coaching` — teks slide akhir. |
 | `cover.image` | Gambar latar penuh untuk cover (path relatif kepada fail JSON). Jika user hantar gambar, salin ke folder JSON dan guna di sini. |
 | `cover.imagePosition` | CSS background-position, default `50% 25%` (naikkan/turunkan % kedua supaya muka tak terlindung teks). |
+| `cover.compact` | `true` = tajuk lebih kecil & fade lebih rendah, supaya lebih banyak gambar nampak (sesuai untuk gambar pencapaian/testimoni). |
 | `list.numbered` | `false` untuk tanda ✓ ganti nombor. |
 | `cta` slide | Boleh override: `variant`, `lead`, `script`, `title`, `sub`, `button` (HTML, guna `<b>`), `note`. |
 

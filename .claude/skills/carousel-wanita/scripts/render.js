@@ -130,6 +130,11 @@ b{font-weight:600}
 .area-photo .title{font-size:84px}
 .area-photo .kicker{margin-bottom:24px;background:${t.bg1}}
 .area-photo .subtitle{margin-top:20px;font-size:32px}
+.photo-fade.compact{background:linear-gradient(180deg,${t.bg1}F5 0%,${t.bg1}D0 10%,${t.bg1}00 22%,${t.bg1}00 62%,${t.bg1}E6 76%,${t.bg1} 85%,${t.bg2} 100%)}
+.area-photo.compact{bottom:140px}
+.area-photo.compact .title{font-size:64px}
+.area-photo.compact .kicker{margin-bottom:16px}
+.area-photo.compact .subtitle{margin-top:12px;font-size:28px}
 
 /* point slide */
 .num{font-family:'Playfair';font-style:italic;font-size:200px;line-height:.9;color:${t.accent};opacity:.9}
@@ -197,8 +202,8 @@ function slideBody(s, cfg) {
     case 'cover':
       if (s.image) return `
       <div class="photo" style="background-image:url('${imgUrl(s.image, cfg)}');background-position:${s.imagePosition || '50% 25%'}"></div>
-      <div class="photo-fade"></div>
-      <div class="area-photo center">
+      <div class="photo-fade${s.compact ? ' compact' : ''}"></div>
+      <div class="area-photo center${s.compact ? ' compact' : ''}">
         ${s.kicker ? `<div class="kicker">${rich(s.kicker)}</div>` : ''}
         ${s.script ? `<div class="script">${rich(s.script)}</div>` : ''}
         <div class="title" data-fit="330">${rich(s.title)}</div>
