@@ -37,8 +37,13 @@ tentang masalah dan topik wanita. Setiap slide:
    dan tak terlalu padat. Jika padat, pendekkan teks (skrip juga auto-kecilkan font).
 6. **Hantar kepada user**: semua PNG + **caption IG** siap copy-paste:
    - Hook 1 baris + 3–5 baris nilai ringkas + CTA ("DM / komen CANTIK…") + 8–12 hashtag
-     (cth: #coachhaslina #kuruscantiksihat #wanitasihat #turunberat #diettanpalapar
-     #isuwanita #selfcarewanita #ibumuda #hormonwanita #gayahidupsihat).
+   - **Hashtag wajib (letak dahulu dalam setiap caption):**
+     `#herbalifemalaysia #coachherbalifemalaysia #herbalifebangi #herbalifekajang #beliprodukherbalife`
+   - Kemudian tambah 5–7 hashtag ikut topik (cth: #coachhaslina #kuruscantiksihat #wanitasihat
+     #laptoplifestyle #bisnesonline #wanitaberkerjaya #peluangbisnes).
+   - Jangan guna #surirumah / #surirumahberjaya — sasaran ialah wanita berkerjaya.
+   - Post bisnes/income: akhiri caption dengan "*Pendapatan bergantung pada usaha & komitmen setiap individu."
+   - Dalam Herbalife, "25% / 35% / 42% / 50%" ialah **tahap diskaun**, bukan income — tulis dengan jelas.
 
 ## Format JSON
 
