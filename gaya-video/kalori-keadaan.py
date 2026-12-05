@@ -16,7 +16,7 @@ ease = lambda v: 1 - (1 - min(max(v, 0), 1)) ** 3
 CX = (W - 60) / 2
 
 ROWS = [("0 kalori", "Berpuasa", RED, "Itu puasa. Noktah."),
-        ("500 kalori", "Kebuluran", RED, "Itu bukan makan bersih, itu kebuluran."),
+        ("500 kalori", "Kebuluran", RED, "Maksudnya tak makan, iaitu kebuluran."),
         ("1,000 kalori", "Kurang zat", RED, "Jelas badan kekurangan zat."),
         ("1,200 kalori", "Mod bertahan", RED, "Badan masuk mod jimat tenaga."),
         ("1,500 kalori", "Sangat kurus", ORG, "Kurus & berdisiplin… tapi selalu lapar."),
