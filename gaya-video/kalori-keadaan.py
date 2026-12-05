@@ -29,7 +29,7 @@ ROWS = [("0 kalori", "Berpuasa", RED, "Itu puasa. Noktah."),
         ("3,500 kalori", "Atlet profesional", BLU, "Biasa untuk atlet profesional."),
         ("5,000 kalori", "Latihan Ironman", BLU, "Hampir mustahil, kecuali latihan Ironman!")]
 T0, STEP = 2.2, 2.9
-Q_AT = T0 + len(ROWS) * STEP + 0.3; CTA_AT = Q_AT + 3.2; TOTAL = CTA_AT + 4.5
+Q_AT = T0 + len(ROWS) * STEP + 0.3; CTA_AT = Q_AT; TOTAL = CTA_AT + 4.5
 
 # ---------- static parts ----------
 yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
@@ -76,8 +76,8 @@ shadow(QUEST, (CX, 290), "kalori sehari?", F(BLK, 86), GOLD)
 def cta():
     im = Image.new("RGBA", (W, 420), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     d.rounded_rectangle([110, 8, W - 170, 410], 44, fill=(30, 14, 22, 235), outline=GOLD + (170,), width=3)
-    d.text((CX, 70), "Nak tahu kalori yang", font=F(PF, 56), fill=WHITE, anchor="mm")
-    d.text((CX, 140), "sesuai untuk turun berat?", font=F(PF, 56), fill=WHITE, anchor="mm")
+    d.text((CX, 70), "Berapa anda makan", font=F(PF, 60), fill=WHITE, anchor="mm")
+    d.text((CX, 145), "kalori sehari?", font=F(PF, 64), fill=WHITE, anchor="mm")
     g2 = Image.new("RGBA", im.size, (0, 0, 0, 0)); ImageDraw.Draw(g2).text((CX, 240), "Nak saya bantu?", font=F(GV, 96), fill=PINK + (190,), anchor="mm")
     im.alpha_composite(g2.filter(ImageFilter.GaussianBlur(12))); d = ImageDraw.Draw(im)
     d.text((CX, 240), "Nak saya bantu?", font=F(GV, 96), fill=PINK, anchor="mm")
@@ -112,10 +112,10 @@ for n in range(int(TOTAL * FPS)):
         lt = t - (T0 + cur * STEP); p = ease((lt - 0.2) / 0.35) * ease((STEP - lt) / 0.25)
         paste(img, BUB[cur], 0, 1330 + 20 * (1 - p), p)
     paste(img, NOTE, 0, 1480, ease((t - 1.5) / 0.5) * tout)
-    if t >= Q_AT and t < CTA_AT + 0.3:   # closing question over dimmed table
+    if False:   # closing question over dimmed table
         p = ease((t - Q_AT) / 0.5); dim = Image.new("RGBA", (W, H), (10, 8, 12, int(228 * p))); img.alpha_composite(dim)
         paste(img, QUEST, 0, 640 + 30 * (1 - p), p * ease((CTA_AT + 0.3 - t) / 0.3))
     if t >= CTA_AT:
-        p = ease((t - CTA_AT - 0.2) / 0.6); paste(img, CTA, 0, 620 + 40 * (1 - p), p)
+        p = ease((t - CTA_AT - 0.2) / 0.6); img.alpha_composite(Image.new("RGBA", (W, H), (10, 8, 12, int(150 * ease((t - CTA_AT) / 0.5))))); paste(img, CTA, 0, 620 + 40 * (1 - p), p)
     enc.stdin.write(img.convert("RGB").tobytes())
 enc.stdin.close(); enc.wait(); print("->", OUT, round(TOTAL, 1), "s")
