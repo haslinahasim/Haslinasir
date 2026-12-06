@@ -36,20 +36,25 @@ h2{font-family:'Playfair Display',serif;font-size:92px;font-weight:800;line-heig
 .ic div{width:200px;height:200px;border-radius:50%;background:#B5713F;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 34px rgba(181,113,63,.35)}
 .ic svg{width:96px;height:96px}
 .cantik{font-family:"Playfair Display",serif;font-style:italic;font-weight:700;font-size:200px;color:#B5713F;line-height:1.1;margin-top:10px;position:relative;letter-spacing:4px}
+.photo{position:absolute;left:0;right:0;top:0;height:1150px;background:url(coach.jpg) -230px -700px/1700px auto no-repeat}
+.fade{position:absolute;left:0;right:0;top:800px;height:360px;background:linear-gradient(to bottom,rgba(246,239,230,0),#F6EFE6)}
+.covertxt{position:absolute;left:100px;right:100px;top:1020px;display:flex;flex-direction:column}
+.covertxt .kicker{margin-bottom:30px}
+.portrait{width:340px;height:340px;border-radius:50%;background:url(coach.jpg) 44% 50%/900px auto;background-size:1300px auto;background-position:-402px -760px;border:10px solid #FFFBF5;box-shadow:0 16px 40px rgba(107,79,58,.25);position:relative}
 .btn{margin-top:80px;background:#4A3426;color:#FFF8F0;font-size:58px;font-weight:700;padding:38px 90px;border-radius:999px;position:relative;letter-spacing:2px}
 """
 def page(body, center=False):
     return f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body><div class="wrap{" center" if center else ""}"><div class="blob b1"></div><div class="blob b2"></div><div class="frame"></div>{body}<div class="handle">{HANDLE}</div></div></body></html>'
 
 slides = []
-slides.append(page('<div class="kicker">Umur 35+? Baca ni</div><h1><span class="big7">7</span><br>Kesalahan Wanita <em>Premenopause</em> Berdiet</h1><div class="sub">Penyebab perut buncit<br>&amp; peha besar</div>'))
+slides.append(page('<style>.frame,.b1{display:none}</style><div class="photo"></div><div class="fade"></div><div class="covertxt"><div class="kicker">Umur 35+? Baca ni</div><h1 style="font-size:92px"><span class="big7" style="font-size:140px">7</span> Kesalahan Wanita <em>Premenopause</em> Berdiet</h1><div class="sub" style="margin-top:30px;font-size:46px">Penyebab perut buncit<br>&amp; peha besar</div></div>'))
 for i,(t,d) in enumerate(points,1):
     slides.append(page(f'<div class="num">0{i}</div><div class="label">Kesalahan #{i}</div><h2>{html.escape(t)}</h2><div class="desc">{html.escape(d)}</div>'))
 save = '<svg viewBox="0 0 24 24" fill="none" stroke="#FFF8F0" stroke-width="2.2" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4z"/></svg>'
 share = '<svg viewBox="0 0 24 24" fill="none" stroke="#FFF8F0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg>'
 slides.append(page(f'<h1 style="font-size:120px">Info ni <em>bermanfaat?</em></h1><div class="icons"><div class="ic"><div>{save}</div>SAVE</div><div class="ic"><div>{share}</div>SHARE</div></div><div class="sub">Save untuk rujukan &amp;<br>tag kawan yang perlu tahu</div>', center=True))
 chat = '<svg viewBox="0 0 24 24" fill="none" stroke="#FFF8F0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" style="width:64px;height:64px"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>'
-slides.append(page(f'<div class="kicker" style="align-self:center">Nak join program saya?</div><h1 style="font-size:140px">DM atau<br>komen</h1><div class="cantik">CANTIK</div><div class="sub">untuk saya bantu anda 🤎</div><div class="btn" style="display:flex;align-items:center;gap:24px">{chat} DM “CANTIK”</div>', center=True))
+slides.append(page(f'<div class="portrait"></div><div class="kicker" style="align-self:center;margin-top:40px">Nak join program saya?</div><h1 style="font-size:130px">DM atau<br>komen</h1><div class="cantik">CANTIK</div><div class="sub">untuk saya bantu anda 🤎</div><div class="btn" style="display:flex;align-items:center;gap:24px">{chat} DM “CANTIK”</div>', center=True))
 for n,s in enumerate(slides):
     open(f'slide-{n:02d}.html','w').write(s)
 print(len(slides))
