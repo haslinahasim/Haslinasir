@@ -1,23 +1,23 @@
 VP={'f1-group.png': '23.95', 'pc-0242.png': '17.95', 'pc-0106.png': '34.95', 'pc-0006.png': '24.95', 'pc-2864.png': '22.95', 'pc-0056.png': '43.55', 'pc-145K.png': '9.50', 'pc-218K.png': '22.30', 'pc-3115.png': '19.95', 'pc-0104.png': '20.50', 'pc-0065.png': '25.75', 'pc-3150.png': '48.75'}
-P=[('1X', 'Formula 1', 'Nutritional Shake', '', '', 'f1-group.png'),
-('1X', 'Formula 3', 'Soy &amp; Whey Protein', '', '', 'pc-0242.png'),
-('1X', 'Teamix 100g', 'Lemon &amp; Hibiscus', '', '', 'pc-0106.png'),
-('1X', 'Herbal Aloe', 'Concentrate', '', '', 'pc-0006.png'),
-('1X', 'Mixed Fibre', 'with Inulin', '', '', 'pc-2864.png'),
-('1X', 'Collagen Plus', 'Powder · Orange', '', '', 'pc-0056.png'),
-('1X', 'ImmuLift', 'Blackcurrant', '', '', 'pc-145K.png'),
-('1X', 'TurmeriX', '336 mg', '', '', 'pc-218K.png'),
-('1X', 'Multivitamin', '&amp; Minerals', '', '', 'pc-3115.png'),
-('1X', 'Celactivo', 'Vegetable Capsule', '', '', 'pc-0104.png'),
-('1X', 'Omega 3', 'Fish Oil', '', '', 'pc-0065.png'),
-('1X', 'Niteworks', 'Powder Mix', '', '', 'pc-3150.png')]
+P=[('1X', 'Formula 1', 'Hidangan seimbang, bantu kawal berat badan', '', '', 'f1-group.png'),
+('1X', 'Formula 3', 'Tambah protein, bantu jaga otot', '', '', 'pc-0242.png'),
+('1X', 'Teamix 100g', 'Bantu tenaga &amp; segar sepanjang hari', '', '', 'pc-0106.png'),
+('1X', 'Herbal Aloe', 'Sokong penghadaman yang selesa', '', '', 'pc-0006.png'),
+('1X', 'Mixed Fibre', 'Tambah serat, sokong usus sihat', '', '', 'pc-2864.png'),
+('1X', 'Collagen Plus', 'Sokong kulit sihat &amp; cantik', '', '', 'pc-0056.png'),
+('1X', 'ImmuLift', 'Sokong sistem imun badan', '', '', 'pc-145K.png'),
+('1X', 'TurmeriX', 'Sokong kesihatan sendi', '', '', 'pc-218K.png'),
+('1X', 'Multivitamin', 'Vitamin &amp; mineral harian', '', '', 'pc-3115.png'),
+('1X', 'Celactivo', 'Bantu metabolisme tenaga &amp; antioksidan', '', '', 'pc-0104.png'),
+('1X', 'Omega 3', 'Sokong kesihatan jantung', '', '', 'pc-0065.png'),
+('1X', 'Niteworks', 'Sokong peredaran darah', '', '', 'pc-3150.png')]
 SZ={'pc-218K.png':'height:94%','pc-0104.png':'height:94%','f1-group.png':'width:auto;height:88%;max-width:96%;max-height:88%','pc-0242.png':'height:82%','pc-2864.png':'height:82%','pc-3150.png':'height:84%','pc-0056.png':'height:84%','pc-145K.png':'height:96%','pc-3115.png':'height:94%','pc-0006.png':'height:98%','pc-0106.png':'height:94%','pc-0077.png':'height:94%','pc-0065.png':'height:94%'}
 cards="\n".join(f'<div class="card"><div class="ph"><img src="../vip-35/img/{i}" alt="{n}" style="{SZ.get(i,'height:80%')}"></div><div class="q">{q}</div><div class="vpc1">{VP[i]} VP</div><div class="b"><h3>{n}</h3><div class="s">{s}</div><hr><div class="u">{u}</div><div class="t">{t}</div></div></div>' for q,n,s,u,t,i in P)
 pk='''<div class="pk"><h4>SET KURUS CANTIK SIHAT · 12 PRODUK</h4><div class="tg">Nutrisi lengkap dari dalam</div><ul>
 <li>Shake, F3 &amp; Fibre bantu kawal berat badan</li><li>Teamix &amp; Aloe untuk tenaga &amp; penghadaman</li><li>Collagen untuk kulit cantik</li><li>ImmuLift, Multivitamin, Celactivo, Omega 3, TurmeriX &amp; Niteworks untuk badan sihat</li></ul></div>'''
-price='''<div class="price vbox"><span>JUMLAH VP</span><b>315.05</b><i>VP</i><em>12 produk · 1 unit setiap satu</em></div>'''
+price=''
 free='<div class="free">Nak tahu lebih lanjut? Tanya coach dalam group 💬</div>'
-fine='<div class="fine tn">TOTAL NUTRITION<small>VP ikut senarai Herbalife 19 Mei 2026</small></div>'
+fine='<div class="vpline">Jumlah VP: <b>315.05 VP</b> · 12 produk · 1 unit setiap satu</div><div class="fine tn">TOTAL NUTRITION<small>VP ikut senarai Herbalife 19 Mei 2026</small></div>'
 css='''*{box-sizing:border-box;margin:0;padding:0}
 body{background:#000;font-family:'Liberation Sans',Arial,sans-serif;color:#fff}
 .poster{position:relative;overflow:hidden;background:radial-gradient(ellipse at 0% 0%,#6b0f14 0%,#2a0608 38%,#0b0b0c 70%);display:flex;flex-direction:column}
@@ -111,8 +111,8 @@ css+='''
 .ph img{top:51%!important}
 .land .b .s,.port .b .s{display:none}
 .port .fine.tn{font-size:0!important;-webkit-text-stroke:0!important;margin:6px 0 0!important}.port .fine.tn small{font-size:11px}
-.port .ph{height:196px!important}.land .ph{min-height:0}
-.sq .ph{height:116px!important}.sq h1{font-size:48px!important;margin-top:4px!important}.sq .vpb{margin-top:4px!important}.sq .vpb b{font-size:17px!important;padding:2px 16px!important}
+.port .ph{height:184px!important}.land .ph{min-height:0}
+.sq .ph{height:150px!important}.sq h1{font-size:48px!important;margin-top:4px!important}.sq .vpb{margin-top:4px!important}.sq .vpb b{font-size:17px!important;padding:2px 16px!important}
 .sq .b{padding:4px 10px 5px!important}.sq .b hr{margin:3px 0 2px!important}.sq .grid{margin-top:8px!important}
 .sq .pk{padding:10px 16px!important}.sq .pk li{margin-top:4px!important}.sq .price{padding:9px 16px!important}.sq .row{margin-top:8px!important}.sq .free{margin-top:8px!important;padding:8px!important}
 .b hr,.b .u,.b .t{display:none!important}
@@ -124,7 +124,14 @@ css+='''
 .vbox span{font-weight:700;letter-spacing:5px}.vbox b{font-weight:900;line-height:1;-webkit-text-stroke:2px #1a0a0a}.vbox i{font-style:normal;font-weight:900}.vbox em{font-style:normal;font-weight:700;margin-top:6px}
 .land .vbox span{font-size:16px}.land .vbox b{font-size:54px;-webkit-text-stroke:1px #1a0a0a}.land .vbox i{font-size:22px}.land .vbox em{font-size:15px}
 .port .vbox span{font-size:14px}.port .vbox b{font-size:44px;-webkit-text-stroke:1px #1a0a0a}.port .vbox i{font-size:18px}.port .vbox em{font-size:13px}
-.sq .vbox span{font-size:11px}.sq .vbox b{font-size:34px;-webkit-text-stroke:1px #1a0a0a}.sq .vbox i{font-size:14px}.sq .vbox em{font-size:10px}'''
+.sq .vbox span{font-size:11px}.sq .vbox b{font-size:34px;-webkit-text-stroke:1px #1a0a0a}.sq .vbox i{font-size:14px}.sq .vbox em{font-size:10px}
+.vpline{text-align:center;color:#e6e6e8;font-weight:700}.vpline b{color:#F2C14E}
+.land .vpline{font-size:17px;margin-top:4px}.port .vpline{font-size:15px;margin-top:10px}.sq .vpline{font-size:13px;margin-top:7px}
+.b .s{color:#d7d7da!important;line-height:1.25;font-weight:700;min-height:2.5em}
+.port .row,.sq .row{grid-template-columns:1fr!important}
+.port .pk ul,.sq .pk ul{display:grid;grid-template-columns:1fr 1fr;column-gap:22px}
+.port .pk,.sq .pk{display:grid;grid-template-columns:auto 1fr;column-gap:24px;align-items:center}.port .pk h4,.sq .pk h4{grid-column:1/-1}
+.port .pk .tg,.sq .pk .tg{align-self:start}'''
 def page(title,extra,body):
   return f'''<!DOCTYPE html><html lang="ms"><head><meta charset="utf-8"><title>{title}</title>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
