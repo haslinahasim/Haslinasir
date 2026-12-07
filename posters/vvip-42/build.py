@@ -1,11 +1,11 @@
-P=[("12X","Formula 1","Nutritional Shake","Kuantiti","12 UNIT","f1-group.png"),
-("4X","Formula 3","Soy &amp; Whey Protein","Kuantiti","4 UNIT","pc-0242.png"),
-("4X","Teamix 100g","Lemon &amp; Hibiscus","Kuantiti","4 UNIT","pc-0106.png"),
-("4X","Herbal Aloe","Concentrate","Kuantiti","4 UNIT","pc-0006.png"),
-("2X","TC Formula","Tablet","Kuantiti","2 UNIT","pc-0077.png"),
-("4X","Omega 3","Fish Oil","Kuantiti","4 UNIT","pc-0065.png"),
-("4X","Niteworks","Powder Mix","Kuantiti","4 UNIT","pc-3150.png"),
-("2X","Mixed Fibre","with Inulin","Kuantiti","2 UNIT","pc-2864.png")]
+P=[("12X","Formula 1","Nutritional Shake","RM130.58 / unit","RM1,566.96","f1-group.png"),
+("4X","Formula 3","Soy &amp; Whey Protein","RM110.19 / unit","RM440.76","pc-0242.png"),
+("4X","Teamix 100g","Lemon &amp; Hibiscus","RM189.16 / unit","RM756.64","pc-0106.png"),
+("4X","Herbal Aloe","Concentrate","RM140.51 / unit","RM562.04","pc-0006.png"),
+("2X","TC Formula","Tablet","RM167.48 / unit","RM334.96","pc-0077.png"),
+("4X","Omega 3","Fish Oil","RM128.83 / unit","RM515.32","pc-0065.png"),
+("4X","Niteworks","Powder Mix","RM259.66 / unit","RM1,038.64","pc-3150.png"),
+("2X","Mixed Fibre","with Inulin","RM125.02 / unit","RM250.04","pc-2864.png")]
 SZ={'f1-group.png':'max-width:92%;max-height:80%','pc-0242.png':'height:58%','pc-2864.png':'height:58%','pc-3150.png':'height:64%','pc-0006.png':'height:90%'}
 cards="\n".join(f'<div class="card"><div class="ph"><img src="../vip-35/img/{i}" alt="{n}" style="{SZ.get(i,'height:80%')}"></div><div class="q">{q}</div><div class="b"><h3>{n}</h3><div class="s">{s}</div><hr><div class="u">{u}</div><div class="t">{t}</div></div></div>' for q,n,s,u,t,i in P)
 pk='''<div class="pk"><h4>FAMILY CONSUMPTION · 8X TURBO &amp; 8 BULAN REENROL PROGRAM</h4><div class="tg">Pakej turun lebih 20 kg &amp; family consumption</div><ul>
@@ -13,7 +13,7 @@ pk='''<div class="pk"><h4>FAMILY CONSUMPTION · 8X TURBO &amp; 8 BULAN REENROL P
 price='''<div class="price"><div class="r1"><span>HARGA RETAIL</span><s>RM8,856.30</s></div><div class="r2"><span>Harga VVIP 42%</span><b>RM5,465.36</b></div>
 <div class="jimat">PROFIT RM3,390.94</div></div>'''
 free='<div class="free">FREE dalam group 8 bulan &amp; all access semua program di TPFM</div>'
-fine='<div class="fine tn">TOTAL NUTRITION</div>'
+fine='<div class="fine tn">TOTAL NUTRITION<small>Harga ikut senarai Herbalife 19 Mei 2026</small></div>'
 css='''*{box-sizing:border-box;margin:0;padding:0}
 body{background:#000;font-family:'Liberation Sans',Arial,sans-serif;color:#fff}
 .poster{position:relative;overflow:hidden;background:radial-gradient(ellipse at 0% 0%,#6b0f14 0%,#2a0608 38%,#0b0b0c 70%);display:flex;flex-direction:column}
@@ -40,7 +40,8 @@ h1{text-align:center;font-weight:900;letter-spacing:-1px;line-height:1;white-spa
 .fine{color:#8a8a8e}
 .top img.w{display:block}
 .fine.tn{color:#F2C14E;font-weight:700;text-align:center;letter-spacing:2px;-webkit-text-stroke:1px #F2C14E}
-.land .fine.tn{font-size:44px;text-align:center}.port .fine.tn{font-size:38px;margin:auto 0}.sq .fine.tn{display:none}'''
+.land .fine.tn{font-size:44px;text-align:center}.port .fine.tn{font-size:38px;margin:auto 0}.sq .fine.tn{font-size:0;-webkit-text-stroke:0}
+.fine.tn small{display:block;font-size:13px;color:#8a8a8e;font-weight:400;letter-spacing:0;-webkit-text-stroke:0;margin-top:4px}.sq .fine.tn small{font-size:11px;margin-top:0}'''
 land='''.land{width:1920px;height:1080px;padding:30px 56px 26px}
 .land .head{display:grid;grid-template-columns:220px 1fr 220px;align-items:center}.land .head .hl{justify-self:end;height:34px}.land .head .w{height:66px}
 .land .team{font-size:19px}.land h1{font-size:72px;margin-top:10px}
