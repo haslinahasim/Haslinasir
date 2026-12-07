@@ -8,14 +8,14 @@ P=[("12X","Formula 1","Nutritional Shake","RM130.58 / unit","RM1,566.96","f1-gro
 ("2X","Mixed Fibre","with Inulin","RM125.02 / unit","RM250.04","pc-2864.png"),
 ("2X","Collagen Plus","Powder · Orange","RM229.13 / unit","RM458.26","pc-0056.png"),
 ("1X","Multivitamin","&amp; Minerals","RM89.18 / unit","RM89.18","pc-3115.png"),
-("1X","ImmuLift","Blackcurrant","RM50.90 / unit","RM50.90","pc-145K.png")]
+("2X","ImmuLift","Blackcurrant","RM50.90 / unit","RM101.80","pc-145K.png")]
 SZ={'f1-group.png':'max-width:92%;max-height:80%','pc-0242.png':'height:58%','pc-2864.png':'height:58%','pc-3150.png':'height:64%','pc-0056.png':'height:62%','pc-145K.png':'height:84%','pc-3115.png':'height:80%','pc-0006.png':'height:90%'}
 cards="\n".join(f'<div class="card"><div class="ph"><img src="../vip-35/img/{i}" alt="{n}" style="{SZ.get(i,'height:80%')}"></div><div class="q">{q}</div><div class="b"><h3>{n}</h3><div class="s">{s}</div><hr><div class="u">{u}</div><div class="t">{t}</div></div></div>' for q,n,s,u,t,i in P)
-cards+='<div class="card vpc"><div class="vpi"><span>JUMLAH</span><b>1,001.90</b><i>VP</i><strong>✓ CUKUP 1000 VP</strong><em>11 produk · 37 unit</em></div></div>'
+cards+='<div class="card vpc"><div class="vpi"><span>JUMLAH</span><b>1,011.40</b><i>VP</i><strong>✓ CUKUP 1000 VP</strong><em>11 produk · 38 unit</em></div></div>'
 pk='''<div class="pk"><h4>FAMILY CONSUMPTION · 8X TURBO &amp; 8 BULAN REENROL PROGRAM</h4><div class="tg">Pakej turun lebih 20 kg &amp; family consumption</div><ul>
 <li>Dapat diskaun 42% kekal seumur hidup di Herbalife</li><li>Boleh buat Turbo 8X cycle untuk fokus turun <span style="white-space:nowrap">15–20 kg</span></li><li>Makan sekeluarga</li><li>Reshape badan dengan Total Nutrition</li></ul></div>'''
-price='''<div class="price"><div class="r1"><span>HARGA RETAIL</span><s>RM8,775.39</s></div><div class="r2"><span>Harga VVIP 42%</span><b>RM5,415.55</b></div>
-<div class="jimat">JIMAT RM3,359.84</div></div>'''
+price='''<div class="price"><div class="r1"><span>HARGA RETAIL</span><s>RM8,858.03</s></div><div class="r2"><span>Harga VVIP 42%</span><b>RM5,466.45</b></div>
+<div class="jimat">JIMAT RM3,391.58</div></div>'''
 free='<div class="free">FREE dalam group 8 bulan &amp; all access semua program di TPFM</div>'
 fine='<div class="fine tn">TOTAL NUTRITION<small>Harga ikut senarai Herbalife 19 Mei 2026</small></div>'
 css='''*{box-sizing:border-box;margin:0;padding:0}
