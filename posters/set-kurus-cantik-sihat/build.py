@@ -122,9 +122,9 @@ css+='''
 .sq .b{padding:7px 10px 9px!important}.sq .b h3{font-size:19px!important}.sq .b .s{font-size:12px!important;margin-top:2px}
 .vbox{display:flex!important;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:linear-gradient(160deg,#F2C14E,#d99a2b)!important;border:0!important;color:#1a0a0a}
 .vbox span{font-weight:700;letter-spacing:5px}.vbox b{font-weight:900;line-height:1;-webkit-text-stroke:2px #1a0a0a}.vbox i{font-style:normal;font-weight:900}.vbox em{font-style:normal;font-weight:700;margin-top:6px}
-.land .vbox span{font-size:22px}.land .vbox b{font-size:96px}.land .vbox i{font-size:38px}.land .vbox em{font-size:18px}
-.port .vbox span{font-size:18px}.port .vbox b{font-size:76px}.port .vbox i{font-size:30px}.port .vbox em{font-size:15px}
-.sq .vbox span{font-size:14px}.sq .vbox b{font-size:58px}.sq .vbox i{font-size:24px}.sq .vbox em{font-size:12px}'''
+.land .vbox span{font-size:16px}.land .vbox b{font-size:54px;-webkit-text-stroke:1px #1a0a0a}.land .vbox i{font-size:22px}.land .vbox em{font-size:15px}
+.port .vbox span{font-size:14px}.port .vbox b{font-size:44px;-webkit-text-stroke:1px #1a0a0a}.port .vbox i{font-size:18px}.port .vbox em{font-size:13px}
+.sq .vbox span{font-size:11px}.sq .vbox b{font-size:34px;-webkit-text-stroke:1px #1a0a0a}.sq .vbox i{font-size:14px}.sq .vbox em{font-size:10px}'''
 def page(title,extra,body):
   return f'''<!DOCTYPE html><html lang="ms"><head><meta charset="utf-8"><title>{title}</title>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
