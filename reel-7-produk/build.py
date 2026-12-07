@@ -29,7 +29,7 @@ h1 em{font-style:italic;font-weight:700;color:#B5713F}
 .num{font-family:'Playfair Display',serif;font-style:italic;font-weight:700;font-size:300px;line-height:.8;color:#C98B5E;position:relative}
 .label{font-size:36px;font-weight:600;letter-spacing:8px;text-transform:uppercase;color:#A27C5E;margin:40px 0 24px;position:relative}
 h2{font-family:'Playfair Display',serif;font-size:92px;font-weight:800;line-height:1.08;position:relative}
-.desc{font-size:48px;line-height:1.5;margin-top:56px;background:#FFFBF5;padding:48px 54px;border-radius:36px;box-shadow:0 14px 40px rgba(107,79,58,.12);position:relative;border-left:12px solid #B5713F}
+.desc{font-size:44px;line-height:1.45;margin-top:40px;background:#FFFBF5;padding:48px 54px;border-radius:36px;box-shadow:0 14px 40px rgba(107,79,58,.12);position:relative;border-left:12px solid #B5713F}
 .center{text-align:center;align-items:center}
 .icons{display:flex;gap:80px;justify-content:center;margin-top:80px;position:relative}
 .ic{display:flex;flex-direction:column;align-items:center;gap:22px;font-size:44px;font-weight:700;letter-spacing:4px}
@@ -41,6 +41,8 @@ h2{font-family:'Playfair Display',serif;font-size:92px;font-weight:800;line-heig
 .covertxt{position:absolute;left:100px;right:100px;top:1020px;display:flex;flex-direction:column}
 .covertxt .kicker{margin-bottom:30px}
 .portrait{width:340px;height:340px;border-radius:50%;background:url(coach4.jpg) 44% 50%/900px auto;background-size:1100px auto;background-position:-387px -818px;border:10px solid #FFFBF5;box-shadow:0 16px 40px rgba(107,79,58,.25);position:relative}
+.pimg{height:640px;background:#FFFBF5;border-radius:44px;box-shadow:0 14px 40px rgba(107,79,58,.12);display:flex;align-items:center;justify-content:center;margin-bottom:50px;position:relative}
+.pimg img{max-height:520px;max-width:640px;filter:drop-shadow(0 18px 24px rgba(74,52,38,.18))}
 .btn{margin-top:80px;background:#4A3426;color:#FFF8F0;font-size:58px;font-weight:700;padding:38px 90px;border-radius:999px;position:relative;letter-spacing:2px}
 """
 def page(body, center=False):
@@ -49,7 +51,7 @@ def page(body, center=False):
 slides = []
 slides.append(page('<style>.frame,.b1{display:none}</style><div class="photo"></div><div class="fade"></div><div class="covertxt"><div class="kicker">Saya 47 tahun · 54kg · 158cm</div><h1 style="font-size:92px"><span class="big7" style="font-size:140px">7</span> Produk <em style="white-space:nowrap">Must-Have</em><br>Kat Rumah Saya</h1><div class="sub" style="margin-top:30px;font-size:46px">Rutin harian saya untuk kekal sihat</div></div>'))
 for i,(t,d) in enumerate(points,1):
-    slides.append(page(f'<div class="num">0{i}</div><div class="label">Produk #{i}</div><h2 style="font-size:{86 if len(t)>24 else 96}px">{html.escape(t)}</h2><div class="desc">{html.escape(d)}</div>'))
+    slides.append(page(f'<div class="pimg"><img src="prod-{i}.png"></div><div class="num" style="font-size:170px">0{i}</div><div class="label">Produk #{i}</div><h2 style="font-size:{86 if len(t)>24 else 96}px">{html.escape(t)}</h2><div class="desc">{html.escape(d)}</div>'))
 save = '<svg viewBox="0 0 24 24" fill="none" stroke="#FFF8F0" stroke-width="2.2" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4z"/></svg>'
 share = '<svg viewBox="0 0 24 24" fill="none" stroke="#FFF8F0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg>'
 slides.append(page(f'<h1 style="font-size:120px">Info ni <em>bermanfaat?</em></h1><div class="icons"><div class="ic"><div>{save}</div>SAVE</div><div class="ic"><div>{share}</div>SHARE</div></div><div class="sub">Save untuk rujukan &amp;<br>tag kawan yang nak mula</div><div class="sub" style="font-size:32px;margin-top:60px;opacity:.8">*Produk pemakanan, bukan ubat.<br>Hasil setiap individu berbeza. Rujuk doktor jika<br>hamil, ada penyakit atau sedang makan ubat.</div>', center=True))
