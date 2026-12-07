@@ -4,9 +4,10 @@ P=[("6X","Formula 1","Nutritional Shake","144.16","864.96","f1-group.png"),
 ("2X","Herbal Aloe","Concentrate","155.12","310.24","pc-0006.png"),
 ("1X","TC Formula","Tablet","184.89","184.89","pc-0077.png"),
 ("2X","Omega 3","Fish Oil","142.22","284.44","pc-0065.png"),
-("2X","NW Formula","Powder Mix","286.66","573.32","pc-3150.png"),
+("2X","Niteworks","Powder Mix","286.66","573.32","pc-3150.png"),
 ("1X","Mixed Fibre","with Inulin","138.02","138.02","pc-2864.png")]
-cards="\n".join(f'<div class="card"><div class="ph"><img src="img/{i}" alt="{n}"></div><div class="q">{q}</div><div class="b"><h3>{n}</h3><div class="s">{s}</div><hr><div class="u">RM{u} / unit</div><div class="t">RM{t}</div></div></div>' for q,n,s,u,t,i in P)
+SZ={'f1-group.png':'max-width:92%;max-height:80%','pc-0242.png':'height:58%','pc-2864.png':'height:58%','pc-3150.png':'height:64%','pc-0006.png':'height:90%'}
+cards="\n".join(f'<div class="card"><div class="ph"><img src="img/{i}" alt="{n}" style="{SZ.get(i,'height:80%')}"></div><div class="q">{q}</div><div class="b"><h3>{n}</h3><div class="s">{s}</div><hr><div class="u">RM{u} / unit</div><div class="t">RM{t}</div></div></div>' for q,n,s,u,t,i in P)
 pk='''<div class="pk"><h4>PAKEJ TURBO 4X · AUTO REJOIN PROGRAM 4 BULAN</h4><div class="tg">Untuk target turun 7–15 kg</div><ul>
 <li>Dapat 35% seumur hidup di Herbalife</li><li>Tak perlu membeli tiap bulan</li><li>Boleh buat Turbo 4X cycle untuk fokus target 5–15 kg</li><li>Reshape badan dengan Total Nutrition</li></ul></div>'''
 price='''<div class="price"><div class="r1"><span>HARGA RETAIL</span><s>RM4,428.15</s></div><div class="r2"><span>Harga VIP 35%</span><b>RM3,015.29</b></div>
@@ -14,16 +15,16 @@ price='''<div class="price"><div class="r1"><span>HARGA RETAIL</span><s>RM4,428.
 free='<div class="free">FREE dalam group 4 bulan &amp; all access semua program di TPFM</div>'
 fine='<div class="fine">Harga ikut senarai Herbalife 19 Mei 2026</div>'
 css='''*{box-sizing:border-box;margin:0;padding:0}
-body{background:#000;font-family:'Roboto',Arial,sans-serif;color:#fff}
+body{background:#000;font-family:'Liberation Sans',Arial,sans-serif;color:#fff}
 .poster{position:relative;overflow:hidden;background:radial-gradient(ellipse at 0% 0%,#6b0f14 0%,#2a0608 38%,#0b0b0c 70%);display:flex;flex-direction:column}
 .team{color:#E8B84A;font-weight:700;letter-spacing:7px;text-align:center}
 h1{text-align:center;font-weight:900;letter-spacing:-1px;line-height:1;white-space:nowrap}h1 span{color:#F2C14E}
 .grid{display:grid;grid-template-columns:repeat(4,1fr)}
 .card{background:#1b1b1d;border-radius:16px;overflow:hidden;position:relative;border:1px solid #2c2c2e;display:flex;flex-direction:column}
 .ph{background:radial-gradient(ellipse at 50% 40%,#fbfbfb 0%,#e4e4e4 75%,#d6d6d6 100%);display:flex;align-items:center;justify-content:center;padding:14px 10px 10px}
-.ph img{max-width:92%;max-height:100%;object-fit:contain;display:block}
+.ph{position:relative}.ph img{max-width:95%;object-fit:contain;display:block;position:absolute;left:50%;top:57%;transform:translate(-50%,-50%)}
 .q{position:absolute;left:12px;top:12px;background:#C8161D;color:#fff;font-weight:700;padding:3px 11px;border-radius:7px}
-.b{padding:12px 18px 14px}.b h3{font-weight:700}.b .s{color:#b9b9bd;margin-top:2px}
+.b{padding:12px 18px 14px}.b h3{font-weight:700;-webkit-text-stroke:.6px #fff}.b .s{color:#b9b9bd;margin-top:2px}
 .b hr{border:0;border-top:1px solid #38383b;margin:10px 0 8px}.b .u{font-weight:700}.b .t{font-weight:900;color:#F2C14E;margin-top:2px}
 .pk{background:#fff;color:#1b1b1d;border-radius:16px}.pk h4{font-weight:900;line-height:1.15}
 .pk .tg{display:inline-block;background:#F2C14E;font-weight:700;padding:4px 12px;border-radius:7px;margin-top:10px}
@@ -60,6 +61,16 @@ port='''.port{width:1080px;height:1350px;padding:32px 40px 22px}
 .port .price{padding:18px 20px;display:flex;flex-direction:column;justify-content:center}.port .price .r1{font-size:16px;padding-bottom:10px}.port .price s{font-size:28px}
 .port .price .r2{font-size:16px;padding:10px 0;flex-direction:column;align-items:flex-start}.port .price .r2 b{font-size:50px}.port .jimat{font-size:24px;padding:10px}.port .su{font-size:14px;margin-top:10px}
 .port .free{font-size:20px;padding:14px;margin-top:14px}.port .fine{font-size:12px;text-align:center;margin-top:auto}'''
+sq='''.sq{width:1080px;height:1080px;padding:28px 36px 18px}
+.sq .head{display:flex;justify-content:space-between;align-items:center}.sq .head .w{height:50px}.sq .head .hl{height:26px}
+.sq .team{font-size:15px}.sq h1{font-size:58px;margin-top:8px}
+.sq .grid{gap:10px;margin-top:16px}.sq .ph{height:186px;padding:0}
+.sq .b{padding:8px 12px 10px}.sq .b h3{font-size:25px}.sq .b .s{font-size:13px}.sq .b hr{margin:7px 0 6px}.sq .b .u{font-size:14px}.sq .b .t{font-size:23px}.sq .q{font-size:16px;left:8px;top:8px;padding:2px 9px}
+.sq .row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.sq .pk{padding:14px 18px}.sq .pk h4{font-size:18px}.sq .pk .tg{font-size:14px;margin-top:7px}.sq .pk li{font-size:14px;margin-top:6px;padding-left:28px}.sq .pk li::before{width:19px;height:19px;font-size:12px}
+.sq .price{padding:12px 18px;display:flex;flex-direction:column;justify-content:center}.sq .price .r1{font-size:14px;padding-bottom:6px}.sq .price s{font-size:24px}
+.sq .price .r2{font-size:14px;padding:6px 0}.sq .price .r2 b{font-size:40px}.sq .jimat{font-size:20px;padding:7px}.sq .su{font-size:12px;margin-top:7px}
+.sq .free{font-size:17px;padding:11px;margin-top:12px}.sq .fine{font-size:11px;text-align:center;margin-top:auto}'''
 def page(title,extra,body):
   return f'''<!DOCTYPE html><html lang="ms"><head><meta charset="utf-8"><title>{title}</title>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
@@ -72,3 +83,6 @@ Pt=f'''<div class="poster port"><div class="head">{logo_w}<div class="team">TEAM
 <div class="grid">{cards}</div><div class="row">{pk}{price}</div>{free}{fine}</div>'''
 open('landscape.html','w').write(page('VIP Program 35% Lifetime (landskap)',land,L))
 open('portrait.html','w').write(page('VIP Program 35% Lifetime (potret)',port,Pt))
+Sq=f'''<div class="poster sq"><div class="head">{logo_w}<div class="team">TEAM POWERFIT MALAYSIA</div>{logo_h}</div>{h1}
+<div class="grid">{cards}</div><div class="row">{pk}{price}</div>{free}{fine}</div>'''
+open('square.html','w').write(page('VIP Program 35% Lifetime (square)',sq,Sq))
