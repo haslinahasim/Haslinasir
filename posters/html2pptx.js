@@ -1,19 +1,20 @@
 // Turn a landscape poster page (1920x1080 HTML) into an editable PowerPoint slide.
-// Usage: node html2pptx.js <poster-dir> <out.pptx> <title>
+// Usage: node html2pptx.js <poster-dir> <out.pptx> <title> [page.html width height]
 // Background and product photo panels become images; cards, badges and boxes become shapes;
 // every piece of text becomes its own editable text box (Arial). 1 px = 1/144 in = 0.5 pt.
 const path = require("path"), fs = require("fs");
 const { chromium } = require("playwright");
 const pptxgen = require("pptxgenjs");
-const [, , DIR, OUT, TITLE] = process.argv;
-const ASSET = path.join(DIR, "ppt");
+const [, , DIR, OUT, TITLE, PAGE = "landscape.html", PW = "1920", PH = "1080"] = process.argv;
+const W = +PW, H = +PH, TAG = path.basename(PAGE, ".html");
+const ASSET = path.join(DIR, "ppt", TAG);
 fs.mkdirSync(ASSET, { recursive: true });
 const IN = (v) => v / 144, PT = (v) => v / 2;
 
 (async () => {
   const b = await chromium.launch();
-  const p = await b.newPage({ viewport: { width: 1920, height: 1080 }, deviceScaleFactor: 2 });
-  await p.goto("file://" + path.resolve(DIR, "landscape.html"));
+  const p = await b.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: 2 });
+  await p.goto("file://" + path.resolve(DIR, PAGE));
   await p.waitForLoadState("networkidle");
   await p.evaluate(() => document.fonts.ready);
 
@@ -72,7 +73,7 @@ const IN = (v) => v / 144, PT = (v) => v / 2;
   await b.close();
 
   const pres = new pptxgen();
-  pres.layout = "LAYOUT_WIDE"; pres.title = TITLE; pres.author = "Team Powerfit Malaysia";
+  pres.defineLayout({ name: "POSTER", width: IN(W), height: IN(H) }); pres.layout = "POSTER"; pres.title = TITLE; pres.author = "Team Powerfit Malaysia";
   const s = pres.addSlide();
   s.background = { path: path.join(ASSET, "bg.png") };
   const shapeAt = (o) => {
@@ -93,6 +94,8 @@ const IN = (v) => v / 144, PT = (v) => v / 2;
     s.addText("✓", { isTextBox: true, x: IN(c.x), y: IN(c.y), w: IN(c.d), h: IN(c.d), margin: 0, align: "center", valign: "middle", fontFace: "Arial", fontSize: PT(14), bold: true, color: "FFFFFF" });
   });
   data.texts.forEach((t) => {
+    t.runs = t.runs.filter((u) => u.size >= 1); // text shrunk to 0 px is hidden in the poster
+    if (!t.runs.length || t.w < 2) return;
     const single = t.lines <= 1, pad = single ? Math.max(12, t.w * 0.08) : 6;
     let x = t.x, w = t.w + pad;
     if (t.align === "center") x -= pad / 2; else if (t.align === "right") x -= pad;
