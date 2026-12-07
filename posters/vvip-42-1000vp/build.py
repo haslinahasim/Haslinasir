@@ -12,7 +12,6 @@ P=[("12X","Formula 1","Nutritional Shake","RM130.58 / unit","RM1,566.96","f1-gro
 ("2X","ImmuLift","Blackcurrant","RM50.90 / unit","RM101.80","pc-145K.png")]
 SZ={'f1-group.png':'max-width:96%;max-height:94%','pc-0242.png':'height:82%','pc-2864.png':'height:82%','pc-3150.png':'height:84%','pc-0056.png':'height:84%','pc-145K.png':'height:96%','pc-3115.png':'height:94%','pc-0006.png':'height:98%','pc-0106.png':'height:94%','pc-0077.png':'height:94%','pc-0065.png':'height:94%'}
 cards="\n".join(f'<div class="card"><div class="ph"><img src="../vip-35/img/{i}" alt="{n}" style="{SZ.get(i,'height:80%')}"></div><div class="q">{q}</div><div class="vpc1">{VP[i]} VP</div><div class="b"><h3>{n}</h3><div class="s">{s}</div><hr><div class="u">{u}</div><div class="t">{t}</div></div></div>' for q,n,s,u,t,i in P)
-cards+='<div class="card vpc"><div class="vpi"><span>PAKEJ VVIP</span><b>11</b><i>PRODUK</i><strong>38 UNIT</strong></div></div>'
 pk='''<div class="pk"><h4>FAMILY CONSUMPTION · 8X TURBO &amp; 8 BULAN REENROL PROGRAM</h4><div class="tg">Pakej turun lebih 20 kg &amp; family consumption</div><ul>
 <li>Dapat diskaun 42% kekal seumur hidup di Herbalife</li><li>Boleh buat Turbo 8X cycle untuk fokus turun <span style="white-space:nowrap">15–20 kg</span></li><li>Makan sekeluarga</li><li>Reshape badan dengan Total Nutrition</li></ul></div>'''
 price='''<div class="price"><div class="r0"><span>JUMLAH VP</span><b>1,011.40 VP</b></div><div class="r1"><span>HARGA RETAIL</span><s>RM8,858.03</s></div><div class="r2"><span>Harga VVIP 42%</span><b>RM5,466.45</b></div>
