@@ -1,3 +1,4 @@
+VP={'f1-group.png': '287.40', 'pc-0242.png': '71.80', 'pc-0106.png': '139.80', 'pc-0006.png': '99.80', 'pc-0077.png': '65.90', 'pc-0065.png': '77.25', 'pc-3150.png': '97.50', 'pc-2864.png': '45.90', 'pc-0056.png': '87.10', 'pc-3115.png': '19.95', 'pc-145K.png': '19.00'}
 P=[("12X","Formula 1","Nutritional Shake","RM130.58 / unit","RM1,566.96","f1-group.png"),
 ("4X","Formula 3","Soy &amp; Whey Protein","RM110.19 / unit","RM440.76","pc-0242.png"),
 ("4X","Teamix 100g","Lemon &amp; Hibiscus","RM189.16 / unit","RM756.64","pc-0106.png"),
@@ -10,7 +11,7 @@ P=[("12X","Formula 1","Nutritional Shake","RM130.58 / unit","RM1,566.96","f1-gro
 ("1X","Multivitamin","&amp; Minerals","RM89.18 / unit","RM89.18","pc-3115.png"),
 ("2X","ImmuLift","Blackcurrant","RM50.90 / unit","RM101.80","pc-145K.png")]
 SZ={'f1-group.png':'max-width:92%;max-height:80%','pc-0242.png':'height:58%','pc-2864.png':'height:58%','pc-3150.png':'height:64%','pc-0056.png':'height:62%','pc-145K.png':'height:84%','pc-3115.png':'height:80%','pc-0006.png':'height:90%'}
-cards="\n".join(f'<div class="card"><div class="ph"><img src="../vip-35/img/{i}" alt="{n}" style="{SZ.get(i,'height:80%')}"></div><div class="q">{q}</div><div class="b"><h3>{n}</h3><div class="s">{s}</div><hr><div class="u">{u}</div><div class="t">{t}</div></div></div>' for q,n,s,u,t,i in P)
+cards="\n".join(f'<div class="card"><div class="ph"><img src="../vip-35/img/{i}" alt="{n}" style="{SZ.get(i,'height:80%')}"></div><div class="q">{q}</div><div class="vpc1">{VP[i]} VP</div><div class="b"><h3>{n}</h3><div class="s">{s}</div><hr><div class="u">{u}</div><div class="t">{t}</div></div></div>' for q,n,s,u,t,i in P)
 cards+='<div class="card vpc"><div class="vpi"><span>JUMLAH</span><b>1,011.40</b><i>VP</i><strong>✓ CUKUP 1000 VP</strong><em>11 produk · 38 unit</em></div></div>'
 pk='''<div class="pk"><h4>FAMILY CONSUMPTION · 8X TURBO &amp; 8 BULAN REENROL PROGRAM</h4><div class="tg">Pakej turun lebih 20 kg &amp; family consumption</div><ul>
 <li>Dapat diskaun 42% kekal seumur hidup di Herbalife</li><li>Boleh buat Turbo 8X cycle untuk fokus turun <span style="white-space:nowrap">15–20 kg</span></li><li>Makan sekeluarga</li><li>Reshape badan dengan Total Nutrition</li></ul></div>'''
@@ -97,7 +98,9 @@ css+='''
 .land .vpb{margin-top:10px}.land .vpb b{font-size:26px;padding:5px 26px}.land .vpi strong{font-size:15px;padding:4px 12px}
 .port .vpb{margin-top:10px}.port .vpb b{font-size:24px;padding:4px 24px}.port .vpi strong{font-size:12px;padding:3px 10px}
 .sq .vpb{margin-top:6px}.sq .vpb b{font-size:20px;padding:3px 20px}.sq .vpi strong{font-size:10px;padding:2px 8px;margin-top:4px}
-.land h1{font-size:66px;margin-top:6px}.land .body{margin-top:14px}'''
+.land h1{font-size:66px;margin-top:6px}.land .body{margin-top:14px}
+.vpc1{position:absolute;background:#F2C14E;color:#1a0a0a;font-weight:900;border-radius:7px;-webkit-text-stroke:.3px #1a0a0a}
+.land .vpc1{font-size:17px;padding:2px 9px;right:9px;top:9px}.port .vpc1{font-size:13px;padding:2px 7px;right:7px;top:7px}.sq .vpc1{font-size:11px;padding:1px 6px;right:6px;top:6px}'''
 def page(title,extra,body):
   return f'''<!DOCTYPE html><html lang="ms"><head><meta charset="utf-8"><title>{title}</title>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
