@@ -1,4 +1,4 @@
-VP={'f1-group.png': '23.95', 'pc-0242.png': '17.95', 'pc-0106.png': '34.95', 'pc-0006.png': '24.95', 'pc-2864.png': '22.95', 'pc-0056.png': '43.55', 'pc-145K.png': '9.50', 'pc-218K.png': '— ', 'pc-3115.png': '19.95', 'pc-0104.png': '20.50', 'pc-0065.png': '25.75', 'pc-3150.png': '48.75'}
+VP={'f1-group.png': '23.95', 'pc-0242.png': '17.95', 'pc-0106.png': '34.95', 'pc-0006.png': '24.95', 'pc-2864.png': '22.95', 'pc-0056.png': '43.55', 'pc-145K.png': '9.50', 'pc-218K.png': '22.30', 'pc-3115.png': '19.95', 'pc-0104.png': '20.50', 'pc-0065.png': '25.75', 'pc-3150.png': '48.75'}
 P=[('1X', 'Formula 1', 'Nutritional Shake', 'Harga retail', 'RM212.03', 'f1-group.png'),
 ('1X', 'Formula 3', 'Soy &amp; Whey Protein', 'Harga retail', 'RM174.41', 'pc-0242.png'),
 ('1X', 'Teamix 100g', 'Lemon &amp; Hibiscus', 'Harga retail', 'RM307.14', 'pc-0106.png'),
@@ -6,7 +6,7 @@ P=[('1X', 'Formula 1', 'Nutritional Shake', 'Harga retail', 'RM212.03', 'f1-grou
 ('1X', 'Mixed Fibre', 'with Inulin', 'Harga retail', 'RM203.00', 'pc-2864.png'),
 ('1X', 'Collagen Plus', 'Powder · Orange', 'Harga retail', 'RM372.04', 'pc-0056.png'),
 ('1X', 'ImmuLift', 'Blackcurrant', 'Harga retail', 'RM82.64', 'pc-145K.png'),
-('1X', 'TurmeriX', '336 mg', 'Harga retail', 'RM —', 'pc-218K.png'),
+('1X', 'TurmeriX', '336 mg', 'Harga retail', 'RM196.99', 'pc-218K.png'),
 ('1X', 'Multivitamin', '&amp; Minerals', 'Harga retail', 'RM144.80', 'pc-3115.png'),
 ('1X', 'Celactivo', 'Vegetable Capsule', 'Harga retail', 'RM166.30', 'pc-0104.png'),
 ('1X', 'Omega 3', 'Fish Oil', 'Harga retail', 'RM209.19', 'pc-0065.png'),
@@ -15,8 +15,8 @@ SZ={'pc-218K.png':'height:94%','pc-0104.png':'height:94%','f1-group.png':'width:
 cards="\n".join(f'<div class="card"><div class="ph"><img src="../vip-35/img/{i}" alt="{n}" style="{SZ.get(i,'height:80%')}"></div><div class="q">{q}</div><div class="vpc1">{VP[i]} VP</div><div class="b"><h3>{n}</h3><div class="s">{s}</div><hr><div class="u">{u}</div><div class="t">{t}</div></div></div>' for q,n,s,u,t,i in P)
 pk='''<div class="pk"><h4>SET KURUS CANTIK SIHAT · 12 PRODUK</h4><div class="tg">Nutrisi lengkap dari dalam</div><ul>
 <li>Shake, F3 &amp; Fibre bantu kawal berat badan</li><li>Teamix &amp; Aloe untuk tenaga &amp; penghadaman</li><li>Collagen untuk kulit cantik</li><li>ImmuLift, Multivitamin, Celactivo, Omega 3, TurmeriX &amp; Niteworks untuk badan sihat</li></ul></div>'''
-price='''<div class="price"><div class="r0"><span>JUMLAH VP</span><b>292.75 VP*</b></div><div class="r2"><span>HARGA RETAIL</span><b>RM2,521.32*</b></div>
-<div class="su">*Belum termasuk TurmeriX</div></div>'''
+price='''<div class="price"><div class="r0"><span>JUMLAH VP</span><b>315.05 VP</b></div><div class="r2"><span>HARGA RETAIL</span><b>RM2,718.31</b></div>
+<div class="su">12 produk · 1 unit setiap satu</div></div>'''
 free='<div class="free">Nak harga ahli? Tanya coach dalam group 💬</div>'
 fine='<div class="fine tn">TOTAL NUTRITION<small>Harga ikut senarai Herbalife 19 Mei 2026</small></div>'
 css='''*{box-sizing:border-box;margin:0;padding:0}
