@@ -70,6 +70,7 @@ Guna fail ini sebagai rujukan untuk setiap video baru.
 | Senarai bernombor dengan gambar | `senarai-*.py` | "7 sarapan", "7 senaman", dsb. |
 | Cara bancuh / langkah 1-2-3 + tip + CTA | `bancuh-collagen.py`, `bancuh-teamix-tablet.py`, `teamix-cara-kebaikan.py` | Tutorial produk |
 | **Panel produk atas + video kecil bawah** (tajuk hitam, kata kunci serlah kuning) | `bancuh-collagen-panel.py` | Gaya video contoh ("Most Valuable Skill") |
+| **Gaya video contoh — video turun ke bawah** (panel atas: tajuk putih outline hitam, kata kunci kuning/cyan, langkah bertukar, gambar produk) | `shake-summer-berry-gaya-contoh.py` | Video resipi/tutorial — klien minta "nak video mcm ni" untuk video shake |
 | Babak showcase produk (grid kad putih, pop satu-satu) | dalam `bancuh-teamix-tablet.py` (`prod_frame`) | Tunjuk produk sebelum CTA |
 | Travel vlog (klip + gambar Ken Burns, xfade, label pil emas, tag atas, kad penutup kabur) | `day2-osaka.py`, `usj-osaka.py`, `tea-ceremony.py`, `ambil-produk-hq.py` (+ `*-segmen.sh`) | Gabung banyak klip/gambar |
 | Slow-motion travel | `travel-slowmo.py` | Klip travel dengan font menarik |
