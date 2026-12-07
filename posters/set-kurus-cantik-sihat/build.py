@@ -16,7 +16,7 @@ cards="\n".join(f'<div class="card"><div class="ph"><img src="../vip-35/img/{i}"
 pk='''<div class="pk"><h4>SET KURUS CANTIK SIHAT · 12 PRODUK</h4><div class="tg">Nutrisi lengkap dari dalam</div><ul>
 <li>Shake, F3 &amp; Fibre bantu kawal berat badan</li><li>Teamix &amp; Aloe untuk tenaga &amp; penghadaman</li><li>Collagen untuk kulit cantik</li><li>ImmuLift, Multivitamin, Celactivo, Omega 3, TurmeriX &amp; Niteworks untuk badan sihat</li></ul></div>'''
 price=''
-free='<div class="free">Nak tahu lebih lanjut? Tanya coach dalam group 💬</div>'
+free=''
 fine='<div class="vpline">Jumlah VP: <b>315.05 VP</b> · 12 produk · 1 unit setiap satu</div><div class="fine tn">TOTAL NUTRITION<small>VP ikut senarai Herbalife 19 Mei 2026</small></div>'
 css='''*{box-sizing:border-box;margin:0;padding:0}
 body{background:#000;font-family:'Liberation Sans',Arial,sans-serif;color:#fff}
@@ -111,8 +111,8 @@ css+='''
 .ph img{top:51%!important}
 .land .b .s,.port .b .s{display:none}
 .port .fine.tn{font-size:0!important;-webkit-text-stroke:0!important;margin:6px 0 0!important}.port .fine.tn small{font-size:11px}
-.port .ph{height:184px!important}.land .ph{min-height:0}
-.sq .ph{height:150px!important}.sq h1{font-size:48px!important;margin-top:4px!important}.sq .vpb{margin-top:4px!important}.sq .vpb b{font-size:17px!important;padding:2px 16px!important}
+.port .ph{height:204px!important}.land .ph{min-height:0}
+.sq .ph{height:166px!important}.sq h1{font-size:48px!important;margin-top:4px!important}.sq .vpb{margin-top:4px!important}.sq .vpb b{font-size:17px!important;padding:2px 16px!important}
 .sq .b{padding:4px 10px 5px!important}.sq .b hr{margin:3px 0 2px!important}.sq .grid{margin-top:8px!important}
 .sq .pk{padding:10px 16px!important}.sq .pk li{margin-top:4px!important}.sq .price{padding:9px 16px!important}.sq .row{margin-top:8px!important}.sq .free{margin-top:8px!important;padding:8px!important}
 .b hr,.b .u,.b .t{display:none!important}
