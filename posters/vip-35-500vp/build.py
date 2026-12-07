@@ -40,7 +40,7 @@ h1{text-align:center;font-weight:900;letter-spacing:-1px;line-height:1;white-spa
 .free{background:linear-gradient(90deg,#f3b9a0,#f7c9b3);color:#3a1208;text-align:center;font-weight:700;border-radius:16px}
 .fine{color:#8a8a8e}
 .top img.w{display:block}
-.vp{display:none!important}
+
 .vp{position:absolute;right:10px;top:12px;background:#F2C14E;color:#1a0a0a;font-weight:900;border-radius:7px;-webkit-text-stroke:.3px #1a0a0a}
 .vpb{text-align:center}.vpb b{display:inline-block;background:#F2C14E;color:#1a0a0a;font-weight:900;border-radius:40px;letter-spacing:2px;-webkit-text-stroke:.6px #1a0a0a}
 .price .r0{display:flex;justify-content:space-between;align-items:center;font-weight:700;background:#F2C14E;color:#1a0a0a;border-radius:8px}.price .r0 b{font-weight:900}
