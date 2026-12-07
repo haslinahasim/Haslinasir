@@ -1,23 +1,24 @@
 VP={'f1-group.png': '23.95', 'pc-0242.png': '17.95', 'pc-0106.png': '34.95', 'pc-0006.png': '24.95', 'pc-2864.png': '22.95', 'pc-0056.png': '43.55', 'pc-145K.png': '9.50', 'pc-218K.png': '22.30', 'pc-3115.png': '19.95', 'pc-0104.png': '20.50', 'pc-0065.png': '25.75', 'pc-3150.png': '48.75'}
-P=[('1X', 'Formula 1', 'Nutritional Shake', '', '', 'f1-group.png'),
-('1X', 'Formula 3', 'Soy &amp; Whey Protein', '', '', 'pc-0242.png'),
-('1X', 'Teamix 100g', 'Lemon &amp; Hibiscus', '', '', 'pc-0106.png'),
-('1X', 'Herbal Aloe', 'Concentrate', '', '', 'pc-0006.png'),
-('1X', 'Mixed Fibre', 'with Inulin', '', '', 'pc-2864.png'),
-('1X', 'Collagen Plus', 'Powder · Orange', '', '', 'pc-0056.png'),
-('1X', 'ImmuLift', 'Blackcurrant', '', '', 'pc-145K.png'),
-('1X', 'TurmeriX', '336 mg', '', '', 'pc-218K.png'),
-('1X', 'Multivitamin', '&amp; Minerals', '', '', 'pc-3115.png'),
-('1X', 'Celactivo', 'Vegetable Capsule', '', '', 'pc-0104.png'),
-('1X', 'Omega 3', 'Fish Oil', '', '', 'pc-0065.png'),
-('1X', 'Niteworks', 'Powder Mix', '', '', 'pc-3150.png')]
+P=[('1X', 'Formula 1', 'Nutritional Shake', 'Retail <s>RM212.03</s>', '<small>25%</small> RM163.55', 'f1-group.png'),
+('1X', 'Formula 3', 'Soy &amp; Whey Protein', 'Retail <s>RM174.41</s>', '<small>25%</small> RM136.18', 'pc-0242.png'),
+('1X', 'Teamix 100g', 'Lemon &amp; Hibiscus', 'Retail <s>RM307.14</s>', '<small>25%</small> RM236.91', 'pc-0106.png'),
+('1X', 'Herbal Aloe', 'Concentrate', 'Retail <s>RM228.15</s>', '<small>25%</small> RM175.98', 'pc-0006.png'),
+('1X', 'Mixed Fibre', 'with Inulin', 'Retail <s>RM203.00</s>', '<small>25%</small> RM156.58', 'pc-2864.png'),
+('1X', 'Collagen Plus', 'Powder · Orange', 'Retail <s>RM372.04</s>', '<small>25%</small> RM286.97', 'pc-0056.png'),
+('1X', 'ImmuLift', 'Blackcurrant', 'Retail <s>RM82.64</s>', '<small>25%</small> RM63.74', 'pc-145K.png'),
+('1X', 'TurmeriX', '336 mg', 'Retail <s>RM196.99</s>', '<small>25%</small> RM151.95', 'pc-218K.png'),
+('1X', 'Multivitamin', '&amp; Minerals', 'Retail <s>RM144.80</s>', '<small>25%</small> RM111.69', 'pc-3115.png'),
+('1X', 'Celactivo', 'Vegetable Capsule', 'Retail <s>RM166.30</s>', '<small>25%</small> RM128.27', 'pc-0104.png'),
+('1X', 'Omega 3', 'Fish Oil', 'Retail <s>RM209.19</s>', '<small>25%</small> RM161.36', 'pc-0065.png'),
+('1X', 'Niteworks', 'Powder Mix', 'Retail <s>RM421.62</s>', '<small>25%</small> RM325.22', 'pc-3150.png')]
 SZ={'pc-218K.png':'height:94%','pc-0104.png':'height:94%','f1-group.png':'width:auto;height:88%;max-width:96%;max-height:88%','pc-0242.png':'height:82%','pc-2864.png':'height:82%','pc-3150.png':'height:84%','pc-0056.png':'height:84%','pc-145K.png':'height:96%','pc-3115.png':'height:94%','pc-0006.png':'height:98%','pc-0106.png':'height:94%','pc-0077.png':'height:94%','pc-0065.png':'height:94%'}
 cards="\n".join(f'<div class="card"><div class="ph"><img src="../vip-35/img/{i}" alt="{n}" style="{SZ.get(i,'height:80%')}"></div><div class="q">{q}</div><div class="vpc1">{VP[i]} VP</div><div class="b"><h3>{n}</h3><div class="s">{s}</div><hr><div class="u">{u}</div><div class="t">{t}</div></div></div>' for q,n,s,u,t,i in P)
 pk='''<div class="pk"><h4>SET KURUS CANTIK SIHAT · 12 PRODUK</h4><div class="tg">Nutrisi lengkap dari dalam</div><ul>
 <li>Shake, F3 &amp; Fibre bantu kawal berat badan</li><li>Teamix &amp; Aloe untuk tenaga &amp; penghadaman</li><li>Collagen untuk kulit cantik</li><li>ImmuLift, Multivitamin, Celactivo, Omega 3, TurmeriX &amp; Niteworks untuk badan sihat</li></ul></div>'''
-price='''<div class="price vbox"><span>JUMLAH VP</span><b>315.05</b><i>VP</i><em>12 produk · 1 unit setiap satu</em></div>'''
+price='''<div class="price"><div class="r0"><span>JUMLAH VP</span><b>315.05 VP</b></div><div class="r1"><span>HARGA RETAIL</span><s>RM2,718.31</s></div><div class="r2"><span>Harga 25%</span><b>RM2,098.40</b></div>
+<div class="jimat">JIMAT RM619.91</div><div class="su">+ Aktivasi akaun member <b>RM64.80</b> <span style="white-space:nowrap">*jika belum sign up</span></div></div>'''
 free='<div class="free">Nak tahu lebih lanjut? Tanya coach dalam group 💬</div>'
-fine='<div class="fine tn">TOTAL NUTRITION<small>VP ikut senarai Herbalife 19 Mei 2026</small></div>'
+fine='<div class="fine tn">TOTAL NUTRITION<small>Harga ikut senarai Herbalife 19 Mei 2026</small></div>'
 css='''*{box-sizing:border-box;margin:0;padding:0}
 body{background:#000;font-family:'Liberation Sans',Arial,sans-serif;color:#fff}
 .poster{position:relative;overflow:hidden;background:radial-gradient(ellipse at 0% 0%,#6b0f14 0%,#2a0608 38%,#0b0b0c 70%);display:flex;flex-direction:column}
@@ -111,12 +112,12 @@ css+='''
 .ph img{top:51%!important}
 .land .b .s,.port .b .s{display:none}
 .port .fine.tn{font-size:0!important;-webkit-text-stroke:0!important;margin:6px 0 0!important}.port .fine.tn small{font-size:11px}
-.port .ph{height:196px!important}.land .ph{min-height:0}
+.port .ph{height:136px!important}.land .ph{min-height:0}
 .sq .ph{height:116px!important}.sq h1{font-size:48px!important;margin-top:4px!important}.sq .vpb{margin-top:4px!important}.sq .vpb b{font-size:17px!important;padding:2px 16px!important}
 .sq .b{padding:4px 10px 5px!important}.sq .b hr{margin:3px 0 2px!important}.sq .grid{margin-top:8px!important}
 .sq .pk{padding:10px 16px!important}.sq .pk li{margin-top:4px!important}.sq .price{padding:9px 16px!important}.sq .row{margin-top:8px!important}.sq .free{margin-top:8px!important;padding:8px!important}
-.b hr,.b .u,.b .t{display:none!important}
-.land .b .s,.port .b .s,.sq .b .s{display:block!important}
+.b .u s{text-decoration-color:#e0262d;text-decoration-thickness:2px;color:#b9b9bd}.b .t small{font-size:.6em;background:#F2C14E;color:#1a0a0a;border-radius:5px;padding:1px 6px;margin-right:6px;vertical-align:middle;-webkit-text-stroke:0}
+.port .b .s,.sq .b .s{display:none!important}
 .land .b{padding:12px 16px 14px!important}.land .b h3{font-size:27px!important}.land .b .s{font-size:17px!important;margin-top:4px}
 .port .b{padding:10px 12px 12px!important}.port .b h3{font-size:22px!important}.port .b .s{font-size:14px!important;margin-top:3px}
 .sq .b{padding:7px 10px 9px!important}.sq .b h3{font-size:19px!important}.sq .b .s{font-size:12px!important;margin-top:2px}
