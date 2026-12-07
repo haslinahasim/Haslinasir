@@ -10,7 +10,7 @@ P=[("12X","Formula 1","Nutritional Shake","RM130.58 / unit","RM1,566.96","f1-gro
 ("2X","Collagen Plus","Powder · Orange","RM229.13 / unit","RM458.26","pc-0056.png"),
 ("1X","Multivitamin","&amp; Minerals","RM89.18 / unit","RM89.18","pc-3115.png"),
 ("2X","ImmuLift","Blackcurrant","RM50.90 / unit","RM101.80","pc-145K.png")]
-SZ={'f1-group.png':'max-width:96%;max-height:94%','pc-0242.png':'height:82%','pc-2864.png':'height:82%','pc-3150.png':'height:84%','pc-0056.png':'height:84%','pc-145K.png':'height:96%','pc-3115.png':'height:94%','pc-0006.png':'height:98%','pc-0106.png':'height:94%','pc-0077.png':'height:94%','pc-0065.png':'height:94%'}
+SZ={'f1-group.png':'width:auto;height:88%;max-width:96%;max-height:88%','pc-0242.png':'height:82%','pc-2864.png':'height:82%','pc-3150.png':'height:84%','pc-0056.png':'height:84%','pc-145K.png':'height:96%','pc-3115.png':'height:94%','pc-0006.png':'height:98%','pc-0106.png':'height:94%','pc-0077.png':'height:94%','pc-0065.png':'height:94%'}
 cards="\n".join(f'<div class="card"><div class="ph"><img src="../vip-35/img/{i}" alt="{n}" style="{SZ.get(i,'height:80%')}"></div><div class="q">{q}</div><div class="vpc1">{VP[i]} VP</div><div class="b"><h3>{n}</h3><div class="s">{s}</div><hr><div class="u">{u}</div><div class="t">{t}</div></div></div>' for q,n,s,u,t,i in P)
 pk='''<div class="pk"><h4>FAMILY CONSUMPTION · 8X TURBO &amp; 8 BULAN REENROL PROGRAM</h4><div class="tg">Pakej turun lebih 20 kg &amp; family consumption</div><ul>
 <li>Dapat diskaun 42% kekal seumur hidup di Herbalife</li><li>Boleh buat Turbo 8X cycle untuk fokus turun <span style="white-space:nowrap">15–20 kg</span></li><li>Makan sekeluarga</li><li>Reshape badan dengan Total Nutrition</li></ul></div>'''
@@ -108,7 +108,7 @@ css+='''
 .land .vpi b{font-size:110px!important}.port .vpi b{font-size:80px!important}.sq .vpi b{font-size:64px!important}
 .land .vpi strong{font-size:22px;padding:5px 16px}.port .vpi strong{font-size:16px;padding:4px 12px}.sq .vpi strong{font-size:13px;padding:3px 10px}
 .land .side{gap:14px!important}.land .fine.tn{font-size:32px!important}.land .price{padding:16px 24px!important}.land .pk{padding:18px 24px!important}
-.ph img{top:53%!important}
+.ph img{top:51%!important}
 .land .b .s,.port .b .s{display:none}
 .port .fine.tn{font-size:0!important;-webkit-text-stroke:0!important;margin:6px 0 0!important}.port .fine.tn small{font-size:11px}
 .port .ph{height:122px!important}.land .ph{min-height:0}
