@@ -9,8 +9,8 @@ P=[('1X', 'Formula 1', 'Hidangan seimbang, bantu kawal berat badan', '', '', 'f1
 ('1X', 'TurmeriX', 'Sokong kesihatan sendi', '', '', 'pc-218K.png'),
 ('1X', 'Multivitamin', 'Vitamin &amp; mineral harian', '', '', 'pc-3115.png'),
 ('1X', 'Celactivo', 'Bantu metabolisme tenaga &amp; antioksidan', '', '', 'pc-0104.png'),
-('1X', 'Omega 3', 'Sokong kesihatan jantung', '', '', 'pc-0065.png'),
-('1X', 'Niteworks', 'Sokong peredaran darah', '', '', 'pc-3150.png')]
+('1X', 'Omega 3', 'EPA &amp; DHA, bantu kekalkan badan sihat', '', '', 'pc-0065.png'),
+('1X', 'Niteworks', 'Sokong badan sihat &amp; antioksidan', '', '', 'pc-3150.png')]
 SZ={'pc-218K.png':'height:94%','pc-0104.png':'height:94%','f1-group.png':'width:auto;height:88%;max-width:96%;max-height:88%','pc-0242.png':'height:82%','pc-2864.png':'height:82%','pc-3150.png':'height:84%','pc-0056.png':'height:84%','pc-145K.png':'height:96%','pc-3115.png':'height:94%','pc-0006.png':'height:98%','pc-0106.png':'height:94%','pc-0077.png':'height:94%','pc-0065.png':'height:94%'}
 cards="\n".join(f'<div class="card"><div class="ph"><img src="../vip-35/img/{i}" alt="{n}" style="{SZ.get(i,'height:80%')}"></div><div class="q">{q}</div><div class="vpc1">{VP[i]} VP</div><div class="b"><h3>{n}</h3><div class="s">{s}</div><hr><div class="u">{u}</div><div class="t">{t}</div></div></div>' for q,n,s,u,t,i in P)
 pk='''<div class="pk"><h4>SET KURUS CANTIK SIHAT · 12 PRODUK</h4><div class="tg">Nutrisi lengkap dari dalam</div><ul>
