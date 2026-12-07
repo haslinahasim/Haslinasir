@@ -15,7 +15,7 @@ cards+='<div class="card vpc"><div class="vpi"><span>JUMLAH</span><b>1,011.40</b
 pk='''<div class="pk"><h4>FAMILY CONSUMPTION · 8X TURBO &amp; 8 BULAN REENROL PROGRAM</h4><div class="tg">Pakej turun lebih 20 kg &amp; family consumption</div><ul>
 <li>Dapat diskaun 42% kekal seumur hidup di Herbalife</li><li>Boleh buat Turbo 8X cycle untuk fokus turun <span style="white-space:nowrap">15–20 kg</span></li><li>Makan sekeluarga</li><li>Reshape badan dengan Total Nutrition</li></ul></div>'''
 price='''<div class="price"><div class="r1"><span>HARGA RETAIL</span><s>RM8,858.03</s></div><div class="r2"><span>Harga VVIP 42%</span><b>RM5,466.45</b></div>
-<div class="jimat">JIMAT RM3,391.58</div></div>'''
+<div class="jimat">JIMAT RM3,391.58</div><div class="su">+ Aktivasi akaun member <b>RM64.80</b> <span style="white-space:nowrap">*jika belum sign up</span></div></div>'''
 free='<div class="free">FREE dalam group 8 bulan &amp; all access semua program di TPFM</div>'
 fine='<div class="fine tn">TOTAL NUTRITION<small>Harga ikut senarai Herbalife 19 Mei 2026</small></div>'
 css='''*{box-sizing:border-box;margin:0;padding:0}
@@ -90,7 +90,7 @@ css+='''
 .sq .vpi span{font-size:13px}.sq .vpi b{font-size:52px}.sq .vpi i{font-size:22px}.sq .vpi em{font-size:11px}
 .sq h1{font-size:52px}.sq .row{margin-top:10px}.sq .free{margin-top:10px;padding:9px}
 
-.port .ph{height:112px!important}.sq .ph{height:88px!important}.sq .b .s{display:none}
+.port .ph{height:106px!important}.sq .ph{height:88px!important}.sq .b .s{display:none}
 .land .vpi b{font-size:64px!important}.port .vpi b{font-size:54px!important}.sq .vpi b{font-size:44px!important}
 .vpb{text-align:center}.vpb b{display:inline-block;background:#F2C14E;color:#1a0a0a;font-weight:900;border-radius:40px;letter-spacing:2px;-webkit-text-stroke:.6px #1a0a0a}
 .vpi strong{display:inline-block;background:#1a0a0a;color:#F2C14E;font-weight:900;border-radius:20px;margin-top:6px}
