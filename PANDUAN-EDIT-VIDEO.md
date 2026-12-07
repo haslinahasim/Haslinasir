@@ -27,6 +27,7 @@ Guna fail ini sebagai rujukan untuk setiap video baru.
 | Gambar | Lebih suka **gambar sebenar** (Canva AI) berbanding emoji/ikon. |
 | Kandungan orang lain | Bila sumber milik creator lain → **bina semula** dengan visual sendiri dalam BM. Jangan guna rakaman/suara/jenama creator asal. |
 | Ayat terjemahan | Mesti natural. Contoh ditegur: "Itu bukan makan bersih, itu kebuluran" → "Maksudnya tak makan, iaitu kebuluran." Elak terjemahan literal. |
+| Nampak asli | Klien tak suka panel/latar palsu ("tak cantik, tak nampak real"). Kekalkan video penuh skrin & **bunyi asal** ("suara saya nak"); tambah teks sahaja. |
 | Fakta | Jangan reka fakta. Jika tak pasti (contoh hari ke berapa trip, nama tempat), guna label neutral dan tanya. |
 
 ## 3. CTA yang digunakan
