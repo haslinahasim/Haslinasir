@@ -44,7 +44,7 @@ h1 em{font-style:italic;color:var(--gold)}
 .nm{font-weight:600;color:var(--brown);line-height:1.15;white-space:nowrap}
 .ds{color:var(--brown2);line-height:1.3}
 .cta{background:var(--gold);color:#24150E;border-radius:60px;font-weight:500;text-align:center}
-.cta b{color:#7A1F12;font-weight:600}
+.cta b{color:#24150E;font-weight:700}
 .fine{color:var(--sand);text-align:center}
 '''
 SIZES = {
@@ -98,7 +98,7 @@ BG = ('<div class="bg"><div class="blob b1"></div><div class="blob b2"></div><di
 body = BG + ('<div class="tag">FORMULA 1 SHAKE</div><h1>7 Perasa <em>Herbalife</em></h1>'
         '<div class="sec">★ BEST SELLER ★</div><div class="row b">' + ''.join(card(*p, True) for p in BEST) + '</div>'
         '<div class="sec">PERASA LAIN</div><div class="row o">' + ''.join(card(*p, False) for p in OTHER) + '</div>'
-        '<div class="cta">Nak cuba perasa mana? <b>Tanya dalam group</b> 💬</div>'
+        '<div class="cta"><b>Pilih perisa pilihan anda</b> 🥤</div>'
         '<div class="fine">Formula 1 Nutritious Mixed Soy Protein Drink</div>')
 for name, (w, h, extra) in SIZES.items():
     open(f'{name}.html', 'w').write(f'''<!DOCTYPE html><html lang="ms"><head><meta charset="utf-8"><title>7 Perasa Herbalife ({name})</title>
