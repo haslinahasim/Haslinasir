@@ -27,7 +27,7 @@ tentang masalah dan topik wanita. Setiap slide:
    - Slide kedua terakhir boleh jadi `list` (tips praktikal) atau `quote` (ayat menyentuh hati).
    - Bertimbang rasa & empati — jangan body-shaming, jangan janji keputusan perubatan/berat tertentu.
    - Guna `*perkataan*` untuk highlight italic berwarna (1 highlight setiap tajuk sudah cukup).
-3. **Pilih tema** ikut mood topik (lihat jadual). Jika user tak sebut, pilih `blush`.
+3. **Tema: SENTIASA guna `nude` (krim & coklat)** — ini warna tetap jenama Coach Haslina supaya feed IG seragam. Guna tema lain HANYA jika user minta secara khusus.
 4. **Tulis fail JSON** (format di bawah) dalam scratchpad atau folder kerja, kemudian render:
    ```bash
    node .claude/skills/carousel-wanita/scripts/render.js <content.json> <output-dir>
@@ -50,7 +50,7 @@ tentang masalah dan topik wanita. Setiap slide:
 ```json
 {
   "handle": "@coach_haslina.nasir",
-  "theme": "blush",
+  "theme": "nude",
   "cta": "kurus",
   "slides": [
     { "type": "cover", "kicker": "Khas untuk wanita", "title": "5 Sebab Berat *Susah Turun*", "subtitle": "No. 3 ramai tak perasan…" },
@@ -98,9 +98,9 @@ Format teks: `*italic berwarna*`, `**tebal**`, `\n` untuk baris baru.
 
 | Tema | Mood | Sesuai untuk |
 |---|---|---|
-| `blush` | Pink lembut | Default, berat badan, self-love |
+| `blush` | Pink lembut | Hanya jika diminta |
 | `mauve` | Ungu-pink dusty | Hormon, haid, emosi |
-| `nude` | Krim/beige | Gaya hidup, tips harian, elegan |
+| `nude` | Krim & coklat (**DEFAULT / tetap**) | Semua post Coach Haslina |
 | `lavender` | Lavender | Stres, tidur, kesihatan mental |
 | `peach` | Peach ceria | Motivasi, kejayaan klien, energy |
 | `sage` | Hijau sage | Pemakanan, natural, detox |

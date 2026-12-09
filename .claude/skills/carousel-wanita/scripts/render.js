@@ -306,7 +306,7 @@ async function main() {
   cfg.label = cfg.label || 'Coach Haslina';
   cfg.cta = cfg.cta || 'kurus';
   cfg._dir = path.dirname(path.resolve(input));
-  const t = THEMES[cfg.theme] || THEMES.blush;
+  const t = THEMES[cfg.theme] || THEMES.nude;
 
   const slides = [...(cfg.slides || [])];
   if (!slides.length) throw new Error('No slides in content file');
