@@ -123,7 +123,7 @@ b{font-weight:600}
 .center .divider{margin:34px auto}
 
 /* photo cover */
-.photo{position:absolute;inset:0;background-size:cover;z-index:1}
+.photo{position:absolute;inset:0;background-size:cover;background-repeat:no-repeat;z-index:1}
 .photo-fade{position:absolute;inset:0;z-index:2;background:
   linear-gradient(180deg,${t.bg1}F5 0%,${t.bg1}D0 10%,${t.bg1}00 22%,${t.bg1}00 46%,${t.bg1}E6 64%,${t.bg1} 76%,${t.bg2} 100%)}
 .area-photo{position:absolute;left:100px;right:100px;bottom:150px;z-index:4;display:flex;flex-direction:column}
