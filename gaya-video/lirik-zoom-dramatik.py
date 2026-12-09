@@ -118,11 +118,11 @@ while True:
             if k in DRAMA and t >= DRAMA_AT[k]:
                 lt = t - DRAMA_AT[k]
                 if lt < 0.08: img = Image.blend(img, Image.new("RGBA", (W, H), (255, 255, 255, 255)), 0.55 * (1 - lt / 0.08))
-                q = ease(lt / 0.2); paste(img, BIG[k], CX, 1380, q, 1.4 - 0.4 * q)
+                q = ease(lt / 0.2); paste(img, BIG[k], CX, 1230, q, 1.4 - 0.4 * q)
             else:
-                p = ease(lt / 0.15); paste(img, im, CX, 1440, p, 0.96 + 0.04 * p)
+                p = ease(lt / 0.15); paste(img, im, CX, 1250, p, 0.96 + 0.04 * p)
             break
     if t >= CTA_AT:
-        p = ease((t - CTA_AT) / 0.6); paste(img, CTA, W / 2, 1260 + 30 * (1 - p), p, 0.95 + 0.05 * p)
+        p = ease((t - CTA_AT) / 0.6); paste(img, CTA, W / 2, 1200 + 30 * (1 - p), p, 0.95 + 0.05 * p)
     enc.stdin.write(img.convert("RGB").tobytes()); n += 1
 enc.stdin.close(); enc.wait(); print("frames", n, "->", OUT)
