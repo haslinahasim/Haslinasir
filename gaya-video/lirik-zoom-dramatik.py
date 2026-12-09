@@ -67,6 +67,17 @@ DRAMA_AT = {2: 4.15, 8: 16.38, 11: 23.4, 14: 29.6}
 import math, random
 random.seed(3)
 AX, AY = 540, 650        # zoom anchor on the face
+def scat(word, ang):
+    f = F(BLK, 92); d = ImageDraw.Draw(Image.new("RGBA", (1, 1))); l, tp, r, b = d.textbbox((0, 0), word, font=f, stroke_width=8)
+    w, h = r - l + 80, b - tp + 110; im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    sh = Image.new("RGBA", im.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).text((40 - l, 76 - tp), word, font=f, fill=(0, 0, 0, 220), stroke_width=10, stroke_fill=(0, 0, 0, 220))
+    im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(8))); dd = ImageDraw.Draw(im)
+    dd.text((w / 2, 30), "tak nak", font=F(PFI, 46), fill=GOLD, anchor="mm", stroke_width=3, stroke_fill=(0, 0, 0))
+    dd.text((40 - l, 70 - tp), word, font=f, fill=WHITE, stroke_width=7, stroke_fill=(0, 0, 0))
+    y0 = 70 + (b - tp) / 2 + 4; dd.line([(28, y0 + 14), (w - 28, y0 - 14)], fill=(0, 0, 0), width=20); dd.line([(28, y0 + 14), (w - 28, y0 - 14)], fill=(230, 30, 40), width=12)
+    return im.rotate(ang, resample=Image.BICUBIC, expand=True)
+SCAT_A, SCAT_B = 14.48, 16.35
+SCAT = [(14.48, scat("GULA", 8), 780, 520), (15.02, scat("ROTI", -7), 215, 800), (15.66, scat("PASTA", 6), 770, 1060)]
 def zoom_at(t):
     k = next((i for i, (a, b, _) in enumerate(CIMG) if a <= t < b), None)
     if k is None: return 1.0 + 0.03 * min(max(t - 31.0, 0) / 4, 1), 0, 0
@@ -119,6 +130,10 @@ while True:
                 lt = t - DRAMA_AT[k]
                 if lt < 0.08: img = Image.blend(img, Image.new("RGBA", (W, H), (255, 255, 255, 255)), 0.55 * (1 - lt / 0.08))
                 q = ease(lt / 0.2); paste(img, BIG[k], CX, 1230, q, 1.4 - 0.4 * q)
+            elif SCAT_A <= t < SCAT_B:
+                for st, si, sx, sy in SCAT:
+                    if t >= st:
+                        q = ease((t - st) / 0.18); paste(img, si, sx, sy, min(1, q * 1.5), 1.5 - 0.5 * q)
             else:
                 p = ease(lt / 0.15); paste(img, im, CX, 1250, p, 0.96 + 0.04 * p)
             break
