@@ -12,7 +12,7 @@ F = lambda p, s: ImageFont.truetype(p, s)
 WHITE, GOLD, PINK, GREEN = (255, 255, 255), (255, 214, 120), (255, 160, 190), (140, 220, 90)
 ease = lambda v: 1 - (1 - min(max(v, 0), 1)) ** 3
 CX = (W - 60) / 2
-HOLD = 13.4                                 # freeze-frame tail for tip + CTA
+HOLD = 12.0                                 # freeze-frame tail for tip + CTA
 DUR = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", SRC], capture_output=True, text=True).stdout)
 TOTAL = DUR + HOLD
 
@@ -44,7 +44,7 @@ TITLE_END = 3.0
 STEPS = [(3.1, 5.3, step("1", "Guna air biasa,", "BUKAN air sejuk, nanti berketul!", True), 1350),
          (5.4, 10.0, step("2", "Whisk sampai sebati"), 1350),
          (10.1, DUR + 0.2, step("3", "Lepas tu, letak ice cube"), 1350)]
-TIP_AT = DUR + 0.3; CTA_AT = 21.3
+TIP_AT = DUR + 0.3; CTA_AT = 20.3
 TIP = [(txt("Tip:", F(GV, 120), PINK, True), 560, 0.0), (txt("Paling best minum", F(PF, 80), WHITE), 700, 0.3),
        (txt("waktu PAGI", F(BLK, 120), GOLD), 840, 0.6), (txt("masa perut kosong", F(PFI, 70), WHITE), 975, 0.9)]
 def cta():

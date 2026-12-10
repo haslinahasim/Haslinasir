@@ -115,6 +115,13 @@ Video siap disimpan dalam `video-siap/`. Gambar AI dalam `gaya-video/gambar-*/`.
 - `media.canva.com` disekat — guna fail blob dari tool-results.
 - Untuk produk Herbalife sebenar → **jangan jana**; ambil dari gambar/klip klien (crop) supaya label Malaysia tepat.
 
+### Narration suara AI (ElevenLabs)
+- Klien ada akaun ElevenLabs (Starter). API key disimpan sebagai network secret untuk `api.elevenlabs.io` (header `xi-api-key`) — jangan minta/tampal key dalam chat.
+- Suara klon: "Coach Haslina" (dari rakaman 47s klien). Model `eleven_multilingual_v2`, `language_code: ms`, endpoint `/with-timestamps` untuk masa perkataan.
+- **Ejaan ikut sebutan Malaysia dalam skrip TTS**: tulis "prodak" (bukan "produk") — klien kata "produk" bunyi Indonesia. Teks di skrin kekal ejaan betul.
+- Selaraskan narration dengan babak: potong audio & sisip jeda supaya ayat tip/CTA jatuh tepat pada kad.
+- Jangan commit fail profil/sampel suara ke GitHub (maklumat sensitif).
+
 ### Fon
 - Fon Google (woff2) di `/root/.fonts/` (Playfair Display, Playfair Italic, Great Vibes). PIL boleh baca woff2.
 - Inter Display di `/usr/share/fonts/opentype/inter/`.
