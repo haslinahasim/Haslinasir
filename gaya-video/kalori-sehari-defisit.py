@@ -22,16 +22,16 @@ TARGET = 1500
 words = json.load(open("words.json"))
 NARR_END = words[-1]["e"]; TOTAL = NARR_END + 2.0
 # (start, add-time, photo, label, quote, clock, emoji, kcal)
-ITEMS = [(7.0, 10.8, "Roti Bakar Kaya", "Roti Bakar Kaya", "“tak makan nasi…”", "8:00 PAGI", "☀️", 300),
-         (12.1, 14.6, "Kopi 3 Dalam 1", "Kopi 3 Dalam 1", "", "10:00 PAGI", "☀️", 120),
-         (15.6, 18.8, "Biskut Kering", "Biskut (4 keping)", "“lapar sikit…”", "11:00 PAGI", "☀️", 160),
-         (19.9, 23.3, "Roti Canai", "Roti Canai (2 keping)", "“tak nak nasi kan…”", "1:00 TENGAH HARI", "🌞", 650),
-         (24.8, 26.1, "Teh Tarik", "Teh Tarik", "", "4:00 PETANG", "🌤️", 200),
-         (26.9, 27.8, "Kerepek", "Kerepek", "", "4:00 PETANG", "🌤️", 250),
-         (29.3, 31.4, "Karipap", "Karipap (2 biji)", "", "6:00 PETANG", "🌇", 260),
-         (32.7, 35.2, "Maggi Goreng", "Maggi Goreng", "“makan sikit je…”", "9:00 MALAM", "🌙", 450),
-         (36.6, 39.3, "Biskut Kering", "Biskut lagi", "“sambil tengok drama…”", "11:00 MALAM", "🌙", 160)]
-TOTAL_AT, CTA_AT = 40.7, 46.2
+ITEMS = [(6.76, 10.68, "Roti Bakar Kaya", "Roti Bakar Kaya", "“tak makan nasi…”", "8:00 PAGI", "☀️", 300),
+         (11.8, 14.12, "Kopi 3 Dalam 1", "Kopi 3 Dalam 1", "", "10:00 PAGI", "☀️", 120),
+         (15.16, 18.04, "Biskut Kering", "Biskut (4 keping)", "“lapar sikit…”", "11:00 PAGI", "☀️", 160),
+         (19.12, 22.45, "Bihun Goreng", "Bihun Goreng (1 pinggan)", "“tak nak nasi kan…”", "1:00 TENGAH HARI", "🌞", 500),
+         (23.53, 24.68, "Teh Tarik", "Teh Tarik", "", "4:00 PETANG", "🌤️", 200),
+         (25.48, 26.42, "Kerepek", "Kerepek", "", "4:00 PETANG", "🌤️", 250),
+         (27.8, 29.7, "Karipap", "Karipap (2 biji)", "", "6:00 PETANG", "🌇", 260),
+         (30.94, 33.17, "Maggi Goreng", "Maggi Goreng", "“makan sikit je…”", "9:00 MALAM", "🌙", 450),
+         (34.48, 37.4, "Biskut Kering", "Biskut lagi", "“sambil tengok drama…”", "11:00 MALAM", "🌙", 160)]
+TOTAL_AT, CTA_AT = 38.52, 43.26
 SEG = [(it[0], ITEMS[i + 1][0] if i + 1 < len(ITEMS) else TOTAL_AT) for i, it in enumerate(ITEMS)]
 GRAND = sum(it[7] for it in ITEMS)
 
@@ -119,11 +119,14 @@ def cap_img(ws, k):
 def cta():
     im = Image.new("RGBA", (W, 430), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     d.rounded_rectangle([110, 8, W - 170, 420], 44, fill=(30, 14, 22, 240), outline=GOLD + (170,), width=3)
-    d.text((CX, 80), "Nak saya tolong kira", font=F(PF, 58), fill=WHITE, anchor="mm")
-    g2 = Image.new("RGBA", im.size, (0, 0, 0, 0)); ImageDraw.Draw(g2).text((CX, 175), "kalori yang betul?", font=F(GV, 90), fill=PINK + (190,), anchor="mm")
+    d.text((CX, 70), "Nak saya bantu?", font=F(PF, 62), fill=WHITE, anchor="mm")
+    d.text((CX, 145), "Join program, lebih mudah", font=F(XB, 50), fill=GOLD, anchor="mm")
+    fg = F(GV, 84)
+    while d.textlength("makan 5 kali tanpa berlapar", font=fg) > 760: fg = F(GV, fg.size - 2)
+    g2 = Image.new("RGBA", im.size, (0, 0, 0, 0)); ImageDraw.Draw(g2).text((CX, 222), "makan 5 kali tanpa berlapar", font=fg, fill=PINK + (190,), anchor="mm")
     im.alpha_composite(g2.filter(ImageFilter.GaussianBlur(12))); d = ImageDraw.Draw(im)
-    d.text((CX, 175), "kalori yang betul?", font=F(GV, 90), fill=PINK, anchor="mm")
-    d.rounded_rectangle([CX - 230, 280, CX + 230, 360], 40, fill=RED); d.text((CX, 320), "DM “CANTIK”", font=F(BLK, 50), fill=WHITE, anchor="mm")
+    d.text((CX, 222), "makan 5 kali tanpa berlapar", font=fg, fill=PINK, anchor="mm")
+    d.rounded_rectangle([CX - 230, 305, CX + 230, 385], 40, fill=RED); d.text((CX, 345), "DM “CANTIK”", font=F(BLK, 50), fill=WHITE, anchor="mm")
     return im
 CTA = cta()
 NOTE = stext("*Anggaran kalori. Keperluan setiap orang berbeza.", F(BD, 28), (215, 210, 215))
