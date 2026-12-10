@@ -63,12 +63,12 @@ def bubble2(lines, size, emo=None):
         if emo and i == len(lines) - 1: im.alpha_composite(emoji(emo, ew - 10), (int(x - 5), int(cy - (ew - 10) / 2)))
     return im
 # (time, bubble, x, y, tilt)
-BUBS = [(1.76, bubble("Nak kurus!", 64, "br", "🥺"), 310, 215, 4),
-        (3.40, bubble("Nak KURUS!!", 64, "bl", "😤"), 690, 375, -4),
+BUBS = [(1.76, bubble("Nak kurus!", 64, "br", "🥺"), 310, 330, 4),
+        (3.40, bubble("Nak KURUS!!", 64, "bl", "😤"), 700, 470, -4),
         (4.34, bubble("NAK KURUS!!!", 80, "b", "😭"), 500, 1060, 0)]
 OUT_T, BACK_T = 5.44, 7.56
 BEATS = [1.76, 3.40, 4.34, 7.56]
-FINAL = (7.56, bubble2(["Kurus yang telah lama", "saya cuba dapatkan tu!"], 58, "😂"), 500, 270, 0)
+FINAL = (7.56, bubble2(["Kurus yang telah lama", "saya cuba dapatkan tu!"], 58, "😂"), 500, 390, 0)
 def cta():
     im = Image.new("RGBA", (W, 430), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     d.rounded_rectangle([110, 8, W - 170, 420], 44, fill=(30, 14, 22, 235), outline=GOLD + (170,), width=3)

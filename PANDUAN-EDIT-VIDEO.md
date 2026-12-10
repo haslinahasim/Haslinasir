@@ -126,7 +126,7 @@ Video siap disimpan dalam `video-siap/`. Gambar AI dalam `gaya-video/gambar-*/`.
 | Masalah | Pembetulan |
 |---|---|
 | Teks kena muka | Turunkan/naikkan teks; guna matte MODNet atau letak di zon kosong (langit/siling). |
-| Teks terlindung ikon IG/TikTok | Kecilkan & alih ke kiri (CX), dalam safe zone. Kapsyen bawah jangan lebih rendah dari y ≈ 1250 (klien: "tengahkan sikit caption"). |
+| Teks terlindung ikon IG/TikTok | Kecilkan & alih ke kiri (CX), dalam safe zone. Kapsyen bawah jangan lebih rendah dari y ≈ 1250 (klien: "tengahkan sikit caption"). Teks atas jangan lebih tinggi dari y ≈ 300 (header IG/TikTok tutup bahagian atas). |
 | Teks lutsinar tak nampak | Isi pejal + bayang gelap. |
 | Kad penutup bertindih overlay lama | Simpan `clean = fr` sebelum overlay, kaburkan frame bersih. |
 | Tanda baca terpisah dalam kapsyen | Gabung token tanda baca ke perkataan sebelumnya. |
