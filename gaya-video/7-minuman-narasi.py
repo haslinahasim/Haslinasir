@@ -21,9 +21,10 @@ NARR_END = words[-1]["e"]; TOTAL = NARR_END + 2.0
 starts = [w["s"] for w in words if w["w"].startswith("Nombor")]
 KALAU = next(w["s"] for w in words if w["w"].startswith("Kalau"))
 NAK = [w["s"] for w in words if w["w"].startswith("Nak")][-1]
-DRINKS = [("Teh Tarik", "susu pekat + gula"), ("Milo Ais", "gula tinggi"), ("Kopi 3 Dalam 1", "gula + krimer"),
-          ("Jus Buah", "gula tambahan"), ("Air Sirap Bandung", "bom gula"), ("Bubble Tea", "mutiara pun berkalori"),
-          ("Air Bergas", "kalori kosong")]
+DRINKS = [("Teh Tarik", "manis gila!"), ("Milo Ais", "ingat sihat?"), ("Kopi 3 Dalam 1", "gula + krimer"),
+          ("Jus Buah", "nama je buah"), ("Air Sirap Bandung", "bom gula la!"), ("Bubble Tea", "mutiara pun ada kalori"),
+          ("Air Bergas", "kenyang tak!")]
+LABEL = {"Jus Buah": "Jus Kotak", "Air Sirap Bandung": "Sirap Bandung"}
 SEG = [(starts[i], starts[i + 1] if i + 1 < 7 else KALAU) for i in range(7)]
 
 # ---------- background ----------
@@ -60,12 +61,12 @@ def tag(text):
 
 CARDS = [photo_card(n, 470) for n, _ in DRINKS]
 THUMBS = [photo_card(n, 230) for n, _ in DRINKS]
-TITLES = [shadow_text(n, F(BLK, 92 if len(n) < 14 else 76), WHITE) for n, _ in DRINKS]
+TITLES = [shadow_text(LABEL.get(n, n), F(BLK, 92 if len(LABEL.get(n, n)) < 14 else 76), WHITE) for n, _ in DRINKS]
 TAGS = [tag("⚠ " + r if False else r) for _, r in DRINKS]
 BADGES = [badge(i + 1) for i in range(7)]
 
-HOOK = [(shadow_text("Tak sedar…", F(GV, 120), PINK), 360, 0.1), (shadow_text("7 MINUMAN", F(BLK, 150), GOLD), 520, 0.4),
-        (shadow_text("orang Malaysia suka", F(PF, 70), WHITE), 650, 0.8), (shadow_text("punca NAIK BERAT", F(BLK, 98), WHITE), 775, 1.2)]
+HOOK = [(shadow_text("Korang tak perasan…", F(GV, 110), PINK), 360, 0.1), (shadow_text("7 AIR NI LA", F(BLK, 140), GOLD), 520, 0.4),
+        (shadow_text("yang buat berat", F(PF, 74), WHITE), 650, 0.8), (shadow_text("NAIK MENCANAK!", F(BLK, 104), WHITE), 775, 1.2)]
 
 # ---------- captions from word timings (phrases split on punctuation) ----------
 def phrases(ws):
@@ -91,14 +92,14 @@ def cap_img(ws, k):
 def cta():
     im = Image.new("RGBA", (W, 430), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     d.rounded_rectangle([110, 8, W - 170, 420], 44, fill=(30, 14, 22, 240), outline=GOLD + (170,), width=3)
-    d.text((CX, 80), "Nak saya bantu", font=F(PF, 64), fill=WHITE, anchor="mm")
+    d.text((CX, 80), "Nak saya tolong korang", font=F(PF, 56), fill=WHITE, anchor="mm")
     g2 = Image.new("RGBA", im.size, (0, 0, 0, 0)); ImageDraw.Draw(g2).text((CX, 175), "kurus, cantik & sihat?", font=F(GV, 90), fill=PINK + (190,), anchor="mm")
     im.alpha_composite(g2.filter(ImageFilter.GaussianBlur(12))); d = ImageDraw.Draw(im)
     d.text((CX, 175), "kurus, cantik & sihat?", font=F(GV, 90), fill=PINK, anchor="mm")
     d.rounded_rectangle([CX - 230, 280, CX + 230, 360], 40, fill=RED); d.text((CX, 320), "DM “CANTIK”", font=F(BLK, 50), fill=WHITE, anchor="mm")
     return im
 CTA = cta()
-KAL = [shadow_text("Kalau hari-hari minum…", F(PFI, 66), WHITE), shadow_text("SUSAH NAK TURUN BERAT!", F(BLK, 74), GOLD)]
+KAL = [shadow_text("Kalau hari-hari minum…", F(PFI, 66), WHITE), shadow_text("PAYAH LA NAK TURUN!", F(BLK, 80), GOLD)]
 
 def paste(base, im, cx, cy, a=1.0, sc=1.0):
     if sc != 1: im = im.resize((max(1, int(im.width * sc)), max(1, int(im.height * sc))), Image.LANCZOS)
