@@ -12,13 +12,14 @@ PROGS = [("BASIC PROGRAM", ["F1", "TEA"]),
 
 def tile(k):
     sku, n, s = PR[k]
-    wide = ' wide' if sku in ('0242', '2864') else ' tea' if sku == '0106' else ' nw' if sku == '3150' else ''
-    return f'<div class="tile{wide}"><div class="ph"><img src="img/{sku}.png" alt="{n}"></div><b>{n}</b><small>{s}</small></div>'
+    return f'<div class="tile"><div class="ph"><img class="p{sku}" src="img/c-{sku}.png" alt="{n}"></div><b>{n}</b><small>{s}</small></div>'
 
 def card(t, items):
     cls = {2: "n2", 5: "n5", 7: "n7"}[len(items)]
+    rows = {2: [items], 5: [items[:3], items[3:]], 7: [items[:4], items[4:]]}[len(items)]
+    body = ''.join('<div class="row">' + ''.join(tile(k) for k in r) + '</div>' for r in rows)
     return (f'<div class="card"><div class="ch">{t}</div><div class="cnt">{len(items)} PRODUK</div>'
-            f'<div class="tiles {cls}">' + ''.join(tile(k) for k in items) + '</div></div>')
+            f'<div class="tiles {cls}">' + body + '</div></div>')
 
 html = '''<!DOCTYPE html><html lang="ms"><head><meta charset="utf-8"><title>Pakej 25% Saranan Coach</title>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
@@ -38,17 +39,18 @@ box-shadow:0 0 30px rgba(242,193,78,.35),inset 0 0 20px rgba(242,193,78,.12)}
 .card{background:#fff;border-radius:26px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 0 0 3px #F2C14E33,0 20px 50px rgba(0,0,0,.6)}
 .ch{font-family:'Anton',sans-serif;font-size:44px;letter-spacing:1px;text-align:center;padding:16px 10px;background:linear-gradient(90deg,#D3141C,#7a1546 55%,#2a2f8f)}
 .cnt{align-self:center;margin-top:14px;background:#C8161D;color:#fff;font-weight:900;font-size:18px;letter-spacing:3px;padding:5px 18px;border-radius:30px}
-.tiles{flex:1;display:grid;padding:14px 14px 20px;column-gap:6px;row-gap:28px;align-content:space-evenly}
-.tiles.n2{grid-template-columns:1fr 1fr;padding:20px 24px 30px}
-.tiles.n5{grid-template-columns:repeat(6,1fr)}.tiles.n5 .tile{grid-column:span 2}.tiles.n5 .tile:nth-child(4){grid-column:2/span 2}
-.tiles.n7{grid-template-columns:repeat(8,1fr)}.tiles.n7 .tile{grid-column:span 2}.tiles.n7 .tile:nth-child(5){grid-column:2/span 2}
-.tile{display:flex;flex-direction:column;align-items:center;text-align:center;color:#1b1b1d}
-.ph{width:100%;display:flex;align-items:flex-end;justify-content:center}
-.ph img{height:100%;width:auto;max-width:96%;object-fit:contain;filter:drop-shadow(0 8px 10px rgba(0,0,0,.18))}
-.tile.wide .ph img{height:72%;width:auto;max-width:none}.tile.tea .ph img{height:75%}.tile.nw .ph img{height:56%}.tile b{font-weight:900;margin-top:8px;line-height:1.1}.tile small{color:#666;line-height:1.2;margin-top:2px}
+.tiles{flex:1;display:flex;flex-direction:column;justify-content:space-evenly;padding:10px 16px 20px}
+.row{display:flex;justify-content:center;gap:var(--g)}
+.n2{--w:210px;--g:30px}.n5{--w:190px;--g:30px}.n7{--w:205px;--g:22px}
+.tile{width:var(--w);display:flex;flex-direction:column;align-items:center;text-align:center;color:#1b1b1d}
+.ph{width:100%;display:flex;align-items:flex-end;justify-content:center;border-bottom:0}
+.ph img{width:auto;max-width:100%;object-fit:contain;filter:drop-shadow(0 10px 8px rgba(0,0,0,.22))}
+.ph img.p4467{height:100%}.ph img.p0006{height:94%}.ph img.p0106{height:72%}.ph img.p0065{height:68%}
+.ph img.p0242{height:64%}.ph img.p2864{height:64%}.ph img.p3150{height:64%}
+.tile b{font-weight:900;margin-top:12px;line-height:1.1;white-space:nowrap}.tile small{color:#666;line-height:1.2;margin-top:2px;white-space:nowrap}
 .n2 .ph{height:400px}.n2 b{font-size:28px}.n2 small{font-size:16px}
-.n5 .ph{height:240px}.n5 b{font-size:22px}.n5 small{font-size:14.5px}
-.n7 .ph{height:230px}.n7 b{font-size:21px}.n7 small{font-size:14px}
+.n5 .ph{height:250px}.n5 b{font-size:22px}.n5 small{font-size:14.5px}
+.n7 .ph{height:240px}.n7 b{font-size:21px}.n7 small{font-size:14px}
 .foot{display:flex;justify-content:space-between;align-items:flex-end;margin-top:22px}
 .foot img.w{height:62px}.foot img.h{height:54px}
 </style></head><body><div class="poster">
