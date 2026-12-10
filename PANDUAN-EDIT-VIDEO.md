@@ -10,7 +10,7 @@ Guna fail ini sebagai rujukan untuk setiap video baru.
 - Coach Herbalife Malaysia — Team PowerFit Malaysia / **Program Coaching TPFM** (program kurus, cantik & sihat).
 - Usia 47, 54 kg / 158 cm (dipakai dalam video premenopause).
 - Instagram/hashtag: `© haslina.nasir`, `#haslinasirtakesosaka2026` (siri trip Herbalife Country Vacation 2025, Osaka/Kyoto).
-- **Sentiasa balas dalam Bahasa Melayu.** Ringkas, mesra, guna "akak".
+- **Sentiasa balas dalam Bahasa Melayu.** Ringkas, mesra. **Panggil klien "CH"** (Coach Haslina) — BUKAN "akak" (klien minta).
 - Dia hantar video + teks ringkas (kadang campur BI). Teks yang dia beri = skrip/kapsyen; ikut ayat dia, betulkan ejaan sahaja.
 
 ## 2. Peraturan wajib (dari maklum balas klien)
