@@ -119,6 +119,7 @@ Video siap disimpan dalam `video-siap/`. Gambar AI dalam `gaya-video/gambar-*/`.
 - Klien ada akaun ElevenLabs (Starter). API key disimpan sebagai network secret untuk `api.elevenlabs.io` (header `xi-api-key`) — jangan minta/tampal key dalam chat.
 - Suara klon: "Coach Haslina" (dari rakaman 47s klien). Model `eleven_multilingual_v2`, `language_code: ms`, endpoint `/with-timestamps` untuk masa perkataan.
 - **Ejaan ikut sebutan Malaysia dalam skrip TTS**: tulis "prodak" (bukan "produk") — klien kata "produk" bunyi Indonesia. Teks di skrin kekal ejaan betul.
+- Klien nak suara **lebih excited**: `stability 0.3, similarity_boost 0.85, style 0.65, speed 1.05` + tanda seru / "tau" dalam skrip.
 - Selaraskan narration dengan babak: potong audio & sisip jeda supaya ayat tip/CTA jatuh tepat pada kad.
 - Jangan commit fail profil/sampel suara ke GitHub (maklumat sensitif).
 
