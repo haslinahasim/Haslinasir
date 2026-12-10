@@ -26,7 +26,7 @@ Guna fail ini sebagai rujukan untuk setiap video baru.
 | Font | Elegan: **Playfair Display** (serif) + **Great Vibes** (skrip) + **Inter Display Black/ExtraBold** (tebal). Atau gaya TPFM merah gelap profesional. |
 | Gambar | Lebih suka **gambar sebenar** (Canva AI) berbanding emoji/ikon. |
 | Kandungan orang lain | Bila sumber milik creator lain → **bina semula** dengan visual sendiri dalam BM. Jangan guna rakaman/suara/jenama creator asal. |
-| Gaya bahasa | **Santai, bahasa sembang Malaysia** — bukan baku. Guna "korang", "je", "la", "tau", "gila", "payah", "tolong" (klien: "terlampau baku sangat"). Untuk skrip narration & teks skrin. |
+| Gaya bahasa | **Santai, bahasa sembang Malaysia** — bukan baku. Guna "anda" (BUKAN "korang" — klien minta tukar), "je", "la", "tau", "gila", "payah", "tolong" (klien: "terlampau baku sangat"). Untuk skrip narration & teks skrin. |
 | Ayat terjemahan | Mesti natural. Contoh ditegur: "Itu bukan makan bersih, itu kebuluran" → "Maksudnya tak makan, iaitu kebuluran." Elak terjemahan literal. |
 | Nampak asli | Klien tak suka panel/latar palsu ("tak cantik, tak nampak real"). Kekalkan video penuh skrin & **bunyi asal** ("suara saya nak"); tambah teks sahaja. |
 | Fakta | Jangan reka fakta. Jika tak pasti (contoh hari ke berapa trip, nama tempat), guna label neutral dan tanya. |

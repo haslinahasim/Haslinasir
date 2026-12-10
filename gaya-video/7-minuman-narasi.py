@@ -65,7 +65,7 @@ TITLES = [shadow_text(LABEL.get(n, n), F(BLK, 92 if len(LABEL.get(n, n)) < 14 el
 TAGS = [tag("⚠ " + r if False else r) for _, r in DRINKS]
 BADGES = [badge(i + 1) for i in range(7)]
 
-HOOK = [(shadow_text("Korang tak perasan…", F(GV, 110), PINK), 360, 0.1), (shadow_text("7 AIR NI LA", F(BLK, 140), GOLD), 520, 0.4),
+HOOK = [(shadow_text("Anda tak perasan…", F(GV, 110), PINK), 360, 0.1), (shadow_text("7 AIR NI LA", F(BLK, 140), GOLD), 520, 0.4),
         (shadow_text("yang buat berat", F(PF, 74), WHITE), 650, 0.8), (shadow_text("NAIK MENCANAK!", F(BLK, 104), WHITE), 775, 1.2)]
 
 # ---------- captions from word timings (phrases split on punctuation) ----------
@@ -92,7 +92,7 @@ def cap_img(ws, k):
 def cta():
     im = Image.new("RGBA", (W, 430), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     d.rounded_rectangle([110, 8, W - 170, 420], 44, fill=(30, 14, 22, 240), outline=GOLD + (170,), width=3)
-    d.text((CX, 80), "Nak saya tolong korang", font=F(PF, 56), fill=WHITE, anchor="mm")
+    d.text((CX, 80), "Nak saya tolong anda", font=F(PF, 56), fill=WHITE, anchor="mm")
     g2 = Image.new("RGBA", im.size, (0, 0, 0, 0)); ImageDraw.Draw(g2).text((CX, 175), "kurus, cantik & sihat?", font=F(GV, 90), fill=PINK + (190,), anchor="mm")
     im.alpha_composite(g2.filter(ImageFilter.GaussianBlur(12))); d = ImageDraw.Draw(im)
     d.text((CX, 175), "kurus, cantik & sihat?", font=F(GV, 90), fill=PINK, anchor="mm")
