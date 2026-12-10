@@ -110,7 +110,7 @@ def paste(base, im, cx, cy, a=1.0, sc=1.0):
 GRID = [(CX - 270 + (i % 4) * 180 + (90 if i >= 4 else 0), 640 + (i // 4) * 270) for i in range(7)]
 
 enc = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-    "-i", "narasi.mp3", "-map", "0:v", "-map", "1:a", "-af", "adelay=0,loudnorm=I=-15:TP=-1.5,apad", "-t", str(TOTAL),
+    "-i", "narasi.mp3", "-map", "0:v", "-map", "1:a", "-af", "highpass=f=110,lowpass=f=11000,afftdn=nr=14:nf=-32:tn=1,deesser=i=0.4,acompressor=threshold=-20dB:ratio=3:attack=10:release=120,loudnorm=I=-15:TP=-1.5,apad", "-t", str(TOTAL),
     "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", OUT], stdin=subprocess.PIPE)
 for n in range(int(TOTAL * FPS)):
     t = n / FPS; img = BG.copy()
