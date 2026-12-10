@@ -118,7 +118,7 @@ Video siap disimpan dalam `video-siap/`. Gambar AI dalam `gaya-video/gambar-*/`.
 
 ### Narration suara AI (ElevenLabs)
 - Klien ada akaun ElevenLabs (Starter). API key disimpan sebagai network secret untuk `api.elevenlabs.io` (header `xi-api-key`) — jangan minta/tampal key dalam chat.
-- Suara klon: "Coach Haslina" — 2 sampel rakaman klien (memo 47s + rakaman 83s, dibersihkan). **Tetapan pilihan klien ("wah yang terbaru ni bagus"):** model `eleven_v3`, `stability 0.5`, `similarity_boost 0.95`, tag `[casual]` di depan skrip, `language_code: ms`, endpoint `/with-timestamps` (buang token `[..]` dari masa perkataan).
+- Suara klon: "Coach Haslina" — 3 sampel **santai** klien (memo 47s, bercakap dalam video "3 Basic Step" 95s, rakaman santai 40s). **Jangan guna rakaman klien membaca skrip** sebagai sampel — nada jadi formal (klien: "formal sgt"); guna rakaman dia bercakap spontan. **Tetapan pilihan klien ("wah yang terbaru ni bagus"):** model `eleven_v3`, `stability 0.5`, `similarity_boost 0.95`, tag `[casual]` di depan skrip, `language_code: ms`, endpoint `/with-timestamps` (buang token `[..]` dari masa perkataan).
 - Penutup CTA dalam suara: **"DM CANTIK ya!"**. Untuk tukar satu ayat sahaja, jana ayat itu & sambung (splice) supaya bahagian lain kekal.
 - **Ejaan ikut sebutan Malaysia dalam skrip TTS**: tulis "prodak" (bukan "produk") — klien kata "produk" bunyi Indonesia. Teks di skrin kekal ejaan betul.
 - (Lama, model v2) suara excited: `stability 0.3, similarity_boost 0.85, style 0.65, speed 1.05`.
