@@ -43,18 +43,18 @@ def bubble(text, size, tail, emo=None):
         d.text((x, cy), wd, font=f, fill=col, anchor="lm"); x += d.textlength(wd + " ", font=f)
     if emo: im.alpha_composite(emoji(emo, ew - 10), (int(x - 5), int(cy - (ew - 10) / 2)))
     return im
-def bubble2(lines, size, emo=None):
+def bubble2(lines, size, emo=None, up=False):
     """Two-line speech bubble, tail at bottom centre; words starting with KURUS in pink."""
     f = F(BLK, size); d = ImageDraw.Draw(Image.new("RGBA", (1, 1))); ew = int(size * 1.0) if emo else 0
     lw = [d.textlength(l + (" " if (emo and i == len(lines) - 1) else ""), font=f) + (ew if (emo and i == len(lines) - 1) else 0) for i, l in enumerate(lines)]
     bw, lh = int(max(lw) + 110), int(size * 1.22); bh = lh * len(lines) + int(size * 0.7); pad = 40
-    im = Image.new("RGBA", (bw + pad * 2, bh + pad * 2 + 70), (0, 0, 0, 0)); x0, y0, x1, y1 = pad, pad, pad + bw, pad + bh
-    tx = x0 + bw * 0.5; tri = [(tx - 34, y1 - 6), (tx + 34, y1 - 6), (tx, y1 + 62)]
+    im = Image.new("RGBA", (bw + pad * 2, bh + pad * 2 + 70), (0, 0, 0, 0)); x0, y0, x1, y1 = pad, pad + (70 if up else 0), pad + bw, pad + bh + (70 if up else 0)
+    tx = x0 + bw * 0.5; tri = [(tx - 34, y0 + 6), (tx + 34, y0 + 6), (tx, y0 - 62)] if up else [(tx - 34, y1 - 6), (tx + 34, y1 - 6), (tx, y1 + 62)]
     sh = Image.new("RGBA", im.size, (0, 0, 0, 0)); ds = ImageDraw.Draw(sh)
     ds.rounded_rectangle([x0, y0 + 10, x1, y1 + 10], 60, fill=(0, 0, 0, 120)); ds.polygon([(x, y + 10) for x, y in tri], fill=(0, 0, 0, 120))
     im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(10))); d = ImageDraw.Draw(im)
     d.polygon(tri, fill=(25, 25, 30)); d.rounded_rectangle([x0, y0, x1, y1], 60, fill=(25, 25, 30))
-    d.polygon([(tx - 25, y1 - 12), (tx + 25, y1 - 12), (tx, y1 + 46)], fill=WHITE); d.rounded_rectangle([x0 + 6, y0 + 6, x1 - 6, y1 - 6], 54, fill=WHITE)
+    d.polygon([(tx - 25, y0 + 12), (tx + 25, y0 + 12), (tx, y0 - 46)] if up else [(tx - 25, y1 - 12), (tx + 25, y1 - 12), (tx, y1 + 46)], fill=WHITE); d.rounded_rectangle([x0 + 6, y0 + 6, x1 - 6, y1 - 6], 54, fill=WHITE)
     for i, l in enumerate(lines):
         cy = y0 + size * 0.35 + lh * (i + 0.5); x = (x0 + x1) / 2 - lw[i] / 2
         for wd in l.split(" "):
@@ -68,7 +68,7 @@ BUBS = [(1.76, bubble("Nak kurus!", 64, "br", "🥺"), 310, 330, 4),
         (4.34, bubble("NAK KURUS!!!", 80, "b", "😭"), 500, 1060, 0)]
 OUT_T, BACK_T = 5.44, 7.56
 BEATS = [1.76, 3.40, 4.34, 7.56]
-FINAL = (7.56, bubble2(["Kurus yang telah lama", "saya cuba dapatkan tu!"], 58, "😂"), 500, 390, 0)
+FINAL = (7.56, bubble2(["Kurus yang telah lama", "saya cuba dapatkan tu!"], 58, "😂", up=True), 500, 960, 0)
 def cta():
     im = Image.new("RGBA", (W, 430), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     d.rounded_rectangle([110, 8, W - 170, 420], 44, fill=(30, 14, 22, 235), outline=GOLD + (170,), width=3)
