@@ -120,7 +120,7 @@ for n in range(int(TOTAL * FPS)):
             if p > 0: paste(img, im, CX, y + 25 * (1 - p), p * o, 0.94 + 0.06 * p)
         for i, th in enumerate(THUMBS):
             q = back((t - 1.5 - i * 0.12) / 0.4)
-            if t > 1.5 + i * 0.12: paste(img, th, CX - 330 + (i % 4) * 220 + (110 if i >= 4 else 0), 1000 + (i // 4) * 250, o, 0.55 * min(q, 1.08))
+            if t > 1.5 + i * 0.12: paste(img, th, CX - 330 + (i % 4) * 220 + (110 if i >= 4 else 0), 920 + (i // 4) * 200, o, 0.55 * min(q, 1.08))
     for i, (a, b) in enumerate(SEG):                    # one drink per narration segment
         if a <= t < b:
             lt = t - a; o = ease((b - t) / 0.25)
