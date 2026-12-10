@@ -42,6 +42,11 @@ h2{font-family:'Playfair Display',serif;font-size:92px;font-weight:800;line-heig
 .covertxt .kicker{margin-bottom:30px}
 .portrait{width:340px;height:340px;border-radius:50%;background:url(coach5.png) 44% 50%/900px auto;background-size:1000px auto;background-position:-342px -386px;border:10px solid #FFFBF5;box-shadow:0 16px 40px rgba(107,79,58,.25);position:relative}
 .tip{margin-top:26px;padding-top:24px;border-top:2px dashed #E4CFB6;color:#8A5A36;font-size:42px}
+.fphoto{position:absolute;left:0;right:0;top:0;height:880px;background:center/cover no-repeat}
+.ffade{position:absolute;left:0;right:0;top:600px;height:290px;background:linear-gradient(to bottom,rgba(246,239,230,0),#F6EFE6)}
+.ftxt{position:absolute;left:100px;right:100px;top:860px}
+.ftxt .label{margin:16px 0 18px}
+.ftxt .desc{margin-top:36px;font-size:44px}
 .btn{margin-top:80px;background:#4A3426;color:#FFF8F0;font-size:58px;font-weight:700;padding:38px 90px;border-radius:999px;position:relative;letter-spacing:2px}
 """
 def page(body, center=False):
@@ -50,7 +55,7 @@ def page(body, center=False):
 slides = []
 slides.append(page('<style>.frame,.b1{display:none}</style><div class="photo"></div><div class="fade"></div><div class="covertxt"><div class="kicker">Selalu makan ni?</div><h1 style="font-size:92px"><span class="big7" style="font-size:140px">7</span> Makanan Malaysia Cepat Naikkan Berat <em>Tanpa Sedar</em></h1></div>'))
 for i,(t,k,d,tip) in enumerate(points,1):
-    slides.append(page(f'<div class="num">0{i}</div><div class="label">{k}</div><h2 style="font-size:{78 if len(t)>24 else 96}px">{html.escape(t)}</h2><div class="desc">{html.escape(d)}<div class="tip"><b>Tukar:</b> {html.escape(tip)}</div></div>'))
+    slides.append(page(f'<style>.frame,.b1{{display:none}}</style><div class="fphoto" style="background-image:url(food-{i}.jpg)"></div><div class="ffade"></div><div class="ftxt"><div class="num" style="font-size:170px">0{i}</div><div class="label">{k}</div><h2 style="font-size:{78 if len(t)>24 else 96}px">{html.escape(t)}</h2><div class="desc">{html.escape(d)}<div class="tip"><b>Tukar:</b> {html.escape(tip)}</div></div></div>'))
 save = '<svg viewBox="0 0 24 24" fill="none" stroke="#FFF8F0" stroke-width="2.2" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4z"/></svg>'
 share = '<svg viewBox="0 0 24 24" fill="none" stroke="#FFF8F0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg>'
 slides.append(page(f'<h1 style="font-size:120px">Info ni <em>bermanfaat?</em></h1><div class="icons"><div class="ic"><div>{save}</div>SAVE</div><div class="ic"><div>{share}</div>SHARE</div></div><div class="sub">Save untuk rujukan &amp;<br>tag kawan kaki makan anda 😄</div><div class="sub" style="font-size:32px;margin-top:60px;opacity:.8">*Anggaran kalori berbeza ikut saiz hidangan<br>&amp; cara masak. Bukan larangan, tapi kawal kekerapan.</div>', center=True))
