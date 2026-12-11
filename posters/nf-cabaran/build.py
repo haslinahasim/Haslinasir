@@ -493,8 +493,8 @@ ben = ''.join(f'<div style="display:flex;gap:16px;align-items:center"><div style
               f'<div><div style="font-weight:900;font-size:30px">{a}</div><div style="font-size:23px;color:#555">{b}</div></div></div>' for e, a, b in BEN)
 EXTRA = [('0770', 'Firming Eye Gel', 'Segarkan kulit halus sekitar mata'), ('0771', 'Hydrating Eye Cream', 'Bantu garis halus sekitar mata, waktu tidur'),
          ('0774', 'Replenishing Night Cream', 'Krim kaya, bantu lembapkan kulit waktu malam'), ('111K', 'Vitamin Facial Mask', 'Hidrasi &amp; nutrisi untuk kulit')]
-ext = ''.join(f'<div style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px"><div style="height:330px;display:flex;align-items:flex-end">'
-              f'<img src="img/{s}.png" style="max-height:330px;max-width:200px;filter:drop-shadow(0 12px 10px rgba(0,0,0,.25))" alt=""></div>'
+ext = ''.join(f'<div style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px"><div style="height:340px;display:flex;align-items:flex-end">'
+              f'<img src="img/{s}.png" style="height:{ {'0770': 280, '0771': 280, '0774': 335}.get(s, 300)}px;max-width:200px;object-fit:contain;filter:drop-shadow(0 12px 10px rgba(0,0,0,.25))" alt=""></div>'
               f'<div style="font-weight:900;font-size:22px">{n}</div><div style="font-size:18px;color:#555;line-height:1.25">{d}</div></div>' for s, n, d in EXTRA)
 inside = ('<div style="display:flex;align-items:center;gap:18px;margin:0 22px 20px;padding:12px 18px;background:#FFF4D6;border:2px solid #F2C14E;border-radius:16px">'
           '<img src="img/0056.png" style="height:110px" alt=""><div style="font-size:24px;line-height:1.3"><b style="color:#C8161D">Cantik luar + dalam:</b> '
@@ -502,7 +502,7 @@ inside = ('<div style="display:flex;align-items:center;gap:18px;margin:0 22px 20
 S['18b'] = P(AREA('1fr 1.25fr',
               tc('MANFAAT UTAMA', f'<div style="flex:1;display:flex;flex-direction:column;justify-content:space-evenly;padding:20px 28px">{ben}</div>') +
               tc('RAWATAN TAMBAHAN · MATA &amp; MALAM',
-                 f'<div style="flex:1;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:20px 18px;align-items:end">{ext}</div>' + inside),
+                 f'<div style="flex:1;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:20px 18px;align-items:start">{ext}</div>' + inside),
               'margin-bottom:110px'),
              'SAYANGI KULIT, <span style="color:#fff">YAKIN DIRI!</span> ♡')
 
