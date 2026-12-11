@@ -70,6 +70,7 @@ Guna fail ini sebagai rujukan untuk setiap video baru.
 | Carta turun baris-demi-baris (tier warna + gambar Canva bulat) | `buah-ikut-gula.py`, `kopi-perut-buncit.py`, `*-turun-naik.py` | Infografik ranking makanan/minuman |
 | Jadual animasi (baris diisi satu-satu + gelembung penerangan) | `kalori-keadaan.py` | Jadual nombor → maksud |
 | Senarai bernombor dengan gambar | `senarai-*.py` | "7 sarapan", "7 senaman", dsb. |
+| **Senarai bernombor — brown aesthetic** (latar krim→latte, teks espresso/karamel, kad gambar, "NOMBOR 1–7", cop "RAMAI TAK PERASAN!" untuk no. terakhir, narasi suara CH) | `senarai-7-makanan-almari-brown.py` | Tema warna klien: **brown aesthetic** |
 | Cara bancuh / langkah 1-2-3 + tip + CTA | `bancuh-collagen.py`, `bancuh-teamix-tablet.py`, `teamix-cara-kebaikan.py` | Tutorial produk |
 | **Panel produk atas + video kecil bawah** (tajuk hitam, kata kunci serlah kuning) | `bancuh-collagen-panel.py` | Gaya video contoh ("Most Valuable Skill") |
 | **Gaya video contoh — video turun ke bawah** (panel atas: tajuk putih outline hitam, kata kunci kuning/cyan, langkah bertukar, gambar produk) | `shake-summer-berry-gaya-contoh.py` | Video resipi/tutorial — klien minta "nak video mcm ni" untuk video shake |
