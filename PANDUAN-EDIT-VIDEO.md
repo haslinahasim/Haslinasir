@@ -1,0 +1,158 @@
+# Panduan Edit Video Coach Haslina (Team PowerFit Malaysia / TPFM)
+
+Semua yang dipelajari sepanjang sesi edit Reels/TikTok, dikumpul dalam satu fail.
+Guna fail ini sebagai rujukan untuk setiap video baru.
+
+---
+
+## 1. Tentang klien & gaya komunikasi
+
+- Coach Herbalife Malaysia — Team PowerFit Malaysia / **Program Coaching TPFM** (program kurus, cantik & sihat).
+- Usia 47, 54 kg / 158 cm (dipakai dalam video premenopause).
+- Instagram/hashtag: `© haslina.nasir`, `#haslinasirtakesosaka2026` (siri trip Herbalife Country Vacation 2025, Osaka/Kyoto).
+- **Sentiasa balas dalam Bahasa Melayu.** Ringkas, mesra. **Panggil klien "CH"** (Coach Haslina) — BUKAN "akak" (klien minta).
+- Dia hantar video + teks ringkas (kadang campur BI). Teks yang dia beri = skrip/kapsyen; ikut ayat dia, betulkan ejaan sahaja.
+
+## 2. Peraturan wajib (dari maklum balas klien)
+
+| Perkara | Peraturan |
+|---|---|
+| Bahasa | Semua tulisan dalam Bahasa Melayu (kecuali nama produk/istilah yang dia sendiri guna). |
+| Muka | **Tulisan jangan sekali-kali tutup muka.** ("bawah sikit kena muka", "jangan potong muka") |
+| Safe zone | Elak ikon kanan (like/komen/share) & kapsyen bawah. Teks dalam x ≈ 90–900, y ≈ 180–1550. Pusat teks sedikit ke kiri: `CX = (W - 60) / 2`. |
+| CTA | Jangan terlalu bawah / terlalu atas — dia minta "bawahkan sikit, nanti tak nampak masa reel". Letak kad CTA sekitar tengah (y ≈ 750–1250). |
+| Warna teks | **Pejal & legap**, bukan outline lutsinar ("Color tu transparent sangat"). Guna bayang hitam kabur di belakang. |
+| Saiz hook | Hook pembuka **besar**, boleh penuhi separuh skrin atas ("ayat depan tu besar cover half"). |
+| Font | Elegan: **Playfair Display** (serif) + **Great Vibes** (skrip) + **Inter Display Black/ExtraBold** (tebal). Atau gaya TPFM merah gelap profesional. |
+| Gambar | Lebih suka **gambar sebenar** (Canva AI) berbanding emoji/ikon. |
+| Kandungan orang lain | Bila sumber milik creator lain → **bina semula** dengan visual sendiri dalam BM. Jangan guna rakaman/suara/jenama creator asal. |
+| Gaya bahasa | **Santai, bahasa sembang Malaysia** — bukan baku. Guna "anda" (BUKAN "korang" — klien minta tukar), "je", "la", "tau", "gila", "payah", "tolong" (klien: "terlampau baku sangat"). Untuk skrip narration & teks skrin. |
+| Ayat terjemahan | Mesti natural. Contoh ditegur: "Itu bukan makan bersih, itu kebuluran" → "Maksudnya tak makan, iaitu kebuluran." Elak terjemahan literal. |
+| Nampak asli | Klien tak suka panel/latar palsu ("tak cantik, tak nampak real"). Kekalkan video penuh skrin & **bunyi asal** ("suara saya nak"); tambah teks sahaja. |
+| Fakta | Jangan reka fakta. Jika tak pasti (contoh hari ke berapa trip, nama tempat), guna label neutral dan tanya. |
+
+## 3. CTA yang digunakan
+
+| Jenis video | CTA |
+|---|---|
+| Kurus/diet/program | **"Nak saya bantu kurus, cantik & sihat? DM "CANTIK""** (default) |
+| Join program | "Nak Join Program — DM CANTIK" |
+| Produk | **"Nak dapatkan produk Herbalife? DM "PRODUK""** / "DM / komen PRODUK — saya terangkan cara pembelian" |
+| Tea Mix (awal) | DM "TEAMIX" |
+| Peluang income/bisnes | DM "INFO" (ikut apa yang disebut dalam video) |
+| Kalori | "Berapa anda makan kalori sehari? Nak saya bantu? DM CANTIK" |
+| Doa / travel | Tiada CTA kecuali diminta |
+
+## 4. Penafian (disclaimer)
+
+- **Produk (BM):** "Produk ini tidak bertujuan untuk mendiagnosis, merawat, menyembuh atau mencegah sebarang penyakit."
+- **Produk (BI, jika dia tulis begitu):** "This product is not intended to treat and cure any disease."
+- **Pendapatan:** "Penafian: Pendapatan ialah pengalaman individu & bukan jaminan. Hasil bergantung pada usaha, masa & kemahiran masing-masing. Rujuk Penyata Purata Pendapatan Kasar Herbalife."
+- **Data pemakanan:** "Anggaran umum. Keperluan setiap orang berbeza." / "Nilai anggaran …"
+- **Hak cipta (jika diminta):** watermark kecil `© haslina.nasir` sepanjang video.
+- Disclaimer biasanya di kad penutup (bawah CTA, y ≈ 1480–1500), saiz kecil dalam pil hitam separa lutsinar.
+
+## 5. Fakta produk yang klien sahkan
+
+- **Tea Mix Herbalife** (Tea Mix with Hibiscus / Herbal Concentrate, perisa honey ginger): **6 kalori** segelas (dia betulkan "20 kalori" → "6 kalori sahaja"). Kebaikan yang dia guna: bertenaga, lebih fokus, anti-cravings, antioksidan. Jangan letak senarai "khasiat" panjang — dia minta fokus kalori & bertenaga.
+- **Collagen Plus Powder** (Herbalife Malaysia, perisa oren, 300g): bancuh dengan **air biasa, bukan air sejuk** (nanti berketul) → whisk → letak ice cube → paling baik minum **pagi waktu perut kosong**.
+- Tablet yang dia amalkan: Calcium Plus, Multivitamin & Minerals, Celactivo, TurmeriX, TC Formula, Omega 3 Fish Oil. Sebab: "ada gap nutrien yang badan perlukan, makin berusia kena add on".
+- Shake: Formula 1 (contoh perisa Summer Berry).
+- HQ Herbalife di Kuala Lumpur — produk original terus dari HQ.
+
+## 6. Gaya video yang sudah dibina (rujuk skrip dalam `gaya-video/`)
+
+| Gaya | Skrip | Bila guna |
+|---|---|---|
+| Talking head + kapsyen besar belakang (teks di belakang orang, MODNet) | `tulisan-belakang.py`, `niat-nak-diet.py` | Video bercakap pendek dengan ayat hook |
+| Kapsyen ikut audio (faster-whisper) | `dah-minum-shake.py`, `peluang-income.py`, `kapsyen-terjemah.py` | Video bercakap; terjemah BI→BM |
+| **Kinetic typography** (perkataan keluar satu-satu, kata kunci besar emas/putih, teks elak muka, B-roll bingkai bulat) | `gaya-kinetic.py`, `gaya-kinetic-auto.py` | Talking head panjang — gaya video contoh (umroh) |
+| Carta turun baris-demi-baris (tier warna + gambar Canva bulat) | `buah-ikut-gula.py`, `kopi-perut-buncit.py`, `*-turun-naik.py` | Infografik ranking makanan/minuman |
+| Jadual animasi (baris diisi satu-satu + gelembung penerangan) | `kalori-keadaan.py` | Jadual nombor → maksud |
+| Senarai bernombor dengan gambar | `senarai-*.py` | "7 sarapan", "7 senaman", dsb. |
+| **Senarai bernombor — brown aesthetic** (latar krim→latte, teks espresso/karamel, kad gambar, "NOMBOR 1–7", cop "RAMAI TAK PERASAN!" untuk no. terakhir, narasi suara CH) | `senarai-7-makanan-almari-brown.py` | Tema warna klien: **brown aesthetic** |
+| Cara bancuh / langkah 1-2-3 + tip + CTA | `bancuh-collagen.py`, `bancuh-teamix-tablet.py`, `teamix-cara-kebaikan.py` | Tutorial produk |
+| **Panel produk atas + video kecil bawah** (tajuk hitam, kata kunci serlah kuning) | `bancuh-collagen-panel.py` | Gaya video contoh ("Most Valuable Skill") |
+| **Gaya video contoh — video turun ke bawah** (panel atas: tajuk putih outline hitam, kata kunci kuning/cyan, langkah bertukar, gambar produk) | `shake-summer-berry-gaya-contoh.py` | Video resipi/tutorial — klien minta "nak video mcm ni" untuk video shake |
+| **Pop-up belon dialog** (belon putih bingkai gelap, ekor ke arah klien, emoji, pop & bertingkat) | `pop-up-dialog.py` | Skit/lip-sync — klien suka gaya "pop up macam dialog" (bukan teks menegak di tepi) |
+| Babak showcase produk (grid kad putih, pop satu-satu) | dalam `bancuh-teamix-tablet.py` (`prod_frame`) | Tunjuk produk sebelum CTA |
+| Travel vlog (klip + gambar Ken Burns, xfade, label pil emas, tag atas, kad penutup kabur) | `day2-osaka.py`, `usj-osaka.py`, `tea-ceremony.py`, `ambil-produk-hq.py` (+ `*-segmen.sh`) | Gabung banyak klip/gambar |
+| Slow-motion travel | `travel-slowmo.py` | Klip travel dengan font menarik |
+| Kata-kata/quote (baris muncul satu-satu atas gambar) | `quote-doa.py` | Doa / motivasi |
+| Promo/explainer | `promo-tpfm.py`, `explainer-menopaus.py`, `premenopause.py` | Promo program |
+
+Video siap disimpan dalam `video-siap/`. Gambar AI dalam `gaya-video/gambar-*/`.
+
+## 7. Aliran kerja teknikal
+
+### Rangka asas (setiap video)
+1. Probe: `ffprobe` (durasi, saiz, `side_data rotation`). Klip iPhone 1920×1080 dengan rotation -90 = menegak. Tiada rotation = melintang → crop ikut kedudukan subjek.
+2. Contact sheet: `ffmpeg -vf "fps=…,scale=…,tile=…"` → semak kandungan.
+3. Semak suara: `faster-whisper` (model `small`/`medium`, `language="ms"`, `word_timestamps=True`, `vad_filter=True`). Jika tiada suara → video senyap (`anullsrc`), cadangkan dia tambah lagu di IG/TikTok.
+4. Render: decode ffmpeg → rawvideo → PIL compositing setiap frame → encode `libx264 -crf 18 -pix_fmt yuv420p -movflags +faststart`, 1080×1920, 30fps.
+5. Semak frame (contact sheet) **sebelum** hantar.
+6. Salin ke `video-siap/`, skrip ke `gaya-video/`, commit + push ke branch `claude/new-session-8exr0i`, hantar dengan SendUserFile, ringkaskan dalam BM.
+
+### Penambahbaikan video
+`hqdn3d=1.2:1.2:3:3,unsharp=5:5:0.7,eq=contrast=1.06:saturation=1.12:brightness=0.02`
+
+### Travel vlog (banyak klip)
+- Setiap klip → segmen 1080×1920 (`scale…increase,crop`), gambar → `zoompan` (prescale 2160×3840 supaya licin).
+- Sambung dengan `xfade` (fade/smoothleft/smoothup/circleopen, 0.4–0.5s).
+- Overlay: tajuk pembuka, tag kecil atas, label pil (Playfair Italic dalam pil gelap berbingkai emas), kad penutup kabur + hashtag.
+- Gambar melintang → isian latar kabur, atau crop ikut subjek.
+- Screenshot IG orang lain → crop buang UI (nama akaun, jam, butang).
+
+### Kinetic typography
+- Kumpulan 2–3 perkataan; kata kunci = besar (Playfair Italic emas / Inter Black putih silih ganti), lain-lain kecil.
+- Kedudukan dipilih automatik guna matte MODNet (`~/easy-edit/models/modnet.onnx`) — cari ruang paling kosong, blok mengecil sendiri bila sempit.
+- **Jangan sorok teks belakang kepala** jika menjejaskan bacaan (klien tak suka teks hilang).
+- Buang jeda > 0.55s (jump cut) + punch-zoom.
+- Transkrip dialek mungkin salah — betulkan manual & beritahu klien perkataan yang diteka.
+
+### Gambar Canva (generate-image)
+- Hanya thumbnail **200px** → reka susun atur dengan bulatan ±150–200px.
+- **Cooldown kuota ±5 minit per gambar.** Tunggu dengan: `end=$(( $(date +%s) + 300 )); until [ $(date +%s) -ge $end ]; do sleep 10; done` (run_in_background), kemudian jana seterusnya. Beri kemas kini kemajuan (contoh "8/20 siap").
+- Prompt: `"<nama> (<penerangan BI>), food photography, centered on plain white background, no text"`, `SQUARE_1_1`.
+- `media.canva.com` disekat — guna fail blob dari tool-results.
+- Untuk produk Herbalife sebenar → **jangan jana**; ambil dari gambar/klip klien (crop) supaya label Malaysia tepat.
+
+### Narration suara AI (ElevenLabs)
+- Klien ada akaun ElevenLabs (Starter). API key disimpan sebagai network secret untuk `api.elevenlabs.io` (header `xi-api-key`) — jangan minta/tampal key dalam chat.
+- Suara klon: "Coach Haslina" — 3 sampel **santai** klien (memo 47s, bercakap dalam video "3 Basic Step" 95s, rakaman santai 40s). **Jangan guna rakaman klien membaca skrip** sebagai sampel — nada jadi formal (klien: "formal sgt"); guna rakaman dia bercakap spontan. **Tetapan pilihan klien ("wah yang terbaru ni bagus"):** model `eleven_v3`, `stability 0.5`, `similarity_boost 0.95`, tag `[casual]` di depan skrip, `language_code: ms`, endpoint `/with-timestamps` (buang token `[..]` dari masa perkataan).
+- Penutup CTA dalam suara: **"DM CANTIK ya!"**. Untuk tukar satu ayat sahaja, jana ayat itu & sambung (splice) supaya bahagian lain kekal.
+- **Ejaan ikut sebutan Malaysia dalam skrip TTS**: tulis "prodak" (bukan "produk") — klien kata "produk" bunyi Indonesia. Teks di skrin kekal ejaan betul.
+- (Lama, model v2) suara excited: `stability 0.3, similarity_boost 0.85, style 0.65, speed 1.05`.
+- **Bersihkan "angin mic"** pada narration AI: `highpass=f=110,lowpass=f=11000,afftdn=nr=14:nf=-32:tn=1,deesser=i=0.4,acompressor=threshold=-20dB:ratio=3,loudnorm=I=-15:TP=-1.5`.
+- Selaraskan narration dengan babak: potong audio & sisip jeda supaya ayat tip/CTA jatuh tepat pada kad.
+- Jangan commit fail profil/sampel suara ke GitHub (maklumat sensitif).
+
+### Fon
+- Fon Google (woff2) di `/root/.fonts/` (Playfair Display, Playfair Italic, Great Vibes). PIL boleh baca woff2.
+- Inter Display di `/usr/share/fonts/opentype/inter/`.
+- Emoji: `NotoColorEmoji.ttf` saiz 109 + `embedded_color=True`.
+- Playfair Italic **tiada glyph "→"** — elak simbol khas dalam fon hiasan.
+
+## 8. Kesilapan lalu & pembetulan
+
+| Masalah | Pembetulan |
+|---|---|
+| Teks kena muka | Turunkan/naikkan teks; guna matte MODNet atau letak di zon kosong (langit/siling). |
+| Teks terlindung ikon IG/TikTok | Kecilkan & alih ke kiri (CX), dalam safe zone. Kapsyen bawah jangan lebih rendah dari y ≈ 1250 (klien: "tengahkan sikit caption"). Teks atas jangan lebih tinggi dari y ≈ 300 (header IG/TikTok tutup bahagian atas). |
+| Teks lutsinar tak nampak | Isi pejal + bayang gelap. |
+| Kad penutup bertindih overlay lama | Simpan `clean = fr` sebelum overlay, kaburkan frame bersih. |
+| Tanda baca terpisah dalam kapsyen | Gabung token tanda baca ke perkataan sebelumnya. |
+| Hook terkeluar skrin (Great Vibes besar) | Kecilkan saiz (contoh 120 → 96). |
+| Gambar akhir hilang terlalu cepat sebelum CTA | Beri 2s label untuk gambar terakhir sebelum kad CTA. |
+| Watermark bertindih label/grid | Alih grid ke atas, tukar warna watermark ikut latar. |
+| Label salah ("petang/malam" tak tepat, "Ritual") | Ikut istilah klien ("Ceremony"), jangan andai masa/tempat. |
+| Kalori Tea Mix salah | 6 kalori (bukan 20). |
+| Model whisper besar terlalu lambat | Guna `medium` + betulkan manual. |
+| Video tiada suara → whisper "halusinasi" ("Terima kasih kerana menonton") | Abaikan; anggap tiada suara. |
+
+## 9. Git & penghantaran
+
+- Repo: `haslinahasim/Haslinasir`, branch kerja `claude/new-session-8exr0i` (draf PR #2).
+- Push: `git push -u origin claude/new-session-8exr0i` (cuba semula sehingga 4 kali).
+- Fail video > 50MB beri amaran GitHub tetapi tetap berjaya.
+- Akhir setiap tugasan: SendUserFile (`display: render`) + ringkasan BM: aliran video, apa yang diubah, nota (audio, CTA, disclaimer).
