@@ -303,6 +303,224 @@ right = card([], 'MUST HAVE · TABLETS',
 S[25] = page(AREA('1.45fr 1fr', f'<div style="display:grid;grid-template-rows:1fr 1fr;gap:22px;min-height:0">{left}</div>' + right),
              'ALL TIME RESCUE KIT', '<i>“Set nutrisi wajib ada sempena musim kenduri kendara”</i>', disc=False)
 
+# ================= remaining slides (restyled) =================
+CSS2 = """.tc{background:#fff;color:#1b1b1d;border-radius:22px;overflow:hidden;box-shadow:0 0 0 3px rgba(255,230,0,.25),0 18px 44px rgba(0,0,0,.6);display:flex;flex-direction:column}
+.tc .ch .t{font-size:34px}
+ol.n{list-style:none;counter-reset:n;display:flex;flex-direction:column;justify-content:space-evenly;flex:1;padding:18px 28px 22px;gap:12px}
+ol.n li{counter-increment:n;position:relative;padding-left:62px;font-size:33px;line-height:1.3;min-height:46px}
+ol.n li::before{content:counter(n);position:absolute;left:0;top:-2px;width:46px;height:46px;border-radius:50%;background:#C8161D;color:#fff;
+font-family:'Anton';font-size:26px;display:flex;align-items:center;justify-content:center}
+ol.n li b{font-weight:900}
+ol.n li small{display:block;font-size:25px;color:#555;margin-top:2px}
+ul.c{list-style:none;display:flex;flex-direction:column;justify-content:space-evenly;flex:1;padding:18px 28px 22px;gap:12px}
+ul.c li{position:relative;padding-left:56px;font-size:32px;line-height:1.3}
+ul.c li::before{content:"✔";position:absolute;left:0;top:-1px;width:40px;height:40px;border-radius:50%;background:#1f9d55;color:#fff;font-size:22px;display:flex;align-items:center;justify-content:center}
+.ppl{position:absolute}
+.frame{background:#fff;padding:12px;border-radius:22px;box-shadow:0 0 0 3px rgba(255,230,0,.3),0 20px 50px rgba(0,0,0,.65)}
+.frame img{display:block;border-radius:14px}
+.tag{display:inline-block;background:#FFE600;color:#000;font-weight:900;font-size:22px;padding:6px 16px;border-radius:30px;letter-spacing:1px}
+.ndisc{position:absolute;left:250px;right:230px;bottom:22px;text-align:center;font-size:18px;color:#eee}
+"""
+
+
+def tc(title, inner, style=''):
+    return f'<div class="tc" style="{style}"><div class="ch"><div class="t">{title}</div></div>{inner}</div>'
+
+
+def ol(items):
+    out = []
+    for it in items:
+        if isinstance(it, tuple):
+            out.append(f'<li><b>{it[0]}</b><small>{it[1]}</small></li>')
+        else:
+            out.append(f'<li>{it}</li>')
+    return '<ol class="n">' + ''.join(out) + '</ol>'
+
+
+def uc(items):
+    return '<ul class="c">' + ''.join(f'<li>{x}</li>' for x in items) + '</ul>'
+
+
+def P(body, h1, sub='', disc=False, h1cls='', css=''):
+    return page(body, h1, sub, disc, h1cls, CSS2 + css)
+
+
+def ppl(src, x, y, w):
+    return f'<img class="ppl" src="img/{src}" style="left:{x}px;top:{y}px;width:{w}px" alt="">'
+
+
+def box(x, y, w, h, inner):
+    return f'<div style="position:absolute;left:{x}px;top:{y}px;width:{w}px;height:{h}px;display:flex;flex-direction:column">{inner}</div>'
+
+
+# 1 cover
+S[1] = P(ppl('puzzle-01.jpg', 97, 107, 756) +
+         '<div style="position:absolute;left:900px;right:60px;top:170px;text-align:center">'
+         '<span class="tag" style="font-size:30px;padding:8px 26px">#3RD SEGMENT</span>'
+         '<div style="font-family:Anton;color:#FFE600;font-size:104px;line-height:1.12;margin-top:26px;text-shadow:0 6px 18px rgba(0,0,0,.6)">'
+         'ANTARA CABARAN<br>YANG PALING<br>SELALU / KERAP<br>DIALAMI</div>'
+         '<div style="margin-top:28px;display:flex;justify-content:center;gap:14px;flex-wrap:wrap">'
+         + ''.join(f'<span style="background:rgba(255,255,255,.12);border:2px solid rgba(255,230,0,.6);border-radius:30px;padding:8px 18px;font-weight:700;font-size:22px">{x}</span>'
+                   for x in ['Sarapan', 'Craving', 'Perut', 'Tenaga', 'Glowing', 'Naik berat']) +
+         '</div></div>', '', h1cls='')
+
+# 2 Cabaran 1
+f1 = ('<div style="display:flex;align-items:center;gap:18px;margin:0 22px 22px;padding:12px 18px;background:#FFF4D6;border:2px solid #F2C14E;border-radius:16px">'
+      '<img src="img/4467.png" style="height:120px" alt=""><div style="font-size:26px;line-height:1.3"><b style="color:#C8161D">Jawapan mudah:</b><br>'
+      'Formula 1 shake: siap dalam 1 minit</div></div>')
+S[2] = P(AREA('1fr 1fr',
+              tc('FAHAMI APA TERJADI BILA TERSALAH PILIH SARAPAN',
+                 ol(['Terlebih lapar pada waktu tengah hari', 'Kita cenderung untuk terlebih makan', 'Selalu rasa craving',
+                     'Cepat penat dan senang mengantuk', 'Berat mudah naik tapi susah turun', 'Masalah kesihatan terutama diabetes'])) +
+              tc('CIRI-CIRI SARAPAN SIHAT',
+                 uc(['Perlu rendah kalori tapi tinggi protein', 'Tinggi nutrisi dan zat vitamin', 'Penuh dengan fiber',
+                     'Nak yang mudah &amp; cepat disediakan, tapi biasanya kos mahal']) + f1), 'margin-bottom:110px'),
+         'CABARAN 1: NAK MENDAPATKAN “SARAPAN SIHAT”')
+
+# 4 Cabaran 2
+S[4] = P(box(60, 150, 1320, 820, tc('FAHAMI KENAPA KITA SELALU LAPAR (BUKAN SEBAB PERUT JE!)',
+         ol([('Craving bukan lapar', 'Tu signal otak minta gula atau comfort, bukan tenaga.'),
+             ('Kurang protein &amp; serat', 'Bila nutrisi tak cukup, cepat rasa nak makan lagi.'),
+             ('Gula darah tak stabil', 'Bila naik-turun mendadak, badan rasa lemau &amp; lapar balik.'),
+             ('Kurang tidur &amp; stress', 'Ganggu hormon lapar (ghrelin naik, leptin turun).'),
+             ('Dehidrasi', 'Kadang kita rasa lapar, padahal badan haus je pun!')]), 'height:100%')) +
+         ppl('ppl-04.jpg', 1406, 267, 514), 'CABARAN 2: CEPAT LAPAR / SUSAH KAWAL CRAVING')
+
+# 6 Cabaran 3
+S[6] = P(box(60, 150, 1350, 820, tc('FAHAMKAN: KENAPA PERUT KITA BUNCIT? BUKAN SEBAB MAKAN BANYAK JE!',
+         ol([('Penghadaman tak lancar', 'Bila jarang membuang (tak lawas), toksin &amp; angin terkumpul = perut naik &amp; rasa sebu.<br>Usus tak sihat = nutrisi kurang serap, badan pun susah shaping.'),
+             ('Lemak viseral (lemak dalam perut)', 'Lemak ni balut organ dalaman, bukan nampak luar tapi bahaya.<br>Ramai tak tahu berat turun tapi perut masih buncit sebab lemak viseral tak clear.'),
+             ('Kurang senaman + tak cukup protein', 'Takde toning, otot lemah, kulit mula kendur.<br>Bila kurang protein, perut cepat lapar &amp; craving pun jadi-jadi.')]), 'height:100%')) +
+         ppl('ppl-06.jpg', 1438, 221, 482), 'CABARAN 3: NAK KEMPIS PERUT, KECIL LENGAN / PEHA', h1cls='sm')
+
+# 8 Omega
+S[8] = P('<div class="frame" style="position:absolute;left:150px;top:40px;width:1620px"><img src="img/omega-08.jpg" style="width:100%" alt=""></div>', '')
+
+# 9 Transformasi
+S[9] = P('<div style="position:absolute;left:0;right:0;top:160px;display:flex;justify-content:center;gap:70px;align-items:flex-start">'
+         '<div style="text-align:center"><div class="frame" style="transform:rotate(-2deg)"><img src="img/tf-09a.jpg" style="height:700px" alt=""></div>'
+         '<div class="tag" style="margin-top:22px">3 BULAN · TUBUH MAKIN SHAPE</div></div>'
+         '<div style="text-align:center;position:relative"><div class="frame" style="transform:rotate(2deg)"><img src="img/tf-09b.jpg" style="height:700px" alt=""></div>'
+         '<img src="img/tpfm-09.jpg" style="position:absolute;top:-40px;left:50%;margin-left:-80px;width:160px;border-radius:50%;box-shadow:0 8px 20px rgba(0,0,0,.5)" alt="">'
+         '<div class="tag" style="margin-top:22px">−12.95 KG · NOV 2024 → JAN 2025</div></div></div>'
+         '<div class="ndisc">Penafian: Keputusan ini adalah tidak tipikal. Hasil individu mungkin berbeza-beza.</div>',
+         'PERBEZAAN BILA RESHAPE, TAK SAMA DAH BENTUK BADAN', h1cls='sm')
+
+# 10 Cabaran 4
+stat = ('<div style="display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:16px;padding:20px 24px 6px">'
+        '<div style="background:#C8161D;color:#fff;border-radius:18px;padding:16px;text-align:center"><div style="font-family:Anton;font-size:92px;line-height:1">10–20%</div><div style="font-size:28px;font-weight:700">Senaman membantu</div></div>'
+        '<div style="background:#f4f4f6;border-radius:18px;padding:16px;text-align:center"><div style="font-size:72px">🏃</div><div style="font-size:28px"><b>Kardio / step</b><br>jantung &amp; stamina</div></div>'
+        '<div style="background:#f4f4f6;border-radius:18px;padding:16px;text-align:center"><div style="font-size:72px">🏋️</div><div style="font-size:28px"><b>Bebanan</b><br>otot (muscle mass)</div></div></div>')
+S[10] = P(box(60, 290, 1290, 680, tc('FAHAMKAN TENTANG FAKTA SENAMAN', stat +
+          '<div style="padding:14px 28px;font-size:33px;line-height:1.4;flex:1;display:flex;align-items:center">Walaupun tak banyak, tapi penting untuk kita rasa lebih bertenaga dan tingkatkan metabolisma supaya lebih mudah membakar kalori.</div>'
+          '<div style="margin:0 24px 24px;padding:16px 20px;background:#FFF4D6;border:2px solid #F2C14E;border-radius:16px;font-size:28px"><b style="color:#C8161D">Rules penting:</b> bersenam + jangan tambah kalori (cepat kurus)</div>',
+          'height:100%')) + ppl('ppl-10.jpg', 1382, 293, 482),
+          'CABARAN 4: TIADA MASA BERSENAM /<br>NAK LEBIH TENAGA', h1cls='sm')
+
+# 12 Senaman / workout
+phone = ('<div style="position:absolute;left:80px;top:150px;width:420px;height:880px;background:#111;border-radius:50px;padding:16px;box-shadow:0 0 0 3px rgba(255,230,0,.35),0 20px 50px rgba(0,0,0,.7)">'
+         '<img src="img/app-12.jpg" style="width:100%;height:100%;object-fit:cover;object-position:top;border-radius:36px" alt=""></div>')
+S[12] = P(phone + box(560, 150, 1300, 820,
+          tc('SENAMAN PENTING UNTUK KURUS, BUKAN SEKADAR MAKAN JAGA',
+             ol([('Boost metabolisma', 'Makin tinggi metabolisma, makin cepat bakar kalori.'),
+                 ('Tingkatkan pembakaran lemak', 'Especially lemak tepu kat perut, lengan &amp; peha.'),
+                 ('Elak loose skin lepas turun berat', 'Otot terbina, badan lebih firm &amp; cantik shape.'),
+                 ('Tingkatkan hormon gembira', 'Bantu lawan stress &amp; craving makanan manis.'),
+                 ('Support jantung &amp; kesihatan dalaman', 'Bukan kurus je, tapi sihat menyeluruh.')]).replace('font-size:29px', '') +
+             '<div style="margin:0 24px 22px;padding:14px 20px;background:#FFF4D6;border:2px solid #F2C14E;border-radius:16px;font-size:23px;line-height:1.45">'
+             '<b style="color:#C8161D;font-size:26px">📱 Guna App We Do Transformations</b><br>✔ Jadual senaman harian, level beginner sampai advanced · ✔ Tak perlu gym, boleh buat kat rumah je<br>'
+             '✔ Tracking progress minggu ke minggu · ✔ Nutrition + workout seimbang = <b>PERFECT IDEAL WEIGHT</b></div>', 'height:100%')),
+          '<span style="margin-left:420px">SENAMAN / WORKOUT</span>', css='ol.n li{font-size:26px}ol.n li small{font-size:21px}')
+
+# 14 Cabaran 40an
+S[14] = P(box(60, 150, 1310, 820, tc('FAHAMKAN TENTANG KESIHATAN WARGA USIA MENUJU EMAS',
+          '<div style="padding:18px 28px 0;font-size:26px;color:#555">Beberapa faktor struggle mereka usia seperti ini:</div>' +
+          uc(['Metabolisma makin slow', 'Badan cepat penat dan letih', 'Tidur kurang berkualiti (less deep sleep)', 'Cravings manis, berminyak',
+              'Hormon tak stabil untuk wanita', 'Sendi, ligamen dan sakit-sakit badan', 'Penyakit 3 serangkai: kencing manis, darah tinggi', 'Kolesterol dan gout'])
+          .replace('<ul class="c">', '<ul class="c" style="display:grid;grid-template-columns:1fr 1fr;align-content:space-evenly">'), 'height:100%')) +
+          ppl('ppl-14a.jpg', 1576, 179, 281) + ppl('ppl-14b.jpg', 1656, 516, 221) + ppl('ppl-14c.jpg', 1401, 538, 175),
+          'CABARAN UNTUK USIA 40an KE ATAS')
+
+# 18a Skin routine
+STEPS = [('CLEANSE', '0766', 'Cleanser', 'Bersihkan wajah pagi &amp; malam'),
+         ('TONE', '0767', 'Toner', 'Menyeimbangkan &amp; menyegarkan kulit'),
+         ('TREAT', '0768', 'Serum', 'Rawat &amp; kurangkan garis halus, tingkatkan keanjalan'),
+         ('MOISTURIZE', '0769', 'Moisturizer', 'Lembapkan &amp; lindungi kulit sepanjang hari'),
+         ('PROTECT', '0899', 'SPF 30', 'Lindungi kulit dari sinar UV &amp; kekalkan kulit sihat'),
+         ('PURIFY', '0773', 'Clay Mask', 'Gunakan 1–2 kali seminggu untuk kulit lebih bersih')]
+SKCSS = """.sk{position:absolute;left:60px;right:60px;top:345px;height:600px;display:flex;align-items:stretch;gap:0}
+.st{flex:1;position:relative;background:linear-gradient(180deg,#f7f8fa 0%,#d9dde4 100%);border-radius:26px;margin:0 9px;display:flex;flex-direction:column;align-items:center;
+box-shadow:0 0 0 2px rgba(255,255,255,.4),0 20px 44px rgba(0,0,0,.6);padding:52px 14px 18px;text-align:center;color:#1b1b1d}
+.st .no{position:absolute;top:-30px;left:50%;margin-left:-32px;width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#D3141C,#7a1546);
+color:#fff;font-family:Anton;font-size:34px;display:flex;align-items:center;justify-content:center;border:4px solid #FFE600}
+.st .lb{font-family:Anton;font-size:30px;color:#C8161D;letter-spacing:1px}
+.st .im{flex:1;display:flex;align-items:flex-end;justify-content:center;padding:6px 0 10px}
+.st .im img{max-height:340px;max-width:190px;filter:drop-shadow(0 14px 12px rgba(0,0,0,.28))}
+.st .nm{font-weight:900;font-size:26px}.st .ds{font-size:20px;color:#555;line-height:1.3;margin-top:4px;min-height:50px}
+.st.mask{background:linear-gradient(180deg,#f3fbf5,#dcefe2)}
+.badges{position:absolute;left:250px;right:250px;bottom:34px;display:flex;justify-content:space-between;gap:10px}
+.badges span{background:rgba(0,0,0,.45);border:1.5px solid rgba(255,255,255,.35);border-radius:30px;padding:9px 16px;font-size:19px;font-weight:700;white-space:nowrap}
+.r7{position:absolute;left:0;right:0;top:125px;text-align:center}
+.r7 b{font-family:Anton;font-weight:400;font-size:58px;color:#fff;letter-spacing:2px}.r7 b span{color:#FFE600}
+.r7 div{display:inline-block;margin-top:8px;background:linear-gradient(90deg,#D3141C,#7a1546 55%,#2a2f8f);padding:8px 26px;border-radius:30px;font-weight:700;font-size:24px;letter-spacing:1px}
+"""
+steps = ''.join(f'<div class="st{" mask" if i == 5 else ""}"><div class="no">{i + 1}</div><div class="lb">{lb}</div>'
+                f'<div class="im"><img src="img/{s}.png" alt=""></div><div class="nm">{nm}</div><div class="ds">{ds}</div></div>'
+                for i, (lb, s, nm, ds) in enumerate(STEPS))
+S['18a'] = P('<div class="r7"><b>RESULT IN <span>7 DAYS</span></b><br><div>KULIT LEBIH BERSIH · LEBIH LICIN · LEBIH CERAH · LEBIH BERSERI</div></div>'
+             f'<div class="sk">{steps}</div>'
+             '<div class="badges">' + ''.join(f'<span>{x}</span>' for x in ['🧪 Teruji secara klinikal', '🌿 Bebas paraben', '🔬 Dermatology tested',
+                                                                            '🛡️ Sesuai semua jenis kulit', '☀️ Perlindungan UVA/UVB']) + '</div>',
+             'MUST HAVE <span style="color:#fff">HERBALIFE SKIN</span> · 6 LANGKAH MUDAH', h1cls='sm', css=SKCSS)
+
+# 18b Skin benefits + extra care
+BEN = [('🫧', 'Membersih secara menyeluruh', 'Menanggalkan kotoran, minyak berlebihan &amp; kekotoran'),
+       ('💧', 'Menyeimbang &amp; menyegarkan', 'Mengekalkan kelembapan semula jadi dan pH kulit'),
+       ('✨', 'Mengurangkan garis halus', 'Membantu memperbaiki penampilan garis halus &amp; kedutan'),
+       ('🛡️', 'Melembap &amp; melindungi', 'Kulit lebih lembut, licin &amp; terhidrat sepanjang hari'),
+       ('🌸', 'Mencerah &amp; berseri', 'Kulit tampak lebih cerah, sekata &amp; berseri sihat')]
+ben = ''.join(f'<div style="display:flex;gap:16px;align-items:center"><div style="width:62px;height:62px;flex:none;border-radius:50%;background:#FFF4D6;border:2px solid #F2C14E;display:flex;align-items:center;justify-content:center;font-size:32px">{e}</div>'
+              f'<div><div style="font-weight:900;font-size:30px">{a}</div><div style="font-size:23px;color:#555">{b}</div></div></div>' for e, a, b in BEN)
+EXTRA = [('0770', 'Firming Eye Gel', 'Segarkan kulit halus sekitar mata'), ('0771', 'Hydrating Eye Cream', 'Bantu garis halus sekitar mata, waktu tidur'),
+         ('0774', 'Replenishing Night Cream', 'Krim kaya, bantu lembapkan kulit waktu malam'), ('111K', 'Vitamin Facial Mask', 'Hidrasi &amp; nutrisi untuk kulit')]
+ext = ''.join(f'<div style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px"><div style="height:330px;display:flex;align-items:flex-end">'
+              f'<img src="img/{s}.png" style="max-height:330px;max-width:200px;filter:drop-shadow(0 12px 10px rgba(0,0,0,.25))" alt=""></div>'
+              f'<div style="font-weight:900;font-size:22px">{n}</div><div style="font-size:18px;color:#555;line-height:1.25">{d}</div></div>' for s, n, d in EXTRA)
+inside = ('<div style="display:flex;align-items:center;gap:18px;margin:0 22px 20px;padding:12px 18px;background:#FFF4D6;border:2px solid #F2C14E;border-radius:16px">'
+          '<img src="img/0056.png" style="height:110px" alt=""><div style="font-size:24px;line-height:1.3"><b style="color:#C8161D">Cantik luar + dalam:</b> '
+          'gandingkan rutin SKIN dengan Collagen Plus Powder</div></div>')
+S['18b'] = P(AREA('1fr 1.25fr',
+              tc('MANFAAT UTAMA', f'<div style="flex:1;display:flex;flex-direction:column;justify-content:space-evenly;padding:20px 28px">{ben}</div>') +
+              tc('RAWATAN TAMBAHAN · MATA &amp; MALAM',
+                 f'<div style="flex:1;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:20px 18px;align-items:end">{ext}</div>' + inside),
+              'margin-bottom:110px'),
+             'SAYANGI KULIT, <span style="color:#fff">YAKIN DIRI!</span> ♡')
+
+# 19 skin transformation
+S[19] = P('<div style="position:absolute;left:0;right:0;top:150px;display:flex;justify-content:center;gap:60px;align-items:flex-start">'
+          '<div class="frame" style="transform:rotate(-1.5deg)"><img src="img/sk-19a.jpg" style="height:780px" alt=""></div>'
+          '<div class="frame" style="transform:rotate(1.5deg)"><img src="img/sk-19b.jpg" style="height:780px" alt=""></div></div>',
+          'TRANSFORMASI CABARAN KULIT MUKA')
+
+# 20 Cabaran 6
+S[20] = P(box(60, 290, 1340, 690, tc('TERDAPAT PELBAGAI PUNCA YANG BOLEH MENYEBABKAN KEKURANGAN BERAT BADAN',
+          '<div style="display:grid;grid-template-columns:1fr 1.25fr;flex:1">'
+          '<div style="border-right:2px solid #eee;display:flex;flex-direction:column"><div style="padding:18px 28px 0;font-weight:900;font-size:26px;color:#C8161D">PUNCA</div>'
+          + ol(['Masalah genetik atau keturunan', 'Kurang makanan dan minuman yang berkhasiat', 'Stres atau tekanan emosi']) + '</div>'
+          '<div style="display:flex;flex-direction:column"><div style="padding:18px 28px 0;font-weight:900;font-size:26px;color:#1f9d55">LANGKAH UNTUK NAIKKAN BERAT</div>'
+          + uc(['Amalkan diet seimbang untuk menambah berat badan', 'Senaman untuk menambah berat badan', 'Membina otot',
+                'Suplemen yang mengandungi vitamin dan mineral']) + '</div></div>', 'height:100%')) +
+          ppl('ppl-20a.jpg', 1430, 342, 153) + ppl('ppl-20b.jpg', 1583, 286, 337),
+          'CABARAN 6: TERLAMPAU KURUS<br>(nak naikkan berat)', h1cls='sm', css='ol.n li,ul.c li{font-size:30px}')
+
+# 24 video
+S[24] = P('<div style="position:absolute;left:50%;margin-left:-250px;top:140px;width:500px;height:900px;background:#111;border-radius:50px;padding:16px;box-shadow:0 0 0 3px rgba(255,230,0,.35),0 20px 50px rgba(0,0,0,.7)">'
+          '<img src="img/vid-24.jpg" style="width:100%;height:100%;object-fit:cover;border-radius:36px" alt="">'
+          '<div style="position:absolute;left:50%;top:50%;margin:-55px 0 0 -55px;width:110px;height:110px;border-radius:50%;background:rgba(200,22,29,.9);display:flex;align-items:center;justify-content:center;font-size:50px;padding-left:10px;box-shadow:0 8px 24px rgba(0,0,0,.5)">▶</div></div>'
+          '<div style="position:absolute;left:120px;top:420px;width:460px;text-align:center"><span class="tag" style="font-size:30px">▶ TONTON VIDEO</span>'
+          '<div style="font-size:30px;font-weight:700;margin-top:20px;line-height:1.35">Cara buat air jamu kempis perut, langkah demi langkah</div></div>',
+          'RESEPI AIR JAMU KEMPIS PERUT')
+
 for k, v in S.items():
-    open(f'slide-{k:02d}.html', 'w').write(v)
-print(sorted(S))
+    open(f'slide-{k:02d}.html' if isinstance(k, int) else f'slide-{k}.html', 'w').write(v)
+print(len(S))
