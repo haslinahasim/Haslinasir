@@ -1,0 +1,4 @@
+# Fail suara peribadi CH — jangan commit (repo public)
+suara-ai/
+*.pt
+voice_add.json
