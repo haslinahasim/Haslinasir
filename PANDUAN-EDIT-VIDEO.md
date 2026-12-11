@@ -115,6 +115,8 @@ Video siap disimpan dalam `video-siap/`. Gambar AI dalam `gaya-video/gambar-*/`.
 - **Cooldown kuota ±5 minit per gambar.** Tunggu dengan: `end=$(( $(date +%s) + 300 )); until [ $(date +%s) -ge $end ]; do sleep 10; done` (run_in_background), kemudian jana seterusnya. Beri kemas kini kemajuan (contoh "8/20 siap").
 - Prompt: `"<nama> (<penerangan BI>), food photography, centered on plain white background, no text"`, `SQUARE_1_1`.
 - `media.canva.com` disekat — guna fail blob dari tool-results.
+- **Resolusi penuh (berjaya):** `generate-image` → ambil media id → `create-design` (brief "single full-bleed photo using the referenced image, no text", `references:[media_id]`, format "Presentation (16:9)" / "Instagram Post (Square)") → poll `get-create-design-async-job` → `export-design` jpg `width 1920` → `curl` URL `export-download.canva.com` (dibenarkan). Dapat 1920px, bukan 200px.
+- **Semua wanita dalam visual mesti bertudung** (klien minta). Gambar lifestyle library Herbalife tak bertudung → jana sendiri wanita Melayu bertudung.
 - Untuk produk Herbalife sebenar → **jangan jana**; ambil dari gambar/klip klien (crop) supaya label Malaysia tepat.
 - **Sumber gambar produk Herbalife (klien minta guna ini): https://herbalife-library.web.app/** — katalog Herbalife Malaysia (74 produk, label MY).
   - Senarai: `data/products.json` (sku, name, flavor, images[]). Gambar: `images/<fail>` (resolusi penuh), `thumbs/<fail>` (480px).
