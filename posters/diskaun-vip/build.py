@@ -4,7 +4,7 @@
 
 CSS = '''*{box-sizing:border-box;margin:0;padding:0}
 body{background:#000;font-family:'Montserrat',Arial,sans-serif;color:#fff}
-.poster{width:1920px;height:1080px;position:relative;overflow:hidden;background:#000 url(img/bg.jpg) center/cover no-repeat}
+.poster{width:1920px;height:1080px;position:relative;overflow:hidden;background:linear-gradient(rgba(8,2,3,.62),rgba(8,2,3,.62)),#000 url(img/bg.jpg) center/cover no-repeat}
 .lw{position:absolute;left:58px;top:52px;height:74px;mix-blend-mode:screen}
 .lh{position:absolute;right:58px;top:72px;height:40px;mix-blend-mode:screen}
 .kick{position:absolute;left:0;right:0;top:30px;text-align:center;color:#E8B84A;font-weight:700;font-size:20px;letter-spacing:9px}
