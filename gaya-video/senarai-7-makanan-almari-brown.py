@@ -151,7 +151,7 @@ def cta():
     return im
 CTA = cta()
 # client's photo behind the CTA: cover-fit, warm brown grade, soft bottom fade (face stays clear above the card)
-_p = Image.open("img/ch.png").convert("RGB"); _sc = max(W / _p.width, H / _p.height) * 1.08
+_p = Image.open("img/ch.png").convert("RGB"); _sc = max(W / _p.width, H / _p.height) * 1.25
 _p = _p.resize((int(_p.width * _sc), int(_p.height * _sc)), Image.LANCZOS)
 _a = np.asarray(_p).astype(np.float32); _a = _a * 0.82 + np.array([120, 80, 55]) * 0.18
 _fy = np.linspace(0, 1, _a.shape[0])[:, None, None]; _a = _a * (1 - 0.35 * np.clip((_fy - 0.5) / 0.5, 0, 1))
@@ -203,7 +203,7 @@ for n in range(int(TOTAL * FPS)):
             paste(img, th, x, y, min(1, ease((lt - 0.2 - j * 0.1) / 0.2)) * o, 0.4 + 0.6 * min(p, 1.08))
         p = back((lt - 2.4) / 0.45); paste(img, OUT_T2, CX, 1150, min(1, ease((lt - 2.4) / 0.2)) * o, 0.7 + 0.3 * min(p, 1.06))
     else:
-        lt = t - CTA_AT; z = 1 - 0.06 * min(lt / 8, 1)
+        lt = t - CTA_AT; z = 0.95 + 0.05 * min(lt / 8, 1)
         paste(img, CH_BG, W / 2, H / 2 + 40, ease(lt / 0.6), z)
         p = ease((lt - 0.3) / 0.5); paste(img, CTA, W / 2, 1300 + 30 * (1 - p), p, 0.95 + 0.05 * p)
     for ph in PHR:
