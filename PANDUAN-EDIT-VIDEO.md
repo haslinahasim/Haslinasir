@@ -116,6 +116,12 @@ Video siap disimpan dalam `video-siap/`. Gambar AI dalam `gaya-video/gambar-*/`.
 - Prompt: `"<nama> (<penerangan BI>), food photography, centered on plain white background, no text"`, `SQUARE_1_1`.
 - `media.canva.com` disekat — guna fail blob dari tool-results.
 - Untuk produk Herbalife sebenar → **jangan jana**; ambil dari gambar/klip klien (crop) supaya label Malaysia tepat.
+- **Sumber gambar produk Herbalife (klien minta guna ini): https://herbalife-library.web.app/** — katalog Herbalife Malaysia (74 produk, label MY).
+  - Senarai: `data/products.json` (sku, name, flavor, images[]). Gambar: `images/<fail>` (resolusi penuh), `thumbs/<fail>` (480px).
+  - Jenis gambar: `pc-<sku>-my.png` (pek produk, latar lutsinar — crop guna getbbox), `pp-*.png` (minuman siap bancuh), `li-*.jpg` (lifestyle orang minum), `pn-*` (fakta pemakanan).
+  - SKU biasa: F1 Summer Berries 4470, F1 Vanilla 4466, F3 Protein 0242, Herbal Aloe Original 0006, Tea Mix Honey Ginger 2121, Multivitamin & Minerals 3115, Mixed Fibres with Inulin 2865.
+  - Guna gambar library dulu untuk produk & orang minum; Canva AI hanya untuk babak yang tiada dalam library (contoh keluarga Melayu berbuka).
+  - Laman ini hanya paparan (tiada upload).
 
 ### Narration suara AI (ElevenLabs)
 - Klien ada akaun ElevenLabs (Starter). API key disimpan sebagai network secret untuk `api.elevenlabs.io` (header `xi-api-key`) — jangan minta/tampal key dalam chat.
