@@ -27,10 +27,10 @@ ITEMS = [(6.54, "WAKTU SAHUR", "Formula 1 Shake", "Sahur ringkas: protein, vitam
          (21.74, "WAKTU SAHUR", "Multivitamin & Minerals", "Lengkapkan vitamin & mineral harian", "h4_multi.jpg", "pc-3115-my.png", None),
          (27.536, "WAKTU BERBUKA", "Herbal Aloe", "Campur air — segar, senang minum air lebih", "h5_aloe.jpg", "pc-0006-my.png", "pp-hac-original.png"),
          (32.0, "WAKTU BERBUKA", "Tea Mix", "6 kalori segelas · segar & bertenaga", "h6_tea.jpg", "pc-2121-my.png", "pp-htc-honey-ginger.png")]
-SAHUR_AT, BERBUKA_AT, OUTRO_AT, CTA_AT = 5.36, 26.0, 37.84, 40.1
+SAHUR_AT, BERBUKA_AT, MAGHRIB_AT, OUTRO_AT, CTA_AT = 5.36, 26.0, 37.80, 42.34, 44.6
 SEG = []
 for i, it in enumerate(ITEMS):
-    end = ITEMS[i + 1][0] if i + 1 < len(ITEMS) else OUTRO_AT
+    end = ITEMS[i + 1][0] if i + 1 < len(ITEMS) else MAGHRIB_AT
     if it[0] < BERBUKA_AT < end: end = BERBUKA_AT
     SEG.append((it[0], end))
 # brown-aesthetic background: cream → latte gradient, warm glow, light paper grain
@@ -114,8 +114,16 @@ PHR = phrases(words)
 
 
 LIFE = [photo_card(cover("img/" + it[4], 800, 470), 800, 470) for it in ITEMS]
-PACK = [cutout(L + it[5], 300) for it in ITEMS]
-PREP = [cutout(L + it[6], 270) if it[6] else None for it in ITEMS]
+# saiz relatif sebenar: F1 & Aloe paling tinggi; F3, Fibre, Tea Mix ~separuh; Multivitamin rendah sikit dari F3
+REL = [1.0, 0.55, 0.55, 0.48, 1.0, 0.55]
+PACK = [cutout(L + it[5], int(320 * r)) for it, r in zip(ITEMS, REL)]
+BASE = 1170  # garis dasar bawah produk
+PREP = [cutout(L + it[6], int(320 * r * 0.7)) if it[6] else None for it, r in zip(ITEMS, REL)]  # gelas lebih kecil dari pek
+GAPX = 36
+POS = []
+for pk, pr in zip(PACK, PREP):
+    tw = pk.width + (GAPX + pr.width if pr else 0); x0 = CX - tw / 2
+    POS.append((x0 + pk.width / 2, x0 + pk.width + GAPX + pr.width / 2 if pr else None))
 NAMES = [stext(f"{i + 1}. {it[2]}", fit(f"{i + 1}. {it[2]}", PF, 70, 860), ESP) for i, it in enumerate(ITEMS)]
 POINTS = [pill(it[3], fit(it[3], XB, 40, 780), ESP, (255, 250, 242)) for it in ITEMS]
 SECT = {k: pill(k, F(BLK, 40), CREAM, ESP if k == "WAKTU SAHUR" else CARAMEL) for k in ("WAKTU SAHUR", "WAKTU BERBUKA")}
@@ -124,9 +132,10 @@ FAMILY = photo_card(fam, 640, 640)
 HOOK = [(stext("Sahur & Berbuka", F(PF, 96), ESP), 390, 0.0),
         (stext("dengan Herbalife", F(GV, 100), CARAMEL), 505, 0.6)]
 HOOK_Q = pill("Apa yang saya amalkan?", F(XB, 46), CREAM, ESP)
-THUMBS = [cutout(L + it[5], 150) for it in ITEMS]
+THUMBS = [cutout(L + it[5], int(150 * r)) for it, r in zip(ITEMS, REL)]
 SPL = {"WAKTU SAHUR": (stext("WAKTU", F(XB, 54), MOCHA, track=12), stext("SAHUR", F(BLK, 170), ESP), stext("sebelum subuh", F(PFI, 64), CARAMEL)),
        "WAKTU BERBUKA": (stext("WAKTU", F(XB, 54), MOCHA, track=12), stext("BERBUKA", F(BLK, 150), CARAMEL), stext("bila azan maghrib", F(PFI, 64), ESP))}
+MG_T = stext("Lepas solat Maghrib,", F(PF, 76), ESP); MG_T2 = stext("baru makan berat", F(GV, 104), CARAMEL)
 OUT_T = stext("Sekeluarga boleh", F(PF, 76), ESP); OUT_T2 = stext("amalkan sama-sama!", F(GV, 104), CARAMEL)
 DISC = multiline(["Produk ini tidak bertujuan untuk mendiagnosis, merawat,", "menyembuh atau mencegah sebarang penyakit."], F(XB, 26), MOCHA)
 
@@ -171,7 +180,7 @@ for n in range(int(TOTAL * FPS)):
         p = back((t - 0.3) / 0.6); paste(img, FAMILY, CX, 950, min(1, ease((t - 0.3) / 0.3)) * o, (0.85 + 0.15 * min(p, 1.03)) * 0.78)
         for j, th in enumerate(THUMBS):
             dl = 2.9 + j * 0.15; p = back((t - dl) / 0.4)
-            paste(img, th, CX + (j - 2.5) * 140, 1300, min(1, ease((t - dl) / 0.2)) * o, 0.4 + 0.6 * min(p, 1.08))
+            paste(img, th, CX + (j - 2.5) * 140, 1375 - th.height / 2, min(1, ease((t - dl) / 0.2)) * o, 0.4 + 0.6 * min(p, 1.08))
         p = back((t - 1.5) / 0.4)
         paste(img, HOOK_Q, CX, 615, min(1, ease((t - 1.5) / 0.2)) * o, 0.6 + 0.4 * min(p, 1.06))
     elif SAHUR_AT <= t < ITEMS[0][0] or BERBUKA_AT <= t < ITEMS[4][0]:   # section splash
@@ -182,23 +191,27 @@ for n in range(int(TOTAL * FPS)):
         p = back(lt / 0.4); paste(img, b, CX, 700, min(1, ease(lt / 0.2)) * o, 0.6 + 0.4 * min(p, 1.08))
         paste(img, c, CX, 840, ease((lt - 0.3) / 0.3) * o)
         if k == "WAKTU BERBUKA": paste(img, FAMILY, CX, 1130, ease((lt - 0.2) / 0.3) * o, 0.55)
-    elif t < OUTRO_AT:                                             # products
+    elif t < MAGHRIB_AT:                                           # products
         for i, (a, b) in enumerate(SEG):
             if a <= t < b:
                 lt = t - a; o = ease((b - t) / 0.25); it = ITEMS[i]
                 paste(img, SECT[it[1]], CX, 325, o)
                 p = back(lt / 0.5); paste(img, LIFE[i], CX, 615 + 40 * (1 - min(p, 1)), min(1, ease(lt / 0.2)) * o, 0.85 + 0.15 * min(p, 1.03))
-                dx = -120 if PREP[i] else 0
-                p = back((lt - 0.35) / 0.45); paste(img, PACK[i], CX + dx, 1010 + 30 * (1 - min(p, 1)), min(1, ease((lt - 0.35) / 0.2)) * o, 0.6 + 0.4 * min(p, 1.06))
+                p = back((lt - 0.35) / 0.45); paste(img, PACK[i], POS[i][0], BASE - PACK[i].height / 2 + 30 * (1 - min(p, 1)), min(1, ease((lt - 0.35) / 0.2)) * o, 0.6 + 0.4 * min(p, 1.06))
                 if PREP[i]:
-                    q = back((lt - 0.6) / 0.45); paste(img, PREP[i], CX + 160, 1030, min(1, ease((lt - 0.6) / 0.2)) * o, 0.6 + 0.4 * min(q, 1.06))
+                    q = back((lt - 0.6) / 0.45); paste(img, PREP[i], POS[i][1], BASE - PREP[i].height / 2, min(1, ease((lt - 0.6) / 0.2)) * o, 0.6 + 0.4 * min(q, 1.06))
                 paste(img, NAMES[i], CX, 1225, ease((lt - 0.5) / 0.35) * o)
                 paste(img, POINTS[i], CX, 1315, ease((lt - 1.0) / 0.35) * o)
     elif t < CTA_AT:                                               # outro: family
-        lt = t - OUTRO_AT; o = ease((CTA_AT - t) / 0.3)
-        p = back(lt / 0.5); paste(img, FAMILY, CX, 760, min(1, ease(lt / 0.25)) * o, 0.85 + 0.15 * min(p, 1.03))
-        paste(img, OUT_T, CX, 1150, ease((lt - 0.3) / 0.3) * o)
-        q = back((lt - 0.6) / 0.4); paste(img, OUT_T2, CX, 1260, min(1, ease((lt - 0.6) / 0.2)) * o, 0.7 + 0.3 * min(q, 1.06))
+        o = ease((CTA_AT - t) / 0.3); lm = t - MAGHRIB_AT
+        p = back(lm / 0.5); paste(img, FAMILY, CX, 760, min(1, ease(lm / 0.25)) * o, 0.85 + 0.15 * min(p, 1.03))
+        if t < OUTRO_AT:                                           # makan berat lepas Maghrib
+            om = ease((OUTRO_AT - t) / 0.25)
+            paste(img, MG_T, CX, 1150, ease((lm - 0.3) / 0.3) * om)
+            q = back((lm - 0.6) / 0.4); paste(img, MG_T2, CX, 1260, min(1, ease((lm - 0.6) / 0.2)) * om, 0.7 + 0.3 * min(q, 1.06))
+        lt = t - OUTRO_AT
+        if t >= OUTRO_AT: paste(img, OUT_T, CX, 1150, ease((lt - 0.1) / 0.3) * o)
+        if t >= OUTRO_AT: q = back((lt - 0.6) / 0.4); paste(img, OUT_T2, CX, 1260, min(1, ease((lt - 0.6) / 0.2)) * o, 0.7 + 0.3 * min(q, 1.06))
     else:
         lt = t - CTA_AT; z = 0.95 + 0.05 * min(lt / 8, 1)
         paste(img, CH_BG, W / 2, H / 2 + 40, ease(lt / 0.6), z)
