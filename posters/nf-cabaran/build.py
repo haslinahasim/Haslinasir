@@ -210,18 +210,18 @@ S[15] = page(s15, 'CABARAN 5 : Tak Nak Cengkung, Nak Lebih<br>Awet Muda &amp; Le
 # ---- 16 ----
 S[16] = page(AREA('1fr 1fr 1fr',
     card(['2', '5'], 'HERBAL ALOE + MIXED FIBRES',
-         imgs(['0006', '2631', '+', ('2864', 130)], 175) +
+         imgs(['0006', '2631', '+', ('2864', 110)], 150) +
          bl(['Aloe &amp; Mixed Fibre membantu improve penghadaman, penyerapan nutrien, kurangkan bloated di perut'])) +
     card(['13'], 'IMMULIFT',
-         imgs([('145K', 170)], 0) +
+         imgs([('145K', 140)], 0) +
          bl(['Kuatkan sistem imun – badan kurang senang jatuh sakit', 'Cantikkan kulit dari dalam – kulit lebih cerah dan sihat',
              'Lawan radikal bebas – lindungi sel kulit'])) +
     card(['14'], 'COLLAGEN PLUS POWDER',
-         imgs([('0056', 150)], 0) +
+         imgs([('0056', 105)], 0) +
          bl(['Tegangkan &amp; cantikkan kulit', 'Saiz halus, cepat serap · Marine collagen premium',
              'Kurangkan garis halus &amp; lambatkan penuaan', 'Tiada gula tambahan – sesuai diet &amp; jaga kalori'])) +
     card(['9'], 'MULTIVITAMIN &amp; MINERALS',
-         imgs([('3115', 200)], 0) +
+         imgs([('3115', 135)], 0) +
          bl(['Micronutrient cukup – vitamin &amp; mineral penting untuk kulit glowing &amp; firm']),
          'grid-column:1/2') +
     card(['15'], 'CELACTIVO',
@@ -230,7 +230,7 @@ S[16] = page(AREA('1fr 1fr 1fr',
              'Support metabolisme – badan senang bakar lemak', 'Kurangkan radang &amp; stress – hormon lebih stabil',
              'Badan lebih bertenaga &amp; ringan, kurang cepat penat']) + '</div>',
          'grid-column:2/4'),
-    'grid-template-rows:1.18fr 1fr'),
+    'grid-template-rows:1.5fr 1fr'),
     'BAGAIMANA HERBALIFE NUTRITION BANTU?', css='ul.b{gap:8px;padding:10px 20px 14px}ul.b li{font-size:21.5px}.card>.ims{flex:none;padding-top:12px}')
 
 # ---- 17 ----
@@ -530,6 +530,14 @@ S[24] = P('<div style="position:absolute;left:50%;margin-left:-250px;top:140px;w
           '<div style="position:absolute;left:120px;top:420px;width:460px;text-align:center"><span class="tag" style="font-size:30px">▶ TONTON VIDEO</span>'
           '<div style="font-size:30px;font-weight:700;margin-top:20px;line-height:1.35">Cara buat air jamu kempis perut, langkah demi langkah</div></div>',
           'RESEPI AIR JAMU KEMPIS PERUT')
+
+# Zoom-friendly: scale body text (14–60px) per slide; titles (h1) and small print untouched.
+import re
+FS = {5: 1.1, 11: 1.1, 13: 1.1, 15: 1.05, 16: 1.22, 25: 1.1}  # dense product slides
+def bump(html, f):
+    return re.sub(r'font-size:(\d+(?:\.\d+)?)px', lambda m: f'font-size:{float(m.group(1)) * f:.1f}px' if 17 <= float(m.group(1)) <= 60 else m.group(0), html)
+for k in S:
+    S[k] = bump(S[k], FS.get(k, 1.2))
 
 for k, v in S.items():
     open(f'slide-{k:02d}.html' if isinstance(k, int) else f'slide-{k}.html', 'w').write(v)
