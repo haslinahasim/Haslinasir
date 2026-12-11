@@ -132,7 +132,7 @@ S[5] = page(
     '<h1 style="margin-top:14px;font-size:84px">Kongsi apa yang kita rasa dalam program kepada <em>orang yang kita sayang</em></h1>'
     '<div style="margin-top:40px;display:flex;align-items:center;gap:20px">'
     '<div style="width:8px;height:130px;background:#F5C242;border-radius:4px;flex:none"></div>'
-    '<div style="font-size:36px;font-weight:700;line-height:1.3">Produk Herbalife bukan hanya untuk <span class="gold">K*RUS</span>, tapi untuk seisi keluarga.</div></div></div>',
+    '<div style="font-size:36px;font-weight:700;line-height:1.3">Produk Herbalife bukan hanya untuk <span class="gold">KURUS</span>, tapi untuk seisi keluarga.</div></div></div>',
     css='.lh{bottom:40px}', ai=True)
 
 # 6 ---------------------------------------------------------------- meal replacement stats
