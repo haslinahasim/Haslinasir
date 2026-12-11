@@ -19,14 +19,14 @@ CX = (W - 60) / 2
 words = json.load(open("words.json"))
 TOTAL = words[-1]["e"] + 2.2
 # (start, image, name, point)
-ITEMS = [(5.904, "Nugget", "Nugget & Sosej", "Makanan proses — tinggi garam & lemak"),
-         (10.784, "Biskut", "Biskut", "Ambil sekeping, habis satu tin"),
-         (15.144, "Kekacang", "Kekacang", "Nampak sihat, tapi kalori tinggi"),
-         (20.484, "Kopi", "Kopi 3 in 1", "Penuh gula & krimer, minum hari-hari"),
-         (26.104, "Mee", "Mee Segera / Ramen", "Tepung + minyak, cepat lapar balik"),
-         (32.624, "Gula", "Gula Putih Berlebihan", "Dalam air & masakan — tak sedar"),
-         (38.944, "Kerepek", "Kerepek & Keropok", "Goreng minyak penuh — habis sebungkus!")]
-OUTRO_AT, CTA_AT = 47.384, 51.424
+ITEMS = [(7.404, "Nugget", "Nugget & Sosej", "Makanan proses — tinggi garam & lemak"),
+         (12.284, "Biskut", "Biskut", "Ambil sekeping, habis satu tin"),
+         (16.644, "Kekacang", "Kekacang", "Nampak sihat, tapi kalori tinggi"),
+         (21.984, "Kopi", "Kopi 3 in 1", "Penuh gula & krimer, minum hari-hari"),
+         (27.604, "Mee", "Mee Segera / Ramen", "Tepung + minyak, cepat lapar balik"),
+         (34.124, "Gula", "Gula Putih Berlebihan", "Dalam air & masakan — tak sedar"),
+         (40.444, "Kerepek", "Kerepek & Keropok", "Goreng minyak penuh — habis sebungkus!")]
+OUTRO_AT, CTA_AT = 48.884, 52.924
 SEG = [(it[0], ITEMS[i + 1][0] if i + 1 < len(ITEMS) else OUTRO_AT) for i, it in enumerate(ITEMS)]
 
 # brown-aesthetic background: cream → latte gradient, warm glow, light paper grain
@@ -124,7 +124,7 @@ PHR = phrases(words)
 HOOK = [(stext("7 MAKANAN", F(BLK, 128), ESP), 400, 0.0),
         (stext("dalam almari rumah", F(PFI, 74), MOCHA), 525, 0.25),
         (stext("yang buat saiz baju", F(XB, 58), ESP), 640, 0.8),
-        (stext("makin BESAR!", F(BLK, 118), CARAMEL), 760, 2.45)]
+        (stext("makin BESAR!", F(BLK, 118), CARAMEL), 760, 3.9)]
 HOOK_TAG = pill("No. 7 ramai tak perasan!", F(XB, 44), CREAM, BLUSH)
 THUMB = [circle(it[1], 200) for it in ITEMS[:6]] + [qmark(200)]
 GRID = [circle(it[1], 210) for it in ITEMS]
@@ -150,6 +150,12 @@ def cta():
     d.rounded_rectangle([CX - 240, 360, CX + 240, 446], 43, fill=ESP); d.text((CX, 403), "DM “CANTIK”", font=F(BLK, 52), fill=CREAM, anchor="mm")
     return im
 CTA = cta()
+# client's photo behind the CTA: cover-fit, warm brown grade, soft bottom fade (face stays clear above the card)
+_p = Image.open("img/ch.png").convert("RGB"); _sc = max(W / _p.width, H / _p.height) * 1.08
+_p = _p.resize((int(_p.width * _sc), int(_p.height * _sc)), Image.LANCZOS)
+_a = np.asarray(_p).astype(np.float32); _a = _a * 0.82 + np.array([120, 80, 55]) * 0.18
+_fy = np.linspace(0, 1, _a.shape[0])[:, None, None]; _a = _a * (1 - 0.35 * np.clip((_fy - 0.5) / 0.5, 0, 1))
+CH_BG = Image.fromarray(np.clip(_a, 0, 255).astype(np.uint8)).convert("RGBA")
 OUT_T1 = stext("Almari anda macam ni?", F(PF, 76), ESP)
 OUT_T2 = stext("Patutlah baju makin ketat!", F(BLK, 72), CARAMEL)
 
@@ -173,9 +179,9 @@ for n in range(int(TOTAL * FPS)):
             p = back((t - dl) / 0.5)
             paste(img, im, CX, y + 30 * (1 - min(p, 1)), min(1, ease((t - dl) / 0.3)) * o, 0.9 + 0.1 * min(p, 1.05))
         for j, th in enumerate(THUMB):
-            x, y = grid_pos(j, 900); dl = 1.0 + j * 0.15 if j < 6 else 3.3
+            x, y = grid_pos(j, 900); dl = 1.0 + j * 0.15 if j < 6 else 4.8
             p = back((t - dl) / 0.45); paste(img, th, x, y, min(1, ease((t - dl) / 0.2)) * o, 0.4 + 0.6 * min(p, 1.08))
-        p = back((t - 3.5) / 0.4); paste(img, HOOK_TAG, CX, 1305, min(1, ease((t - 3.5) / 0.2)) * o, 0.6 + 0.4 * min(p, 1.08), -3)
+        p = back((t - 5.0) / 0.4); paste(img, HOOK_TAG, CX, 1305, min(1, ease((t - 5.0) / 0.2)) * o, 0.6 + 0.4 * min(p, 1.08), -3)
     elif t < OUTRO_AT:                                            # the 7 items
         for i, (a, b) in enumerate(SEG):
             if a <= t < b:
@@ -197,7 +203,9 @@ for n in range(int(TOTAL * FPS)):
             paste(img, th, x, y, min(1, ease((lt - 0.2 - j * 0.1) / 0.2)) * o, 0.4 + 0.6 * min(p, 1.08))
         p = back((lt - 2.4) / 0.45); paste(img, OUT_T2, CX, 1150, min(1, ease((lt - 2.4) / 0.2)) * o, 0.7 + 0.3 * min(p, 1.06))
     else:
-        p = ease((t - CTA_AT) / 0.5); paste(img, CTA, W / 2, 880 + 30 * (1 - p), p, 0.95 + 0.05 * p)
+        lt = t - CTA_AT; z = 1 - 0.06 * min(lt / 8, 1)
+        paste(img, CH_BG, W / 2, H / 2 + 40, ease(lt / 0.6), z)
+        p = ease((lt - 0.3) / 0.5); paste(img, CTA, W / 2, 1300 + 30 * (1 - p), p, 0.95 + 0.05 * p)
     for ph in PHR:
         if ph[0]["s"] - 0.05 <= t < ph[-1]["e"] + 0.25 and t < CTA_AT:
             k = max(j for j, w in enumerate(ph) if w["s"] - 0.05 <= t) if t >= ph[0]["s"] - 0.05 else 0
