@@ -204,7 +204,7 @@ s15 = ('<div style="position:absolute;left:60px;top:270px;width:1480px">'
                            'Kolagen makin menurun bila usia meningkat – sebab tu kena support dari awal!',
                            'Senaman + protein cukup – elak kulit menggelebeh, badan lebih shaping.',
                            'Hydration – air cukup bantu detox &amp; maintain kelembapan kulit.'])
-       + '</ul></div><img src="img/ppl-15.jpg" style="position:absolute;left:1549px;top:340px;width:344px" alt="">')
+       + '</ul></div><div style="position:absolute;left:1555px;top:330px;width:340px;background:#fff;padding:10px;border-radius:12px;transform:rotate(2deg);box-shadow:0 18px 40px rgba(0,0,0,.6),0 0 0 3px rgba(255,230,0,.35)"><img src="img/real-15.jpg" style="display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px" alt=""></div>')
 S[15] = page(s15, 'CABARAN 5 : Tak Nak Cengkung, Nak Lebih<br>Awet Muda &amp; Lebih Cantik Glowing', disc=False, h1cls='sm')
 
 # ---- 16 ----
@@ -346,6 +346,12 @@ def ppl(src, x, y, w):
     return f'<img class="ppl" src="img/{src}" style="left:{x}px;top:{y}px;width:{w}px" alt="">'
 
 
+def phot(src, x, y, w, rot=0):
+    return (f'<div style="position:absolute;left:{x}px;top:{y}px;width:{w}px;background:#fff;padding:10px;border-radius:12px;'
+            f'transform:rotate({rot}deg);box-shadow:0 18px 40px rgba(0,0,0,.6),0 0 0 3px rgba(255,230,0,.35)">'
+            f'<img src="img/{src}" style="display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px" alt=""></div>')
+
+
 def box(x, y, w, h, inner):
     return f'<div style="position:absolute;left:{x}px;top:{y}px;width:{w}px;height:{h}px;display:flex;flex-direction:column">{inner}</div>'
 
@@ -388,14 +394,14 @@ S[4] = P(box(60, 150, 1320, 820, tc('FAHAMI KENAPA KITA SELALU LAPAR (BUKAN SEBA
              ('Gula darah tak stabil', 'Bila naik-turun mendadak, badan rasa lemau &amp; lapar balik.'),
              ('Kurang tidur &amp; stress', 'Ganggu hormon lapar (ghrelin naik, leptin turun).'),
              ('Dehidrasi', 'Kadang kita rasa lapar, padahal badan haus je pun!')]), 'height:100%')) +
-         ppl('ppl-04.jpg', 1406, 267, 514), 'CABARAN 2: CEPAT LAPAR / SUSAH KAWAL CRAVING')
+         phot('real-04a.jpg', 1430, 290, 440, 2), 'CABARAN 2: CEPAT LAPAR / SUSAH KAWAL CRAVING')
 
 # 6 Cabaran 3
 S[6] = P(box(60, 150, 1350, 820, tc('FAHAMKAN: KENAPA PERUT KITA BUNCIT? BUKAN SEBAB MAKAN BANYAK JE!',
          ol([('Penghadaman tak lancar', 'Bila jarang membuang (tak lawas), toksin &amp; angin terkumpul = perut naik &amp; rasa sebu.<br>Usus tak sihat = nutrisi kurang serap, badan pun susah shaping.'),
              ('Lemak viseral (lemak dalam perut)', 'Lemak ni balut organ dalaman, bukan nampak luar tapi bahaya.<br>Ramai tak tahu berat turun tapi perut masih buncit sebab lemak viseral tak clear.'),
              ('Kurang senaman + tak cukup protein', 'Takde toning, otot lemah, kulit mula kendur.<br>Bila kurang protein, perut cepat lapar &amp; craving pun jadi-jadi.')]), 'height:100%')) +
-         ppl('ppl-06.jpg', 1438, 221, 482), 'CABARAN 3: NAK KEMPIS PERUT, KECIL LENGAN / PEHA', h1cls='sm')
+         phot('real-06.jpg', 1450, 280, 420, -2), 'CABARAN 3: NAK KEMPIS PERUT, KECIL LENGAN / PEHA', h1cls='sm')
 
 # 8 Omega
 S[8] = P('<div class="frame" style="position:absolute;left:150px;top:40px;width:1620px"><img src="img/omega-08.jpg" style="width:100%" alt=""></div>', '')
@@ -418,7 +424,7 @@ stat = ('<div style="display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:16px;p
 S[10] = P(box(60, 290, 1290, 680, tc('FAHAMKAN TENTANG FAKTA SENAMAN', stat +
           '<div style="padding:14px 28px;font-size:33px;line-height:1.4;flex:1;display:flex;align-items:center">Walaupun tak banyak, tapi penting untuk kita rasa lebih bertenaga dan tingkatkan metabolisma supaya lebih mudah membakar kalori.</div>'
           '<div style="margin:0 24px 24px;padding:16px 20px;background:#FFF4D6;border:2px solid #F2C14E;border-radius:16px;font-size:28px"><b style="color:#C8161D">Rules penting:</b> bersenam + jangan tambah kalori (cepat kurus)</div>',
-          'height:100%')) + ppl('ppl-10.jpg', 1382, 293, 482),
+          'height:100%')) + phot('real-10.jpg', 1400, 330, 470, 2),
           'CABARAN 4: TIADA MASA BERSENAM /<br>NAK LEBIH TENAGA', h1cls='sm')
 
 # 12 Senaman / workout
@@ -442,7 +448,7 @@ S[14] = P(box(60, 150, 1310, 820, tc('FAHAMKAN TENTANG KESIHATAN WARGA USIA MENU
           uc(['Metabolisma makin slow', 'Badan cepat penat dan letih', 'Tidur kurang berkualiti (less deep sleep)', 'Cravings manis, berminyak',
               'Hormon tak stabil untuk wanita', 'Sendi, ligamen dan sakit-sakit badan', 'Penyakit 3 serangkai: kencing manis, darah tinggi', 'Kolesterol dan gout'])
           .replace('<ul class="c">', '<ul class="c" style="display:grid;grid-template-columns:1fr 1fr;align-content:space-evenly">'), 'height:100%')) +
-          ppl('ppl-14a.jpg', 1576, 179, 281) + ppl('ppl-14b.jpg', 1656, 516, 221) + ppl('ppl-14c.jpg', 1401, 538, 175),
+          phot('real-14a.jpg', 1455, 160, 380, -2) + phot('real-14b.jpg', 1395, 600, 220, 2) + phot('real-14c.jpg', 1650, 620, 220, -2),
           'CABARAN UNTUK USIA 40an KE ATAS')
 
 # 18a Skin routine
@@ -514,7 +520,7 @@ S[20] = P(box(60, 290, 1340, 690, tc('TERDAPAT PELBAGAI PUNCA YANG BOLEH MENYEBA
           '<div style="display:flex;flex-direction:column"><div style="padding:18px 28px 0;font-weight:900;font-size:26px;color:#1f9d55">LANGKAH UNTUK NAIKKAN BERAT</div>'
           + uc(['Amalkan diet seimbang untuk menambah berat badan', 'Senaman untuk menambah berat badan', 'Membina otot',
                 'Suplemen yang mengandungi vitamin dan mineral']) + '</div></div>', 'height:100%')) +
-          ppl('ppl-20a.jpg', 1430, 342, 153) + ppl('ppl-20b.jpg', 1583, 286, 337),
+          phot('real-20.jpg', 1430, 310, 460, 2),
           'CABARAN 6: TERLAMPAU KURUS<br>(nak naikkan berat)', h1cls='sm', css='ol.n li,ul.c li{font-size:30px}')
 
 # 24 video
