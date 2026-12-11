@@ -259,17 +259,14 @@ S[21] = page(AREA('1fr', card([], 'SET NAIKKAN BERAT: NUTRISI + PROTEIN + TENAGA
              'BAGAIMANA HERBALIFE NUTRITION BANTU?')
 
 # ---- 22 ----
-S[22] = page(AREA('1fr 1fr 1fr',
+S[22] = page(AREA('1fr 1fr',
     card(['23'], 'HIGH PROTEIN PREMIX COFFEE',
-         imgs([('012K', 380)], 0) + '<div class="lbl" style="font-size:22px;margin-top:6px">Café Latte</div>' +
+         imgs([('012K', 420)], 0) + '<div class="lbl" style="font-size:32px;margin-top:8px">Café Latte</div>' +
          bl(['Rendah kafein', 'Rendah kalori', 'Rendah asid'])) +
     card(['24'], 'HERBAL RETREAT POWDER',
-         imgs([('044K', 380)], 0) +
-         bl(['Menenangkan badan &amp; saraf (peppermint + chamomile)', 'Bantu tidur lebih lena &amp; berkualiti'])) +
-    card(['25'], 'TURMERIX 336MG <span style="background:#FFE600;color:#C8161D;font-size:22px;padding:2px 10px;border-radius:8px;margin-left:6px;vertical-align:middle">MUST HAVE</span>',
-         imgs([('218K', 380)], 0) +
-         bl([('Jamu moden', 'Stabilkan hormon (PCOS, thyroid, pre-menopause)'), 'Untuk sakit sendi &amp; otot']))),
-    'MUST HAVE ITEM')
+         imgs([('044K', 420)], 0) +
+         bl(['Menenangkan badan &amp; saraf (peppermint + chamomile)', 'Bantu tidur lebih lena &amp; berkualiti']))),
+    'MUST HAVE ITEM', css='.card .t{font-size:34px}ul.b{gap:18px;padding:20px 40px 30px}ul.b li{font-size:36px;padding-left:46px}')
 
 # ---- 23 ----
 rec = [('💧', None, '1 liter', 'air kosong'), ('2', '0006', '5 caps', 'Herbal Aloe'), ('3', '0106', '2 sudu', 'Teamix (2.5g)'),
@@ -354,7 +351,14 @@ def box(x, y, w, h, inner):
 
 
 # 1 cover
-S[1] = P(ppl('puzzle-01.jpg', 97, 107, 756) +
+REAL = [('real-01.jpg', 'UKUR PINGGANG', -4, 95, 70), ('real-02.jpg', 'SARAPAN SHAKE', 3, 500, 55),
+        ('real-03.jpg', 'AKTIF BERGERAK', 3, 105, 545), ('real-04.jpg', 'NAMPAK HASIL', -3, 505, 530)]
+pol = ''.join(f'<div style="position:absolute;left:{x}px;top:{y}px;width:360px;background:#fff;padding:12px 12px 0;border-radius:10px;'
+              f'transform:rotate({r}deg);box-shadow:0 18px 40px rgba(0,0,0,.6),0 0 0 3px rgba(255,230,0,.35)">'
+              f'<img src="img/{f}" style="display:block;width:336px;height:336px;object-fit:cover;border-radius:6px" alt="">'
+              f'<div style="font-family:Anton;font-size:34px;color:#C8161D;text-align:center;padding:8px 0 10px;letter-spacing:1px">{t}</div></div>'
+              for f, t, r, x, y in REAL)
+S[1] = P(pol +
          '<div style="position:absolute;left:900px;right:60px;top:170px;text-align:center">'
          '<span class="tag" style="font-size:30px;padding:8px 26px">#3RD SEGMENT</span>'
          '<div style="font-family:Anton;color:#FFE600;font-size:104px;line-height:1.12;margin-top:26px;text-shadow:0 6px 18px rgba(0,0,0,.6)">'
