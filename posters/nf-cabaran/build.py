@@ -136,7 +136,7 @@ S[7] = page(AREA('1.2fr 1fr 1fr',
          bl(['Aloe &amp; Mixed Fibre membantu improve penghadaman dan penyerapan nutrien',
              'Kurangkan bloated di perut'])) +
     card(['4'], 'F3 BLENDED SOY &amp; WHEY PROTEIN',
-         imgs([('0242', 330)], 0) +
+         imgs([('0242', 250)], 0) +
          bl([('5g protein, 20 kcal setiap sudu', 'Protein tanpa lemak'),
              ('Seeloknya ambil pagi &amp; malam', 'Campur bersama shake')])) +
     card(['6'], 'OMEGA 3 FISH OIL',
@@ -170,21 +170,21 @@ S[11] = page(AREA('1.15fr 1fr 1fr',
 # ---- 13 ----
 S[13] = page(AREA('1fr 1fr 1fr',
     card(['10'], 'H24 FORMULA 1 SPORT',
-         imgs([('1521', 250)], 0) +
+         imgs([('1521', 285)], 0) +
          bl([('Ada 9g protein', 'Support muscle recovery &amp; energy'),
              ('Carbohydrate blend', 'Bagi tenaga sustain masa workout'),
              ('24 vitamin &amp; mineral', 'Untuk support performance &amp; immune system'),
              ('Tanpa susu (lactose-free)', 'Sesuai untuk yang ada lactose intolerance'),
              ('Tested untuk banned substances', 'Atlet pun boleh minum tanpa risau')])) +
     card(['11'], 'H24 RS PRO',
-         imgs([('1459', 250)], 0) +
+         imgs([('1459', 330)], 0) +
          bl([('40g protein berkualiti tinggi', 'Bantu muscle repair &amp; growth lepas workout berat'),
              ('6g BCAA', 'Kurangkan muscle soreness &amp; speed up recovery'),
              ('Glutamine tambahan', 'Support immune system &amp; muscle recovery'),
              ('Tiada gula tambahan &amp; low fat', 'Sesuai untuk cut fat &amp; build lean muscle'),
              ('Tanpa susu (lactose-free)', 'Tested for banned substances')])) +
     card(['12'], 'H24 CR7 DRIVE',
-         imgs([('1463', 250)], 0) +
+         imgs([('1463', 215)], 0) +
          bl([('Hydration power', 'Ada elektrolit (sodium, magnesium) untuk elak dehidrasi'),
              ('Boost tenaga', 'Carbohydrate blend untuk sustain energy masa workout'),
              ('Sukan-friendly', 'Low calorie, tanpa kafein &amp; tiada pewarna tiruan'),
@@ -252,7 +252,7 @@ S[17] = page(AREA('520px 1fr', card([], 'SET KESIHATAN JANTUNG', '<div style="fl
 t21 = ''.join(f'<div style="display:flex;flex-direction:column;align-items:center;gap:14px">'
               f'<div class="num">{n}</div><img src="img/{s}.png" style="height:{h}px;filter:drop-shadow(0 10px 10px rgba(0,0,0,.22))" alt="">'
               f'<div class="lbl" style="font-size:27px">{t}</div></div>'
-              for n, s, h, t in [('1', '4467', 420, 'F1 Nutritious<br>Protein Drink'), ('4', '0242', 330, 'F3 Blended Soy &amp;<br>Whey Protein Powder'),
+              for n, s, h, t in [('1', '4467', 420, 'F1 Nutritious<br>Protein Drink'), ('4', '0242', 215, 'F3 Blended Soy &amp;<br>Whey Protein Powder'),
                                  ('7', '0102', 330, 'Guarana<br>Powder Plus'), ('9', '3115', 330, 'Multivitamin<br>&amp; Minerals')])
 S[21] = page(AREA('1fr', card([], 'SET NAIKKAN BERAT: NUTRISI + PROTEIN + TENAGA',
                               f'<div style="flex:1;display:flex;justify-content:space-evenly;align-items:flex-end;padding:20px 30px 34px">{t21}</div>')),
@@ -291,7 +291,7 @@ def row(items, h):
     return ('<div style="display:flex;justify-content:space-evenly;align-items:flex-end;padding:14px 10px 12px">'
             + ''.join(f'<div style="display:flex;flex-direction:column;align-items:center;gap:10px"><img src="img/{s}.png" style="height:{hh or h}px;filter:drop-shadow(0 8px 8px rgba(0,0,0,.22))" alt="">'
                       f'<div class="lbl">{t}</div></div>' for s, t, hh in items) + '</div>')
-left = (card([], 'SET UTAMA', row([('4467', 'Formula 1', 250), ('0242', 'F3 Whey', 190), ('0106', 'Teamix', 190)], 0)) +
+left = (card([], 'SET UTAMA', row([('4467', 'Formula 1', 250), ('0242', 'F3 Whey', 130), ('0106', 'Teamix', 190)], 0)) +
         card([], 'BOOSTER &amp; JET DRINK', row([('0006', 'Aloe', 230), ('2864', 'Fibre Inulin', 150), ('3150', 'NW Formula', 160), ('145K', 'ImmuLift', 190)], 0)))
 right = card([], 'MUST HAVE · TABLETS',
              '<div style="flex:1;display:grid;grid-template-columns:1fr 1fr;align-content:space-evenly;gap:18px;padding:16px">'
