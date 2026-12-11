@@ -19,14 +19,14 @@ CX = (W - 60) / 2
 words = json.load(open("words.json"))
 TOTAL = words[-1]["e"] + 2.2
 # (start, image, name, point)
-ITEMS = [(4.36, "Tembikai", "Tembikai", "±30 kcal / 100g · banyak air"),
-         (9.32, "Belimbing", "Belimbing", "±31 kcal / 100g · rangup & segar"),
-         (13.48, "Strawberi", "Strawberi", "±32 kcal / 100g · snek sedap"),
-         (17.62, "Betik", "Betik", "±43 kcal / 100g · bagus untuk pencernaan"),
-         (21.16, "Oren", "Oren", "±47 kcal / 100g · penuh vitamin C"),
-         (24.82, "Epal", "Epal", "±52 kcal / 100g · serat, kenyang lama"),
-         (28.58, "Jambu", "Jambu Batu", "±68 kcal / 100g · serat & vitamin C tinggi")]
-OUTRO_AT, CTA_AT = 32.6, 37.64
+ITEMS = [(4.81, "Tembikai", "Tembikai", "±30 kcal / 100g · banyak air"),
+         (9.77, "Belimbing", "Belimbing", "±31 kcal / 100g · rangup & segar"),
+         (13.93, "Strawberi", "Strawberi", "±32 kcal / 100g · snek sedap"),
+         (18.07, "Betik", "Betik", "±43 kcal / 100g · bagus untuk pencernaan"),
+         (21.61, "Oren", "Oren", "±47 kcal / 100g · penuh vitamin C"),
+         (25.27, "Epal", "Epal", "±52 kcal / 100g · serat, kenyang lama"),
+         (29.03, "Jambu", "Jambu Batu", "±68 kcal / 100g · serat & vitamin C tinggi")]
+OUTRO_AT, CTA_AT = 33.05, 38.09
 SEG = [(it[0], ITEMS[i + 1][0] if i + 1 < len(ITEMS) else OUTRO_AT) for i, it in enumerate(ITEMS)]
 
 # brown-aesthetic background: cream → latte gradient, warm glow, light paper grain
@@ -124,7 +124,7 @@ PHR = phrases(words)
 HOOK = [(stext("7 BUAH", F(BLK, 150), ESP), 400, 0.0),
         (stext("bagus untuk journey", F(PFI, 74), MOCHA), 530, 0.4),
         (stext("K*RUS anda", F(BLK, 96), CARAMEL), 650, 1.6),
-        (stext("kalori rendah!", F(PFI, 84), ESP), 770, 3.0)]
+        (stext("kalori rendah!", F(PFI, 84), ESP), 770, 3.45)]
 HOOK_TAG = pill("Simpan & share!", F(XB, 44), CREAM, BLUSH)
 THUMB = [circle(it[1], 200) for it in ITEMS]
 GRID = [circle(it[1], 210) for it in ITEMS]
@@ -182,7 +182,7 @@ for n in range(int(TOTAL * FPS)):
         for j, th in enumerate(THUMB):
             x, y = grid_pos(j, 900); dl = 1.2 + j * 0.25
             p = back((t - dl) / 0.45); paste(img, th, x, y, min(1, ease((t - dl) / 0.2)) * o, 0.4 + 0.6 * min(p, 1.08))
-        p = back((t - 3.4) / 0.4); paste(img, HOOK_TAG, CX, 1305, min(1, ease((t - 3.4) / 0.2)) * o, 0.6 + 0.4 * min(p, 1.08), -3)
+        p = back((t - 3.85) / 0.4); paste(img, HOOK_TAG, CX, 1305, min(1, ease((t - 3.85) / 0.2)) * o, 0.6 + 0.4 * min(p, 1.08), -3)
     elif t < OUTRO_AT:                                            # the 7 items
         for i, (a, b) in enumerate(SEG):
             if a <= t < b:
