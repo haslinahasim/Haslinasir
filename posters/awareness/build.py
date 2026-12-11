@@ -121,16 +121,19 @@ S[4] = page(
     css='.lw{bottom:22px;height:52px}.lh{bottom:30px;height:32px}')
 
 # 5 ---------------------------------------------------------------- family
+PRODS = [('4468', 360, 1310, 'Formula 1 Shake'), ('0106', 225, 1505, 'Teamix'), ('0006', 300, 1640, 'Herbal Aloe'), ('2864', 180, 1748, 'Fibre')]
+prods = ''.join(f'<img src="img/{s}.png" style="position:absolute;left:{x}px;bottom:{1080 - 935}px;height:{h}px;filter:drop-shadow(0 14px 14px rgba(0,0,0,.55))" alt="{n}">' for s, h, x, n in PRODS)
 S[5] = page(
-    '<img src="img/family-crop.jpg" style="position:absolute;right:0;top:0;width:1000px;height:1080px;object-fit:cover" alt="Keluarga minum shake bersama">'
-    '<div style="position:absolute;left:0;top:0;width:1080px;height:1080px;background:linear-gradient(90deg,rgba(14,3,4,1) 0%,rgba(14,3,4,1) 80%,rgba(14,3,4,0) 100%)"></div>'
-    '<div style="position:absolute;left:80px;top:140px;width:860px">'
+    '<img src="img/family2-crop.jpg" style="position:absolute;right:0;top:0;width:1350px;height:1080px;object-fit:cover" alt="Keluarga minum shake bersama">'
+    '<div style="position:absolute;left:0;top:0;width:900px;height:1080px;background:linear-gradient(90deg,rgba(14,3,4,1) 0%,rgba(14,3,4,1) 66%,rgba(14,3,4,0) 100%)"></div>'
+    + prods +
+        '<div style="position:absolute;left:80px;top:150px;width:640px">'
     '<div class="kick">SIHAT SEKELUARGA</div>'
-    '<h1 style="margin-top:14px;font-size:98px">Kongsi apa yang kita rasa dalam program kepada <em>orang yang kita sayang</em></h1>'
+    '<h1 style="margin-top:14px;font-size:84px">Kongsi apa yang kita rasa dalam program kepada <em>orang yang kita sayang</em></h1>'
     '<div style="margin-top:40px;display:flex;align-items:center;gap:20px">'
-    '<div style="width:8px;height:96px;background:#F5C242;border-radius:4px"></div>'
-    '<div style="font-size:38px;font-weight:700;line-height:1.3">Produk Herbalife bukan hanya untuk <span class="gold">K*RUS</span>, tapi untuk seisi keluarga.</div></div></div>',
-    css='.lh{bottom:40px}')
+    '<div style="width:8px;height:130px;background:#F5C242;border-radius:4px;flex:none"></div>'
+    '<div style="font-size:36px;font-weight:700;line-height:1.3">Produk Herbalife bukan hanya untuk <span class="gold">K*RUS</span>, tapi untuk seisi keluarga.</div></div></div>',
+    css='.lh{bottom:40px}', ai=True)
 
 # 6 ---------------------------------------------------------------- meal replacement stats
 big = lambda v, u, l: (
