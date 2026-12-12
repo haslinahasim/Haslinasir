@@ -1,0 +1,88 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800;900&family=Montserrat:wght@500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#ED1C24;--red2:#FF4A50;--bg:#06060A;--line:rgba(237,28,36,.35)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1350px;background:var(--bg);color:#fff;font-family:Montserrat,sans-serif;overflow:hidden;position:relative}
+.bgfx{position:absolute;inset:0;z-index:0}
+.glow1{position:absolute;width:900px;height:900px;left:420px;top:-260px;background:radial-gradient(circle,rgba(237,28,36,.38),transparent 62%)}
+.glow2{position:absolute;width:800px;height:800px;left:-380px;top:640px;background:radial-gradient(circle,rgba(237,28,36,.22),transparent 65%)}
+.grid{position:absolute;left:-200px;right:-200px;bottom:-40px;height:520px;transform:perspective(500px) rotateX(62deg);transform-origin:bottom;
+background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:60px 60px;
+-webkit-mask-image:linear-gradient(to top,#000 10%,transparent 90%);opacity:.55}
+svg.circ{position:absolute;inset:0}
+.wrap{position:relative;z-index:2;padding:46px 60px 0}
+.top{display:flex;justify-content:space-between;align-items:center}
+.top img{height:118px}
+.chip{font-family:'JetBrains Mono',monospace;font-weight:700;font-size:18px;letter-spacing:2px;border:1.5px solid var(--red);color:var(--red2);padding:10px 18px;border-radius:8px;background:rgba(237,28,36,.08);box-shadow:0 0 18px rgba(237,28,36,.35)}
+.chip i{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--red);margin-right:10px;box-shadow:0 0 10px var(--red)}
+.mc{font-family:Orbitron,sans-serif;font-weight:800;font-size:76px;letter-spacing:10px;margin-top:40px;line-height:1}
+.ai{display:flex;align-items:center;gap:26px;margin-top:6px}
+.ai .big{font-family:Orbitron,sans-serif;font-weight:900;font-size:200px;line-height:.9;color:var(--red);text-shadow:0 0 20px rgba(237,28,36,.9),0 0 60px rgba(237,28,36,.6)}
+.ai .cl{font-family:Orbitron,sans-serif;font-weight:700;font-size:58px;color:transparent;-webkit-text-stroke:2px #fff;letter-spacing:4px}
+.ai .cl small{display:block;font-family:'JetBrains Mono',monospace;-webkit-text-stroke:0;color:#C9C9D1;font-size:28px;letter-spacing:1px;margin-top:10px;font-weight:500}
+.ai .cl small b{color:var(--red2)}
+.ai .cl small u{text-decoration:none;display:inline-block;width:14px;height:28px;background:var(--red);vertical-align:-4px;margin-left:6px}
+.topics{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:38px}
+.t{background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.13);border-radius:16px;padding:18px 18px 18px;position:relative;overflow:hidden;min-height:140px}
+.t:before{content:"";position:absolute;left:0;top:0;width:4px;height:100%;background:var(--red);box-shadow:0 0 12px var(--red)}
+.t svg{width:38px;height:38px;stroke:var(--red2);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 6px rgba(237,28,36,.7))}
+.t .n{position:absolute;right:14px;top:12px;font-family:'JetBrains Mono',monospace;font-size:15px;color:rgba(255,255,255,.35)}
+.t b{display:block;font-size:24px;font-weight:800;line-height:1.2;margin-top:10px}
+.info{display:grid;grid-template-columns:1.25fr 1fr 1fr;margin-top:30px;border:1px solid rgba(237,28,36,.5);border-radius:18px;background:rgba(237,28,36,.06);overflow:hidden}
+.info>div{padding:20px 24px;border-right:1px solid rgba(237,28,36,.35)}
+.info>div:last-child{border-right:0}
+.info .k{font-family:'JetBrains Mono',monospace;font-size:15px;letter-spacing:2px;color:var(--red2)}
+.info .v{font-weight:900;font-size:30px;margin-top:6px;line-height:1.15}
+.price{display:flex;gap:16px;margin-top:26px}
+.p{flex:1;border-radius:18px;padding:20px 26px;display:flex;align-items:center;justify-content:space-between}
+.p1{background:var(--red);box-shadow:0 0 30px rgba(237,28,36,.5)}
+.p2{border:2px solid #fff}
+.p .l{font-size:21px;font-weight:800;letter-spacing:1px;line-height:1.2}
+.p .a{font-weight:900;font-size:62px;letter-spacing:-1px}
+.p .a sup{font-size:24px;vertical-align:22px;margin-right:4px}
+.foot{position:absolute;left:60px;right:60px;bottom:36px;z-index:2;display:flex;gap:16px;align-items:stretch}
+.warn{flex:1.1;background:#fff;color:#0A0A0F;border-radius:16px;padding:16px 22px;display:flex;align-items:center;gap:16px}
+.warn .ic{font-family:Orbitron;font-weight:900;font-size:40px;color:var(--red)}
+.warn b{display:block;font-size:27px;font-weight:900;color:var(--red)}
+.warn span{font-size:19px;font-weight:700}
+.lap{flex:1;font-size:20px!important;border:1px dashed rgba(255,255,255,.45);border-radius:16px;padding:14px 20px;display:flex;align-items:center;gap:14px;font-size:18px;font-weight:700;line-height:1.3}
+.lap svg{flex:none;width:44px;height:44px;stroke:#fff;fill:none;stroke-width:1.8}
+.lap em{font-style:normal;color:var(--red2)}
+</style></head><body>
+<div class="bgfx">
+  <div class="glow1"></div><div class="glow2"></div><div class="grid"></div>
+  <svg class="circ" viewBox="0 0 1080 1350"><g stroke="rgba(237,28,36,.45)" stroke-width="1.5" fill="none">
+    <path d="M1080 250 H960 L920 290 H820"/><circle cx="815" cy="290" r="5" fill="#ED1C24"/>
+    <path d="M1080 330 H990 L960 360 H900"/><circle cx="895" cy="360" r="4" fill="#ED1C24"/>
+    <path d="M1080 410 H1030 L1000 440 V470"/><circle cx="1000" cy="474" r="4" fill="#ED1C24"/>
+    <path d="M0 520 H40 L70 490 H130"/><circle cx="135" cy="490" r="4" fill="#ED1C24"/>
+  </g><g fill="#fff" opacity=".5"><circle cx="700" cy="80" r="1.5"/><circle cx="560" cy="200" r="1"/><circle cx="1010" cy="160" r="1.5"/><circle cx="880" cy="600" r="1"/><circle cx="90" cy="380" r="1.2"/><circle cx="640" cy="560" r="1"/></g></svg>
+</div>
+<div class="wrap">
+  <div class="top"><img src="logo_white.png"><div class="chip"><i></i>FIRST BATCH</div></div>
+  <div class="mc">MASTERCLASS</div>
+  <div class="ai"><div class="big">AI</div><div class="cl">( CLAUDE )<small>&gt; what <b>AI</b> can do<u></u></small></div></div>
+  <div class="topics">
+    <div class="t"><span class="n">01</span><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.7-5.2A8.4 8.4 0 1 1 21 11.5z"/><path d="M8.5 10.5l2.5 2.5 4.5-4.5"/></svg><b>Follow Up WhatsApp</b></div>
+    <div class="t"><span class="n">02</span><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4M7 13h3M7 17h3M13 13h4M13 17h4"/></svg><b>Posting Sistematik</b></div>
+    <div class="t"><span class="n">03</span><svg viewBox="0 0 24 24"><rect x="2" y="5" width="14" height="14" rx="2"/><path d="M16 10l6-3v10l-6-3z"/></svg><b>Video Posting</b></div>
+    <div class="t"><span class="n">04</span><svg viewBox="0 0 24 24"><path d="M4 4h16v11H8l-4 4z"/><path d="M8 9h8M8 12h5"/></svg><b>Jawab Lead</b></div>
+    <div class="t"><span class="n">05</span><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6M19 8v6M16 11h6"/></svg><b>DM CO New Followers</b></div>
+    <div class="t"><span class="n">06</span><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.5 1 2.5h6c0-1 .2-1.7 1-2.5A6 6 0 0 0 12 3z"/></svg><b>Topik Coaching</b></div>
+  </div>
+  <div class="info">
+    <div><div class="k">TARIKH</div><div class="v">20 DIS 2026</div></div>
+    <div><div class="k">MASA</div><div class="v">9:30AM – 2PM</div></div>
+    <div><div class="k">BONUS</div><div class="v">LUNCH PROVIDED</div></div>
+  </div>
+  <div class="price">
+    <div class="p p1"><div class="l">PER<br>PERSON</div><div class="a"><sup>RM</sup>69</div></div>
+    <div class="p p2"><div class="l">COUPLE<br>SET</div><div class="a"><sup>RM</sup>79</div></div>
+  </div>
+</div>
+<div class="foot">
+  <div class="warn"><div class="ic">!</div><div><b>TEMPAT TERHAD</b><span>First batch maksimum 2 orang sahaja</span></div></div>
+  <div class="lap"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></svg><div>Bawa <em>laptop / desktop</em><br>= added advantage</div></div>
+</div>
+</body></html>
