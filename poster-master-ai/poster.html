@@ -1,0 +1,41 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;position:relative;font-family:Montserrat;background:#0e0f13;color:#fff}
+.photo{position:absolute;right:-230px;top:0;height:1350px;width:900px;background:url(hakimi.jpg) center 20%/cover;filter:saturate(.9);-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 40%);mask-image:linear-gradient(90deg,transparent 0,#000 40%)}
+.fade{position:absolute;inset:0;background:linear-gradient(90deg,#0e0f13 30%,rgba(14,15,19,.7) 48%,rgba(14,15,19,0) 66%),
+ linear-gradient(0deg,#0e0f13 8%,rgba(14,15,19,0) 45%)}
+.glow{position:absolute;left:-200px;top:150px;width:700px;height:700px;border-radius:50%;background:radial-gradient(#d9775733,transparent 65%)}
+.c{position:absolute;left:70px;top:110px;width:520px}
+.tag{display:inline-block;border:2px solid #d97757;color:#f0a281;font-weight:700;letter-spacing:6px;font-size:20px;padding:10px 22px;border-radius:40px}
+h1{font-weight:900;font-size:112px;line-height:.95;margin-top:34px;letter-spacing:-2px}
+h1 span{display:block;color:#d97757;font-size:92px;margin-top:10px}
+.with{margin-top:40px;font-size:24px;font-weight:500;letter-spacing:4px;color:#b9bcc6}
+.name{font-size:76px;font-weight:900;letter-spacing:4px;line-height:1.1}
+.bar{width:110px;height:7px;background:#d97757;border-radius:4px;margin-top:20px}
+.card{position:absolute;left:70px;right:70px;bottom:70px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);
+ border-radius:28px;padding:34px 40px;backdrop-filter:blur(14px)}
+.card h3{font-size:24px;font-weight:800;letter-spacing:5px;color:#f0a281;margin-bottom:22px}
+.items{display:grid;grid-template-columns:1fr 1fr 1fr;gap:22px}
+.it{display:flex;flex-direction:column;gap:14px}
+.ic{width:70px;height:70px;border-radius:18px;background:#d97757;display:flex;align-items:center;justify-content:center}
+.it p{font-size:25px;font-weight:600;line-height:1.3}
+.it p small{display:block;font-size:19px;font-weight:500;color:#b9bcc6;margin-top:4px}
+</style></head><body>
+<div class="photo"></div><div class="fade"></div><div class="glow"></div>
+<div class="c">
+ <div class="tag">KELAS AI</div>
+ <h1>MASTER AI<span>(CLAUDE)</span></h1>
+ <div class="with">BERSAMA</div>
+ <div class="name">HAKIMI</div>
+ <div class="bar"></div>
+</div>
+<div class="card"><h3>PERSEDIAAN PESERTA</h3>
+ <div class="items">
+  <div class="it"><div class="ic"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></svg></div><p>Bawa laptop<small>Lebih mudah</small></p></div>
+  <div class="it"><div class="ic"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></svg></div><p>Muat turun Claude &amp; ChatGPT</p></div>
+  <div class="it"><div class="ic"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div><p>Ada akaun media sosial</p></div>
+ </div>
+</div>
+</body></html>
