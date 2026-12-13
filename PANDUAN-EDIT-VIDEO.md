@@ -71,6 +71,7 @@ Guna fail ini sebagai rujukan untuk setiap video baru.
 | Jadual animasi (baris diisi satu-satu + gelembung penerangan) | `kalori-keadaan.py` | Jadual nombor → maksud |
 | Senarai bernombor dengan gambar | `senarai-*.py` | "7 sarapan", "7 senaman", dsb. |
 | **Senarai bernombor — brown aesthetic** (latar krim→latte, teks espresso/karamel, kad gambar, "NOMBOR 1–7", cop "RAMAI TAK PERASAN!" untuk no. terakhir, narasi suara CH) | `senarai-7-makanan-almari-brown.py` | Tema warna klien: **brown aesthetic** |
+| **Naik berat ke turun berat?** (2 papan skor TURUN/NAIK di atas, kad situasi + cop, kad terbang masuk papan, ringkasan, brown aesthetic, tanpa gambar orang) | `naik-turun-berat-shake-brown.py` | Video "naik/turun berat" — gaya video contoh klien |
 | Cara bancuh / langkah 1-2-3 + tip + CTA | `bancuh-collagen.py`, `bancuh-teamix-tablet.py`, `teamix-cara-kebaikan.py` | Tutorial produk |
 | **Panel produk atas + video kecil bawah** (tajuk hitam, kata kunci serlah kuning) | `bancuh-collagen-panel.py` | Gaya video contoh ("Most Valuable Skill") |
 | **Gaya video contoh — video turun ke bawah** (panel atas: tajuk putih outline hitam, kata kunci kuning/cyan, langkah bertukar, gambar produk) | `shake-summer-berry-gaya-contoh.py` | Video resipi/tutorial — klien minta "nak video mcm ni" untuk video shake |
