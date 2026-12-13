@@ -218,12 +218,13 @@ SUM2 = sumrow(["Tambah dalam", "makanan harian"], "NAIK BERAT", RED)
 NOTE = multiline(["*Hasil berbeza mengikut individu. Amalkan pemakanan", "seimbang & gaya hidup aktif."], F(XB, 26), MOCHA)
 
 def cta():
-    im = Image.new("RGBA", (W, 440), (0, 0, 0, 0)); sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
-    ImageDraw.Draw(sh).rounded_rectangle([110, 30, W - 170, 420], 48, fill=(60, 35, 20, 120)); im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(16)))
-    d = ImageDraw.Draw(im); d.rounded_rectangle([110, 14, W - 170, 404], 48, fill=(255, 250, 242), outline=CARAMEL, width=5)
-    d.text((CX, 95), "Nak saya bantu", font=F(PF, 66), fill=ESP, anchor="mm")
-    d.text((CX, 190), "kurus, cantik & sihat?", font=F(GV, 88), fill=CARAMEL, anchor="mm")
-    d.rounded_rectangle([CX - 240, 280, CX + 240, 366], 43, fill=ESP); d.text((CX, 323), "DM “CANTIK”", font=F(BLK, 52), fill=CREAM, anchor="mm")
+    im = Image.new("RGBA", (W, 490), (0, 0, 0, 0)); sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle([110, 30, W - 170, 470], 48, fill=(60, 35, 20, 120)); im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(16)))
+    d = ImageDraw.Draw(im); d.rounded_rectangle([110, 14, W - 170, 454], 48, fill=(255, 250, 242), outline=CARAMEL, width=5)
+    d.text((CX, 90), "Nak saya bantu", font=F(PF, 64), fill=ESP, anchor="mm")
+    d.text((CX, 180), "join program?", font=F(GV, 96), fill=CARAMEL, anchor="mm")
+    d.text((CX, 268), "Makan 5 kali sehari", font=F(XB, 46), fill=MOCHA, anchor="mm")
+    d.rounded_rectangle([CX - 240, 328, CX + 240, 414], 43, fill=ESP); d.text((CX, 371), "DM “CANTIK”", font=F(BLK, 52), fill=CREAM, anchor="mm")
     return im
 CTA = cta()
 DW = multiline(["Hasil berbeza mengikut individu. Produk ini tidak bertujuan untuk", "mendiagnosis, merawat, menyembuh atau mencegah sebarang penyakit."], F(XB, 24), CREAM)
@@ -280,7 +281,7 @@ for n in range(int(TOTAL * FPS)):
         lt = t - CTA_AT; z = 0.95 + 0.05 * min(lt / 8, 1)
         paste(img, CH_BG, W / 2, H / 2 + 40, ease(lt / 0.6), z)
         p = ease((lt - 0.3) / 0.5); paste(img, CTA, W / 2, 1290 + 30 * (1 - p), p, 0.95 + 0.05 * p)
-        paste(img, DISC_PILL, CX, 1545, ease((lt - 0.6) / 0.4))
+        paste(img, DISC_PILL, CX, 1575, ease((lt - 0.6) / 0.4))
     if INTRO_END <= t < CTA_AT: paste(img, NOTE, CX, 1530, 0.85)
     for ph in PHR:
         if ph[0]["s"] - 0.05 <= t < ph[-1]["e"] + 0.25 and t < CTA_AT:
