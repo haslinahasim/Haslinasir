@@ -32,34 +32,34 @@ P2 = [
 
 CSS = '''*{box-sizing:border-box;margin:0;padding:0}
 body{background:#000;font-family:'Montserrat',Arial,sans-serif}
-.poster{width:1080px;height:1350px;position:relative;overflow:hidden;
+.poster{width:1080px;height:1920px;position:relative;overflow:hidden;
 background:linear-gradient(rgba(8,2,3,.55),rgba(8,2,3,.55)),#000 url(img/bg.jpg) center/cover no-repeat}
-.lw{position:absolute;left:40px;top:34px;height:58px;mix-blend-mode:screen}
-.lh{position:absolute;right:40px;top:48px;height:32px;mix-blend-mode:screen}
-.t1{position:absolute;left:0;right:0;top:108px;text-align:center;font-family:'Anton',Impact,sans-serif;font-size:76px;line-height:1;color:#fff;letter-spacing:1px}
+.lw{position:absolute;left:40px;top:40px;height:70px;mix-blend-mode:screen}
+.lh{position:absolute;right:40px;top:58px;height:38px;mix-blend-mode:screen}
+.t1{position:absolute;left:0;right:0;top:130px;text-align:center;font-family:'Anton',Impact,sans-serif;font-size:92px;line-height:1;color:#fff;letter-spacing:1px}
 .t1 em{font-style:normal;color:#F5C242}
-.pill{position:absolute;left:50%;transform:translateX(-50%);top:198px;background:linear-gradient(180deg,#FFD567,#E8AE2E);color:#2a1300;
-font-weight:800;font-size:21px;letter-spacing:3px;padding:7px 24px;border-radius:30px;white-space:nowrap}
-.tbl{position:absolute;left:28px;right:28px;top:262px;bottom:64px;background:#fff;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;
+.pill{position:absolute;left:50%;transform:translateX(-50%);top:240px;background:linear-gradient(180deg,#FFD567,#E8AE2E);color:#2a1300;
+font-weight:800;font-size:25px;letter-spacing:3px;padding:7px 24px;border-radius:30px;white-space:nowrap}
+.tbl{position:absolute;left:28px;right:28px;top:316px;bottom:78px;background:#fff;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;
 box-shadow:0 18px 40px rgba(0,0,0,.55)}
-.hd,.r{display:grid;grid-template-columns:350px repeat(5,1fr);align-items:center}
-.hd{height:58px;color:#fff;font-weight:900;font-size:22px;text-align:center}
+.hd,.r{display:grid;grid-template-columns:356px repeat(5,1fr);align-items:center}
+.hd{height:74px;color:#fff;font-weight:900;font-size:28px;text-align:center}
 .hd div{height:100%;display:flex;align-items:center;justify-content:center}
 .r{flex:1 1 0;min-height:0;border-top:1px solid #eee;color:#1b1b1d}
 .r:nth-child(even){background:#fbf6f0}
 .p{display:flex;align-items:center;gap:12px;padding-left:14px;height:100%}
-.p img{height:66px;width:62px;object-fit:contain;flex:none}
-.nm{font-weight:800;font-size:21px;line-height:1.15}
-.vp{display:inline-block;margin-top:5px;background:#C8161D;color:#fff;font-weight:800;font-size:15px;padding:2px 9px;border-radius:12px}
-.c{text-align:center;font-weight:800;font-size:25px;font-variant-numeric:tabular-nums;height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px}
+.p img{height:112px;width:92px;object-fit:contain;flex:none}
+.nm{font-weight:800;font-size:24px;line-height:1.15}
+.vp{display:inline-block;margin-top:5px;background:#C8161D;color:#fff;font-weight:800;font-size:17px;padding:3px 10px;border-radius:12px}
+.c{text-align:center;font-weight:800;font-size:28px;font-variant-numeric:tabular-nums;height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px}
 .c.ret{color:#777;font-weight:700}
-.c.d42{background:rgba(200,22,29,.06)}.c.d50{background:rgba(200,22,29,.12);color:#9b0d12}
+.c.ret{background:rgba(0,0,0,.03)}.c.d25{background:rgba(30,111,217,.09);color:#1553a6}.c.d35{background:rgba(30,158,90,.10);color:#13703f}.c.d42{background:rgba(232,130,30,.13);color:#b25a07}.c.d50{background:rgba(200,22,29,.11);color:#a50f15}
 .sz{font-size:15px;font-weight:800;color:#C8161D;background:#fde7e7;padding:2px 8px;border-radius:10px;white-space:nowrap}
-.ft{position:absolute;left:0;right:0;bottom:22px;text-align:center;color:#e6dcdc;font-size:17px;font-weight:600}
+.ft{position:absolute;left:0;right:0;bottom:28px;text-align:center;color:#e6dcdc;font-size:20px;font-weight:600}
 '''
 HEAD = ('<!DOCTYPE html><html lang="ms"><head><meta charset="utf-8"><title>Senarai Harga Herbalife</title>'
         '<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet">')
-HCOL = ['#3a3a3a', '#C8161D', '#A51218', '#820E13', '#5c080c']
+HCOL = ['#555555', '#1E6FD9', '#1E9E5A', '#E8821E', '#C8161D']
 
 
 def row(img, name, vp, prices):
