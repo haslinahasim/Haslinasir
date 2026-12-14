@@ -58,6 +58,7 @@ Guna fail ini sebagai rujukan untuk setiap video baru.
 - **Collagen Plus Powder** (Herbalife Malaysia, perisa oren, 300g): bancuh dengan **air biasa, bukan air sejuk** (nanti berketul) → whisk → letak ice cube → paling baik minum **pagi waktu perut kosong**.
 - Tablet yang dia amalkan: Calcium Plus, Multivitamin & Minerals, Celactivo, TurmeriX, TC Formula, Omega 3 Fish Oil. Sebab: "ada gap nutrien yang badan perlukan, makin berusia kena add on".
 - Shake: Formula 1 (contoh perisa Summer Berry).
+- **Formula kurus yang digunakan (anggaran umum, dewasa sihat):** kalori harian ≈ berat badan (kg) × 30, tolak 500 untuk defisit (60 kg → 1,800 → 1,300 kcal); protein ≈ BB × 1.5 g (60 kg → 90 g); air ≈ BB × 33 ml (60 kg → ±2 liter). Sentiasa letak nota "Anggaran umum… Rujuk doktor".
 - HQ Herbalife di Kuala Lumpur — produk original terus dari HQ.
 
 ## 6. Gaya video yang sudah dibina (rujuk skrip dalam `gaya-video/`)
@@ -73,6 +74,7 @@ Guna fail ini sebagai rujukan untuk setiap video baru.
 | **Senarai bernombor — brown aesthetic** (latar krim→latte, teks espresso/karamel, kad gambar, "NOMBOR 1–7", cop "RAMAI TAK PERASAN!" untuk no. terakhir, narasi suara CH) | `senarai-7-makanan-almari-brown.py` | Tema warna klien: **brown aesthetic** |
 | **Naik berat ke turun berat?** (2 papan skor TURUN/NAIK di atas, kad situasi + cop, kad terbang masuk papan, ringkasan, brown aesthetic, tanpa gambar orang) | `naik-turun-berat-shake-brown.py` | Video "naik/turun berat" — gaya video contoh klien |
 | **Teks ayat klien atas video senyap** (perkataan muncul satu-satu di bawah muka y≈1300, kata kunci Playfair Italic emas, baseline sebaris, scrim gelap bawah, muzik lembut, kad CTA di bawah mulut) | `teks-perkataan-bawah-muka.py` | Video klien tanpa suara + skrip dia (klien pilih "teks sahaja + muzik") |
+| **Formula/kiraan infografik** (header FORMULA 1–3, gambar bulat sebenar, kotak formula espresso + contoh 60 kg, kad rumusan "Simpan formula ni!", pil SAVE & SHARE, suara AI CH + jeda antara formula) | `3-formula-kurus-brown.py` | Video formula/kiraan (defisit kalori, protein, air) |
 | Cara bancuh / langkah 1-2-3 + tip + CTA | `bancuh-collagen.py`, `bancuh-teamix-tablet.py`, `teamix-cara-kebaikan.py` | Tutorial produk |
 | **Panel produk atas + video kecil bawah** (tajuk hitam, kata kunci serlah kuning) | `bancuh-collagen-panel.py` | Gaya video contoh ("Most Valuable Skill") |
 | **Gaya video contoh — video turun ke bawah** (panel atas: tajuk putih outline hitam, kata kunci kuning/cyan, langkah bertukar, gambar produk) | `shake-summer-berry-gaya-contoh.py` | Video resipi/tutorial — klien minta "nak video mcm ni" untuk video shake |
@@ -141,6 +143,9 @@ Video siap disimpan dalam `video-siap/`. Gambar AI dalam `gaya-video/gambar-*/`.
 - Fon Google (woff2) di `/root/.fonts/` (Playfair Display, Playfair Italic, Great Vibes). PIL boleh baca woff2.
 - Inter Display di `/usr/share/fonts/opentype/inter/`.
 - Emoji: `NotoColorEmoji.ttf` saiz 109 + `embedded_color=True`.
+- **Container baru tiada fon Google** → muat turun semula: `curl -A "Mozilla/5.0 … Chrome/120" "https://fonts.googleapis.com/css2?family=Playfair+Display:wght@800"` (juga `Playfair+Display:ital,wght@1,700`, `Great+Vibes`), ambil URL woff2 terakhir (subset latin) dari fonts.gstatic.com, simpan sebagai `/root/.fonts/Playfair_Display_wght_800_.woff2`, `Playfair_Display_ital_wght_1_700_.woff2`, `Great_Vibes_.woff2`.
+- **Muzik latar hilang bila container baru** → `python3 gaya-video/muzik-lembut-latar.py` (keluar `music.wav`) kemudian `ffmpeg -i music.wav -af "aecho=0.8:0.6:60:0.2,lowpass=f=6000,loudnorm=I=-30" music_soft.wav`.
+- Voice id klon CH (ElevenLabs): `GZzlFKmn9zR2G12FObHP` (bukan rahsia; API key kekal sebagai network secret).
 - Playfair Italic **tiada glyph "→"** — elak simbol khas dalam fon hiasan.
 
 ## 8. Kesilapan lalu & pembetulan
