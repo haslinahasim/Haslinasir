@@ -52,14 +52,14 @@ box-shadow:0 18px 40px rgba(0,0,0,.55)}
 .nm{font-weight:800;font-size:24px;line-height:1.15}
 .vp{display:inline-block;margin-top:5px;background:#C8161D;color:#fff;font-weight:800;font-size:17px;padding:3px 10px;border-radius:12px}
 .c{text-align:center;font-weight:800;font-size:28px;font-variant-numeric:tabular-nums;height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px}
-.c.ret{color:#777;font-weight:700}
-.c.ret{background:rgba(0,0,0,.03)}.c.d25{background:rgba(30,111,217,.09);color:#1553a6}.c.d35{background:rgba(30,158,90,.10);color:#13703f}.c.d42{background:rgba(232,130,30,.13);color:#b25a07}.c.d50{background:rgba(200,22,29,.11);color:#a50f15}
+.c.ret{color:#6a2ca0;font-weight:800}
+.c.ret{background:rgba(124,58,183,.09)}.c.d25{background:rgba(30,111,217,.09);color:#1553a6}.c.d35{background:rgba(30,158,90,.10);color:#13703f}.c.d42{background:rgba(232,130,30,.13);color:#b25a07}.c.d50{background:rgba(200,22,29,.11);color:#a50f15}
 .sz{font-size:15px;font-weight:800;color:#C8161D;background:#fde7e7;padding:2px 8px;border-radius:10px;white-space:nowrap}
 .ft{position:absolute;left:0;right:0;bottom:28px;text-align:center;color:#e6dcdc;font-size:20px;font-weight:600}
 '''
 HEAD = ('<!DOCTYPE html><html lang="ms"><head><meta charset="utf-8"><title>Senarai Harga Herbalife</title>'
         '<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet">')
-HCOL = ['#555555', '#1E6FD9', '#1E9E5A', '#E8821E', '#C8161D']
+HCOL = ['#7C3AB7', '#1E6FD9', '#1E9E5A', '#E8821E', '#C8161D']
 
 
 def row(img, name, vp, prices):
