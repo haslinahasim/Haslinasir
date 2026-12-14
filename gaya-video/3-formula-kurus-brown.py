@@ -16,7 +16,7 @@ def back(v):
 CX = (W - 60) / 2
 
 
-words = json.load(open("words.json"))
+words = json.load(open("words3.json"))
 TOTAL = words[-1]["e"] + 2.4
 # brown-aesthetic background: cream → latte gradient, warm glow, light paper grain
 yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
@@ -115,7 +115,7 @@ def circ(path, d):
 
 GREEN, RED = (46, 125, 70), (186, 52, 46)
 WT = {i: w["s"] for i, w in enumerate(words)}
-F1_AT, F2_AT, F3_AT, END_AT, CTA_AT = WT[14], WT[63], WT[83], WT[102], WT[109]
+F1_AT, F2_AT, F3_AT, END_AT, CTA_AT = WT[14], WT[63], WT[106], WT[125], WT[132]
 
 def box(lines, fg=CREAM, bg=ESP, w=820):
     fs = [F(BLK, 66), F(XB, 40)]; h = 150 if len(lines) > 1 else 112
@@ -143,12 +143,13 @@ SECS = [
    (WT[51], box(["1,800 − 500 = 1,300 kcal", "sehari untuk turun berat"], CREAM, CARAMEL), 1250)]),
  (F2_AT, "FORMULA 2", "Protein", [
    (WT[66] - 0.6, ("row", [circ(f"img/{n}.png", 190) for n in ("Telur Rebus", "Ikan Bakar", "Ayam Tandoori")]), 680),
-   (WT[66], box(["Berat badan × 1.5 g", "= protein sehari"]), 950),
-   (WT[72], box(["60 kg × 1.5 = 90 g protein"], ESP, (255, 250, 242)), 1110)]),
+   (WT[66], box(["Perempuan: BB × 0.8 – 1 g", "= protein sehari"]), 950),
+   (WT[76], box(["Lelaki: BB × 1.5 g", "= protein sehari"], CREAM, CARAMEL), 1110),
+   (WT[85], box(["Perempuan 60 kg = 48–60 g", "Lelaki 60 kg = 90 g protein sehari"], ESP, (255, 250, 242)), 1270)]),
  (F3_AT, "FORMULA 3", "Air Kosong", [
-   (WT[86] - 0.6, ("row", [circ("img/Air Kosong.png", 250)]), 690),
-   (WT[86], box(["Berat badan × 33 ml", "= air sehari"]), 950),
-   (WT[93], box(["60 kg × 33 ml ≈ 2 liter"], ESP, (255, 250, 242)), 1110)])]
+   (WT[109] - 0.6, ("row", [circ("img/Air Kosong.png", 250)]), 690),
+   (WT[109], box(["Berat badan × 33 ml", "= air sehari"]), 950),
+   (WT[116], box(["60 kg × 33 ml ≈ 2 liter"], ESP, (255, 250, 242)), 1110)])]
 HDR = {s[1]: pill(s[1], F(BLK, 40), CREAM, ESP) for s in SECS}
 TTL = {s[1]: stext(s[2], F(PF, 100), ESP) for s in SECS}
 NUM = {s[1]: stext(s[1][-1], F(BLK, 170), (232, 214, 190), shadow=0) for s in SECS}
@@ -166,13 +167,14 @@ def save_pill(t1, t2):
 SAVE = save_pill("SAVE & SHARE", "")
 RECAP_T = stext("Simpan formula ni!", F(PF, 72), ESP)
 def recap(items):
-    im = Image.new("RGBA", (880, 330), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    d.rounded_rectangle([10, 10, 870, 320], 40, fill=(255, 250, 242), outline=CARAMEL, width=5)
+    hh = 30 + 100 * len(items); im = Image.new("RGBA", (880, hh), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle([10, 10, 870, hh - 10], 40, fill=(255, 250, 242), outline=CARAMEL, width=5)
     for k, (a, b, col) in enumerate(items):
-        y = 62 + k * 100; d.rounded_rectangle([40, y - 34, 250, y + 34], 34, fill=col); d.text((145, y), a, font=F(BLK, 36), fill=CREAM, anchor="mm")
+        y = 62 + k * 100
+        if a: d.rounded_rectangle([40, y - 34, 250, y + 34], 34, fill=col); d.text((145, y), a, font=F(BLK, 36), fill=CREAM, anchor="mm")
         d.text((285, y), b, font=fit(b, XB, 46, 560), fill=ESP, anchor="lm")
     return im
-RECAP = recap([("KALORI", "BB × 30, tolak 500", RED), ("PROTEIN", "BB × 1.5 g sehari", ESP), ("AIR", "BB × 33 ml sehari", (60, 120, 160))])
+RECAP = recap([("KALORI", "BB × 30, tolak 500", RED), ("PROTEIN", "Perempuan BB × 0.8–1 g", ESP), ("", "Lelaki BB × 1.5 g", ESP), ("AIR", "BB × 33 ml sehari", (60, 120, 160))])
 BBN = stext("BB = berat badan (kg)", F(XB, 34), MOCHA, shadow=0)
 def cta():
     im = Image.new("RGBA", (W, 480), (0, 0, 0, 0)); sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
@@ -187,7 +189,7 @@ CTA = cta()
 NOTE = multiline(["*Anggaran umum untuk dewasa sihat. Keperluan setiap", "orang berbeza. Ada masalah kesihatan? Rujuk doktor."], F(XB, 26), MOCHA)
 
 enc = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-    "-i", "n2.wav", "-stream_loop", "-1", "-i", "music_soft.wav", "-filter_complex",
+    "-i", "n3.wav", "-stream_loop", "-1", "-i", "music_soft.wav", "-filter_complex",
     "[1:a]highpass=f=110,lowpass=f=11000,afftdn=nr=14:nf=-32:tn=1,deesser=i=0.4,acompressor=threshold=-20dB:ratio=3:attack=10:release=120,loudnorm=I=-15:TP=-1.5,apad,asplit[v][sc];"
     "[2:a][sc]sidechaincompress=threshold=0.03:ratio=4:attack=20:release=400[md];[v][md]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.9[a]",
     "-map", "0:v", "-map", "[a]", "-t", str(TOTAL), "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", OUT], stdin=subprocess.PIPE)
@@ -221,11 +223,11 @@ for n in range(int(TOTAL * FPS)):
     if END_AT <= t:
         lt = t - END_AT; o = 1
         paste(img, RECAP_T, CX, 400, ease(lt / 0.3))
-        p = back((lt - 0.2) / 0.45); paste(img, RECAP, CX, 620, min(1, ease((lt - 0.2) / 0.2)), 0.85 + 0.15 * min(p, 1.03))
-        paste(img, BBN, CX, 815, ease((lt - 0.5) / 0.3))
-        if t < CTA_AT: q = back((lt - 0.3) / 0.4); paste(img, SAVE, CX, 1000, min(1, ease((lt - 0.3) / 0.2)), 0.5 + 0.5 * min(q, 1.08))
+        p = back((lt - 0.2) / 0.45); paste(img, RECAP, CX, 670, min(1, ease((lt - 0.2) / 0.2)), 0.85 + 0.15 * min(p, 1.03))
+        paste(img, BBN, CX, 915, ease((lt - 0.5) / 0.3))
+        if t < CTA_AT: q = back((lt - 0.3) / 0.4); paste(img, SAVE, CX, 1080, min(1, ease((lt - 0.3) / 0.2)), 0.5 + 0.5 * min(q, 1.08))
         else:
-            p = ease((t - CTA_AT) / 0.5); paste(img, CTA, W / 2, 1090 + 30 * (1 - p), p, 0.95 + 0.05 * p)
+            p = ease((t - CTA_AT) / 0.5); paste(img, CTA, W / 2, 1180 + 30 * (1 - p), p, 0.95 + 0.05 * p)
     if F1_AT <= t: paste(img, NOTE, CX, 1535, 0.9)
     for ph in PHR:
         if ph[0]["s"] - 0.05 <= t < ph[-1]["e"] + 0.25 and t < CTA_AT and t >= F1_AT:

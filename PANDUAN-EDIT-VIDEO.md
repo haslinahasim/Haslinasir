@@ -58,7 +58,7 @@ Guna fail ini sebagai rujukan untuk setiap video baru.
 - **Collagen Plus Powder** (Herbalife Malaysia, perisa oren, 300g): bancuh dengan **air biasa, bukan air sejuk** (nanti berketul) → whisk → letak ice cube → paling baik minum **pagi waktu perut kosong**.
 - Tablet yang dia amalkan: Calcium Plus, Multivitamin & Minerals, Celactivo, TurmeriX, TC Formula, Omega 3 Fish Oil. Sebab: "ada gap nutrien yang badan perlukan, makin berusia kena add on".
 - Shake: Formula 1 (contoh perisa Summer Berry).
-- **Formula kurus yang digunakan (anggaran umum, dewasa sihat):** kalori harian ≈ berat badan (kg) × 30, tolak 500 untuk defisit (60 kg → 1,800 → 1,300 kcal); protein ≈ BB × 1.5 g (60 kg → 90 g); air ≈ BB × 33 ml (60 kg → ±2 liter). Sentiasa letak nota "Anggaran umum… Rujuk doktor".
+- **Formula kurus yang digunakan (anggaran umum, dewasa sihat):** kalori harian ≈ berat badan (kg) × 30, tolak 500 untuk defisit (60 kg → 1,800 → 1,300 kcal); protein: **perempuan BB × 0.8–1 g, lelaki BB × 1.5 g** — jangan samakan lelaki & perempuan (klien tegur; 60 kg → P 48–60 g, L 90 g); air ≈ BB × 33 ml (60 kg → ±2 liter). Sentiasa letak nota "Anggaran umum… Rujuk doktor".
 - HQ Herbalife di Kuala Lumpur — produk original terus dari HQ.
 
 ## 6. Gaya video yang sudah dibina (rujuk skrip dalam `gaya-video/`)
