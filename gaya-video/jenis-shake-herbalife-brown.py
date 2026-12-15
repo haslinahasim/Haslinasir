@@ -16,7 +16,7 @@ def back(v):
 CX = (W - 60) / 2
 
 
-words = json.load(open("words.json"))
+words = json.load(open("words2.json"))
 TOTAL = words[-1]["e"] + 2.4
 # brown-aesthetic background: cream → latte gradient, warm glow, light paper grain
 yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
@@ -114,7 +114,7 @@ def circ(path, d):
     m = Image.new("L", (d, d), 0); ImageDraw.Draw(m).ellipse([0, 0, d - 1, d - 1], fill=255); im.paste(p, (12, 12), m); return im
 
 
-WT = {i: w["s"] for i, w in enumerate(words)}
+WT = {i: words[i if i <= 15 else i + 1]["s"] for i in range(len(words) - 1)}   # nombor lama; "Banana Cream" = 2 perkataan
 S1, S2, S3, END = WT[9], WT[75], WT[104], WT[157]
 GREEN = (86, 160, 60)
 
@@ -134,7 +134,7 @@ def chip(t, w=None, bg=(255, 250, 242), fg=ESP, ol=CARAMEL, size=44):
     d.text((15 + w / 2, 12 + h / 2), t, font=f, fill=fg, anchor="mm"); return im
 
 # ---------- data ikut label ----------
-F1 = [("4462", "Banana", 15), ("4465", "Café Latte", 16), ("4467", "Cookies N' Cream", 18), ("1927", "Red Bean & Coix Seed", 21),
+F1 = [("4462", "Banana Cream", 15), ("4465", "Café Latte", 16), ("4467", "Cookies N' Cream", 18), ("1927", "Red Bean & Coix Seed", 21),
       ("4468", "Smooth Chocolate", 26), ("4470", "Summer Berries", 28), ("4466", "Vanilla Cream", 31)]
 F1_CHIPS = [("221 kcal*", 44), ("18.5 g protein*", 51), ("24 vitamin & mineral", 57), ("4.5 g serat*", 63), ("Sesuai vegetarian", 69), ("Bebas gluten", 72)]
 F1_NOTE = multiline(["*Bila dibancuh dengan 240 ml susu tanpa lemak (6 perisa).", "Red Bean & Coix Seed: 92 kcal, 10 g protein, 2 g serat (25 g serbuk)."], F(XB, 26), MOCHA)
@@ -177,7 +177,7 @@ CTA = cta()
 DISC = multiline(["Produk ini tidak bertujuan untuk mendiagnosis, merawat,", "menyembuh atau mencegah sebarang penyakit."], F(XB, 26), MOCHA)
 
 enc = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-    "-i", "narasi.mp3", "-stream_loop", "-1", "-i", "music_soft.wav", "-filter_complex",
+    "-i", "narasi2.wav", "-stream_loop", "-1", "-i", "music_soft.wav", "-filter_complex",
     "[1:a]highpass=f=110,lowpass=f=11000,afftdn=nr=14:nf=-32:tn=1,deesser=i=0.4,acompressor=threshold=-20dB:ratio=3:attack=10:release=120,loudnorm=I=-15:TP=-1.5,apad,asplit[v][sc];"
     "[2:a][sc]sidechaincompress=threshold=0.03:ratio=4:attack=20:release=400[md];[v][md]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.9[a]",
     "-map", "0:v", "-map", "[a]", "-t", str(TOTAL), "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", OUT], stdin=subprocess.PIPE)
@@ -199,8 +199,8 @@ for n in range(int(TOTAL * FPS)):
         o = ease((S1 - t) / 0.3)
         for im, y, dl in HK:
             p = back((t - dl) / 0.45); paste(img, im, CX, y, min(1, ease((t - dl) / 0.2)) * o, 0.6 + 0.4 * min(p, 1.06))
-        for j, (sku, x) in enumerate((("4466", CX - 290), ("072k", CX), ("1459", CX + 290))):
-            pop(img, pack(sku, 400), x, 1180, 0.9 + j * 0.2, t, o)
+        for j, (sku, x, hh) in enumerate((("4466", CX - 290, 360), ("072k", CX, 360), ("1459", CX + 290, 430))):
+            pop(img, pack(sku, hh), x, 1380 - hh / 2, 0.9 + j * 0.2, t, o)
     elif t < S2:
         o = head(img, "JENIS 1", T1, T1b, S1, S2, t)
         sh = ease((t - WT[33]) / 0.5)                                # grid -> baris kecil
@@ -223,12 +223,12 @@ for n in range(int(TOTAL * FPS)):
     elif t < END:
         o = head(img, "JENIS 3", T3, T3b, S3, END, t, 545)
         ph = ease((t - WT[130]) / 0.4)                               # 0 = F1 Sport, 1 = RS Pro
-        for sku, x, lab, foc in (("1521", CX - 215, SPL, 1 - ph), ("1459", CX + 215, RSL, ph)):
+        for sku, x, lab, foc, hh in (("1521", CX - 215, SPL, 1 - ph, 300), ("1459", CX + 215, RSL, ph, 400)):
             le = t - (S3 + 0.4 + (0.2 if sku == "1459" else 0))
             if le < 0: continue
             hl = 0.35 + 0.65 * foc if t >= WT[112] else 1
             p = back(le / 0.4); sc = (0.6 + 0.4 * min(p, 1.05)) * (0.9 + 0.1 * (foc if t >= WT[112] else 1))
-            paste(img, pack(sku, 390), x, 790, min(1, ease(le / 0.18)) * o * hl, sc)
+            paste(img, pack(sku, hh), x, 985 - hh / 2, min(1, ease(le / 0.18)) * o * hl, sc)
             paste(img, lab, x, 1000, min(1, ease(le / 0.18)) * o * hl, sc)
         for im, x, y, t0 in SPC: pop(img, im, x, y, t0, t, o * (1 - ph))
         for im, x, y, t0 in RSC: pop(img, im, x, y, t0, t, o)
@@ -237,7 +237,7 @@ for n in range(int(TOTAL * FPS)):
         allp = [s for s, _, _ in F1] + ["072k", "1521", "1459"]
         for j, sku in enumerate(allp):
             if j < 7: pop(img, pack(sku, 230), CX - 396 + 132 * j, 560, END + j * 0.06, t)
-            else: pop(img, pack(sku, 290), CX - 260 + 260 * (j - 7), 850, END + j * 0.06, t)
+            else: hh = {"072k": 270, "1521": 230, "1459": 310}[sku]; pop(img, pack(sku, hh), CX - 260 + 260 * (j - 7), 1000 - hh / 2, END + j * 0.06, t)
         p = ease((lt - 0.5) / 0.5); paste(img, CTA, W / 2, 1230 + 30 * (1 - p), p, 0.95 + 0.05 * p)
     paste(img, DISC, CX, 1540, 0.9 if t < END else 1)
     for ph_ in PHR:
