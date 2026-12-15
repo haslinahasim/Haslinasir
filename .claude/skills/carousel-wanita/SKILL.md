@@ -42,7 +42,8 @@ tentang masalah dan topik wanita. Setiap slide:
    - Kemudian tambah 5–7 hashtag ikut topik (cth: #coachhaslina #kuruscantiksihat #wanitasihat
      #laptoplifestyle #bisnesonline #wanitaberkerjaya #peluangbisnes).
    - Jangan guna #surirumah / #surirumahberjaya — sasaran ialah wanita berkerjaya.
-   - Post bisnes/income: akhiri caption dengan "*Pendapatan bergantung pada usaha & komitmen setiap individu."
+   - Post bisnes/income: guna disclaimer **"Income is not typical. Individual results may vary."** — pada slide CTA, pada setiap slide yang sebut income (tambah di `subtitle`/`note`), dan di hujung caption.
+   - Sebut nama bisnes sebagai "bisnes Herbalife" (speech-to-text kadang tulis "server live").
    - Dalam Herbalife, "25% / 35% / 42% / 50%" ialah **tahap diskaun**, bukan income — tulis dengan jelas.
 
 ## Format JSON
