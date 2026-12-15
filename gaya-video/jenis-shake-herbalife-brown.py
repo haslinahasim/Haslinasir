@@ -16,7 +16,7 @@ def back(v):
 CX = (W - 60) / 2
 
 
-words = json.load(open("words2.json"))
+words = json.load(open("words3.json"))
 TOTAL = words[-1]["e"] + 2.4
 # brown-aesthetic background: cream → latte gradient, warm glow, light paper grain
 yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
@@ -114,7 +114,8 @@ def circ(path, d):
     m = Image.new("L", (d, d), 0); ImageDraw.Draw(m).ellipse([0, 0, d - 1, d - 1], fill=255); im.paste(p, (12, 12), m); return im
 
 
-WT = {i: words[i if i <= 15 else i + 1]["s"] for i in range(len(words) - 1)}   # nombor lama; "Banana Cream" = 2 perkataan
+_m = lambda i: i if i <= 15 else (i + 1 if i <= 106 else i - 1)   # nombor lama: "Banana Cream" +1, buang "black label" -2
+WT = {i: words[_m(i)]["s"] for i in range(len(words) + 1) if i not in (107, 108) and _m(i) < len(words)}
 S1, S2, S3, END = WT[9], WT[75], WT[104], WT[157]
 GREEN = (86, 160, 60)
 
@@ -158,7 +159,7 @@ RSC = place(RS_CHIPS, 1110, 104)
 HDR = {k: pill(k, F(BLK, 40), CREAM, ESP) for k in ("JENIS 1", "JENIS 2", "JENIS 3")}
 T1 = stext("Formula 1", F(PF, 96), ESP); T1b = stext("7 perisa", F(GV, 110), CARAMEL)
 T2 = stext("Formula 1 Select", fit("Formula 1 Select", PF, 96, 820), ESP); T2b = pill("Perisa Vanilla", F(XB, 38), ESP, (255, 250, 242))
-T3 = stext("Herbalife24", F(PF, 96), ESP); T3b = pill("BLACK LABEL · SPORTS PERFORMANCE", F(BLK, 34), (240, 196, 120), (22, 22, 22))
+T3 = stext("Herbalife24", F(PF, 96), ESP); T3b = pill("SPORTS PERFORMANCE", F(BLK, 38), (240, 196, 120), (22, 22, 22))
 LBL = {s: pill(n, fit(n, XB, 32, 200), ESP, (255, 250, 242), padx=14) for s, n, _ in F1}
 SPL = pill("Formula 1 Sport", F(XB, 34), CREAM, (22, 22, 22)); RSL = pill("RS Pro", F(XB, 34), CREAM, (22, 22, 22))
 
@@ -177,7 +178,7 @@ CTA = cta()
 DISC = multiline(["Produk ini tidak bertujuan untuk mendiagnosis, merawat,", "menyembuh atau mencegah sebarang penyakit."], F(XB, 26), MOCHA)
 
 enc = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-    "-i", "narasi2.wav", "-stream_loop", "-1", "-i", "music_soft.wav", "-filter_complex",
+    "-i", "narasi3.wav", "-stream_loop", "-1", "-i", "music_soft.wav", "-filter_complex",
     "[1:a]highpass=f=110,lowpass=f=11000,afftdn=nr=14:nf=-32:tn=1,deesser=i=0.4,acompressor=threshold=-20dB:ratio=3:attack=10:release=120,loudnorm=I=-15:TP=-1.5,apad,asplit[v][sc];"
     "[2:a][sc]sidechaincompress=threshold=0.03:ratio=4:attack=20:release=400[md];[v][md]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.9[a]",
     "-map", "0:v", "-map", "[a]", "-t", str(TOTAL), "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", OUT], stdin=subprocess.PIPE)
