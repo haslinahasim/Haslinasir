@@ -197,17 +197,17 @@ function chrome(i, total, handle, label, cfgAvatar = 'H') {
   </div>`;
 }
 
-function slideBody(s, cfg) {
+function slideBody(s, cfg, t) {
   switch (s.type) {
     case 'cover':
       if (s.image) return `
       <div class="photo" style="background-image:url('${imgUrl(s.image, cfg)}');background-position:${s.imagePosition || '50% 25%'}"></div>
-      <div class="photo-fade${s.compact ? ' compact' : ''}"></div>
-      <div class="area-photo center${s.compact ? ' compact' : ''}">
+      <div class="photo-fade${s.compact ? ' compact' : ''}"${s.fadeStart != null ? ` style="background:linear-gradient(180deg,${t.bg1}F5 0%,${t.bg1}D0 10%,${t.bg1}00 22%,${t.bg1}00 ${s.fadeStart}%,${t.bg1}E6 ${s.fadeStart + 12}%,${t.bg1} ${s.fadeStart + 20}%,${t.bg2} 100%)"` : ''}></div>
+      <div class="area-photo center${s.compact ? ' compact' : ''}"${s.textBottom != null ? ` style="bottom:${s.textBottom}px"` : ''}>
         ${s.kicker ? `<div class="kicker">${rich(s.kicker)}</div>` : ''}
         ${s.script ? `<div class="script">${rich(s.script)}</div>` : ''}
-        <div class="title" data-fit="330">${rich(s.title)}</div>
-        ${s.subtitle ? `<div class="subtitle">${rich(s.subtitle)}</div>` : ''}
+        <div class="title" data-fit="330"${s.titleSize ? ` style="font-size:${s.titleSize}px"` : ''}>${rich(s.title)}</div>
+        ${s.subtitle ? `<div class="subtitle"${s.subSize ? ` style="font-size:${s.subSize}px"` : ''}>${rich(s.subtitle)}</div>` : ''}
       </div>`;
       return `
       <div class="arch"></div>
@@ -276,7 +276,7 @@ function slideBody(s, cfg) {
 
 function pageHtml(s, i, total, cfg, t) {
   return `<!doctype html><html><head><meta charset="utf-8"><style>${css(t)}</style></head>
-<body>${chrome(i, total, cfg.handle, cfg.label, cfg.avatar || 'H')}${slideBody(s, cfg)}
+<body>${chrome(i, total, cfg.handle, cfg.label, cfg.avatar || 'H')}${slideBody(s, cfg, t)}
 <script>
   // shrink any [data-fit] element until it fits within its max height (px)
   document.fonts.ready.then(() => {
