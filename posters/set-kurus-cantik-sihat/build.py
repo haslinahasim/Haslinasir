@@ -44,7 +44,7 @@ h1{text-align:center;font-weight:900;letter-spacing:-1px;line-height:1;white-spa
 .fine{color:#8a8a8e}
 .top img.w{display:block}
 .fine.tn{color:#F2C14E;font-weight:700;text-align:center;letter-spacing:2px;-webkit-text-stroke:1px #F2C14E}
-.land .fine.tn{font-size:44px;text-align:center}.port .fine.tn{font-size:38px;margin:auto 0}.sq .fine.tn{font-size:0;-webkit-text-stroke:0}
+.land .fine.tn{font-size:44px;text-align:center}.port .fine.tn{font-size:38px;margin:auto 0}.sq .fine.tn{font-size:30px;-webkit-text-stroke:1px #F2C14E;margin-top:8px}
 .fine.tn small{display:block;font-size:13px;color:#8a8a8e;font-weight:400;letter-spacing:0;-webkit-text-stroke:0;margin-top:4px}.sq .fine.tn small{font-size:11px;margin-top:0}'''
 land='''.land{width:1920px;height:1080px;padding:30px 56px 26px}
 .land .head{display:grid;grid-template-columns:220px 1fr 220px;align-items:center}.land .head .hl{justify-self:end;height:34px}.land .head .w{height:66px}
@@ -144,6 +144,6 @@ Pt=f'''<div class="poster port"><div class="head">{logo_w}<div class="team">TEAM
 <div class="grid">{cards}</div><div class="row">{pk}{price}</div>{free}{fine}</div>'''
 open('landscape.html','w').write(page('Set Kurus Cantik Sihat (landskap)',land,L))
 open('portrait.html','w').write(page('Set Kurus Cantik Sihat (potret)',port,Pt))
-Sq=f'''<div class="poster sq"><div class="head">{logo_w}<div class="team">TEAM POWERFIT MALAYSIA</div>{logo_h}</div>{h1}
+Sq=f'''<div class="poster sq"><div class="head">{logo_w}<div class="team">TEAM POWERFIT MALAYSIA · TOTAL NUTRITION</div>{logo_h}</div>{h1}
 <div class="grid">{cards}</div><div class="row">{pk}{price}</div>{free}{fine}</div>'''
 open('square.html','w').write(page('Set Kurus Cantik Sihat (square)',sq,Sq))
