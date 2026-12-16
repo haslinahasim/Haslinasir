@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="ms"><head><meta charset="utf-8"><title>Healthy Protein Choc Muffin</title><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700;1,800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet"><style>*{box-sizing:border-box;margin:0;padding:0}
+:root{--cream:#FAF5EC;--cream2:#F1E6D3;--brown:#5B3A29;--brown2:#8B5E3C;--ink:#3A2A20;--gold:#C8903A;--fs:27px}
+body{font-family:'Poppins',sans-serif;color:var(--ink)}
+.poster{width:1080px;height:1440px;position:relative;overflow:hidden;background:var(--cream)}
+.poster::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 95% 4%,rgba(200,144,58,.18),transparent 36%),radial-gradient(circle at 0% 100%,rgba(139,94,60,.12),transparent 40%)}
+.poster>*{position:relative}
+.top{position:absolute;top:34px;left:56px;right:56px;height:64px;display:flex;align-items:center;gap:16px;font-weight:600;font-size:20px;letter-spacing:3px;color:var(--brown2)}
+.top img{height:64px}.top b{color:var(--brown)}.top .pg{margin-left:auto}
+.hero{position:absolute;top:120px;left:56px;right:56px;height:520px;display:flex;gap:36px}
+.ph{width:520px;height:520px;flex:none;border-radius:36px;overflow:hidden;box-shadow:0 22px 50px rgba(58,36,24,.22);background:#eee}
+.ph img{width:100%;height:100%;object-fit:cover}
+.side{flex:1;display:flex;flex-direction:column;justify-content:center}
+.no{font-family:'Playfair Display',serif;font-weight:800;font-size:110px;line-height:.9;color:var(--gold)}
+.cat{align-self:flex-start;margin-top:20px;color:#fff;font-weight:700;font-size:18px;letter-spacing:2px;padding:8px 18px;border-radius:30px}
+h1{font-family:'Playfair Display',serif;font-weight:800;font-size:58px;line-height:1.06;color:var(--brown);margin-top:20px}
+.meta{margin-top:20px;font-size:22px;font-weight:600;color:var(--brown2);border-left:5px solid var(--gold);padding-left:14px;line-height:1.35}
+.body{position:absolute;top:676px;bottom:52px;left:56px;right:56px;display:flex;flex-direction:column;gap:22px;font-size:var(--fs)}
+.card{background:#fff;border-radius:30px;padding:1em 1.4em;border:2px solid var(--cream2);box-shadow:0 10px 30px rgba(58,36,24,.07)}
+.card.c2{background:var(--brown);color:var(--cream);border:none;flex:1}
+.card.c1{flex:none}
+.lbl{font-weight:800;font-size:.78em;letter-spacing:4px;color:var(--gold);margin-bottom:.45em}
+.ing{display:grid;grid-template-columns:1fr 1fr;column-gap:1.2em}
+.ing li{list-style:none;font-weight:500;line-height:1.3;padding:.22em 0 .22em 1.05em;position:relative}
+.ing li::before{content:"";position:absolute;left:.1em;top:.68em;width:.45em;height:.45em;border-radius:50%;background:var(--gold)}
+.ing .h,.stp .h{grid-column:1/-1;font-weight:800;color:var(--brown2);padding-left:0;margin-top:.3em;font-size:.85em;letter-spacing:2px;text-transform:uppercase}
+.ing .h::before{display:none}
+.stp{counter-reset:s}
+.stp li{list-style:none;line-height:1.32;padding:.28em 0 .28em 2em;position:relative;font-weight:500}
+.stp li:not(.h)::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:.25em;width:1.45em;height:1.45em;border-radius:50%;background:var(--gold);color:#fff;font-weight:800;font-size:.9em;display:flex;align-items:center;justify-content:center}
+.stp .h{color:#F2C98A;padding-left:0}
+.cmp .hero{height:400px}.cmp .ph{width:400px;height:400px}.cmp .no{font-size:90px}.cmp h1{font-size:54px}.cmp .body{top:556px}
+.ing.one{grid-template-columns:1fr}
+.tip{margin-top:.5em;font-size:.85em;color:#F2C98A;font-weight:600}
+</style></head><body><div class="poster "><div class="top"><img src="img/tpfm.png" alt="TPFM"><span><b>E-BOOK DESSERT</b> SIHAT</span><span class="pg">04 / 22</span></div><div class="hero"><div class="ph"><img src="img/choc-muffin.jpg" alt="Healthy Protein Choc Muffin"></div><div class="side"><div class="no">04</div><span class="cat" style="background:#A0522D">BAKAR</span><h1>Healthy Protein Choc Muffin</h1><div class="meta">3 hidangan · ±250 kalori setiap satu</div></div></div><div class="body"><div class="card c1"><div class="lbl">BAHAN-BAHAN</div><ul class="ing"><li>1 biji telur</li><li>1 sudu plain yogurt</li><li>2 sudu madu</li><li>2 sudu olive oil</li><li>2 sudu chip coklat</li><li>2 sudu badam (potong kecil)</li><li>½ ts esen vanila</li><li>½ ts garam</li><li>1 sudu oat (dikisar jadi tepung)</li><li>2 sudu F1 Smooth Chocolate</li></ul></div><div class="card c2"><div class="lbl">CARA PENYEDIAAN</div><ul class="stp"><li>Panaskan oven selama 5 minit.</li><li>Kacau telur dalam bekas, masukkan semua bahan dan kacau hingga sebati.</li><li>Isi 3 bekas muffin (separuh penuh).</li><li>Bakar selama 10 minit. Siap dihidang.</li></ul></div></div></div><script>document.fonts.ready.then(()=>{const b=document.querySelector('.body');if(!b)return;let f=30;
+const over=()=>[...b.children].reduce((a,c)=>a+c.scrollHeight,0)+22*(b.children.length-1)>b.clientHeight||[...b.querySelectorAll('.card')].some(c=>c.scrollHeight>c.clientHeight+1);
+const run=()=>{f=30;b.style.setProperty('--fs',f+'px');while(over()&&f>15){f-=.5;b.style.setProperty('--fs',f+'px')}};run();
+if(f<26){document.querySelector('.poster').classList.add('cmp');run()}document.body.dataset.fs=f})</script></body></html>
