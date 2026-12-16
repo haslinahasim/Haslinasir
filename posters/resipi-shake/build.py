@@ -7,7 +7,7 @@ EXTRA = {'0242': 'Formula 3 Protein', '2864': 'Mixed Fibres'}
 # (img, name, group, [ingredients], [skus shown], ice ml)
 R = [
  ('choco-milky', 'Choco Milky Shake', 'COKLAT',
-  ['200ml susu skim', '2 sudu F1 Cookie Crunch', '1 sudu F1 Smooth Chocolate', '1 sudu oat'], ['4467', '4468'], 200),
+  ['100ml almond milk', '250–300ml air biasa', '2 sudu F1 Cookie Crunch', '1 sudu F1 Smooth Chocolate', '1 sudu oat'], ['4467', '4468'], 200),
  ('choco-banana', 'Choco Banana Shake', 'COKLAT',
   ['350ml air kosong', '2 sudu F1 Cookie Crunch', '2 sudu F1 Smooth Chocolate', '1 sudu Formula 3 Protein', '1 biji pisang'], ['4467', '4468', '0242'], 50),
  ('malaysia-choco', 'Malaysia Choco Shake', 'COKLAT',
@@ -17,15 +17,15 @@ R = [
  ('chococino-honeydew', 'ChocoLatte Honeydew Shake', 'LATTE',
   ['250ml air kosong', '2 sudu F1 Smooth Chocolate', '1 sudu F1 Cafe Latte', '1 sudu Formula 3 Protein', '1 potong honeydew masak'], ['4468', '4465', '0242'], 200),
  ('coocapp', 'Cookies Latte Western Shake', 'LATTE',
-  ['100ml Vsoy multigrain', '300ml air sejuk', '2 sudu F1 Cafe Latte', '1 sudu F1 Cookie Crunch', '1 sudu oat', '1 sudu kecil peanut butter'], ['4465', '4467'], 50),
+  ['100ml Vsoy multigrain', '200–250ml air biasa', '2 sudu F1 Cafe Latte', '1 sudu F1 Cookie Crunch', '1 sudu oat', '1 sudu kecil peanut butter'], ['4465', '4467'], 50),
  ('choco-banana-chia', 'Choco Banana Chia Shake', 'COKLAT',
   ['250ml air kosong', '3 sudu F1 Smooth Chocolate', '1 sudu Formula 3 Protein', '1 biji pisang', '1 sudu kecil chia seed'], ['4468', '0242'], 200),
  ('mocha-kaw', 'Mocha Kaw Shake', 'LATTE',
   ['300ml air kosong', '2 sudu F1 Cafe Latte', '2 sudu F1 Smooth Chocolate', '1 sudu Formula 3 Protein'], ['4465', '4468', '0242'], 200),
  ('natural-banana', 'Natural Banana Milky Shake', 'COOKIE',
-  ['200ml Vsoy multigrain', '2 sudu F1 Cookie Crunch', '1 sudu F1 Vanilla Cream', '1 biji pisang'], ['4467', '4466'], 200),
+  ['100ml Vsoy multigrain', '200–250ml air biasa', '2 sudu F1 Cookie Crunch', '1 sudu F1 Vanilla Cream', '1 biji pisang'], ['4467', '4466'], 200),
  ('milky-cookies', 'Milky Cookies Lovers Shake', 'COOKIE',
-  ['300ml air sejuk', '50ml Vsoy multigrain', '3 sudu F1 Cookie Crunch', '2 sudu multigrain oat'], ['4467'], 50),
+  ['100ml Vsoy multigrain', '200–250ml air biasa', '3 sudu F1 Cookie Crunch', '2 sudu multigrain oat'], ['4467'], 50),
  ('al-sunnah', 'Al-Sunnah Shake', 'COOKIE',
   ['250ml air kosong', '3 sudu F1 Cookie Crunch', '1 sudu Formula 3 Protein', '2 biji kurma', '1 biji buah tin', '1 biji pisang emas'], ['4467', '0242'], 150),
  ('sweet-cookies', 'Sweet Cookies Shake', 'COOKIE',
@@ -51,7 +51,7 @@ R = [
  ('very-berry', 'Very Berry Shake', 'BERRY',
   ['250ml air kosong', '3 sudu F1 Summer Berries', '1 sudu Formula 3 Protein', '2 biji strawberi', '7 biji blueberi'], ['4470', '0242'], 200),
  ('berry-lassi', 'Berry Lassi Shake', 'BERRY',
-  ['200ml susu skim', '100ml air kosong', '3 sudu F1 Summer Berries', '2 sudu NW Formula'], ['4470'], 150),
+  ['100ml almond milk', '250–300ml air biasa', '3 sudu F1 Summer Berries', '2 sudu NW Formula'], ['4470'], 150),
  ('dragon-berry', 'Dragon Fruit Berry Shake', 'BERRY',
   ['250ml air kosong', '3 sudu F1 Summer Berries', '1 sudu Formula 3 Protein', '½ biji buah naga merah'], ['4470', '0242'], 200),
 ]
@@ -98,7 +98,7 @@ def html(title, body, extra=''):
 
 def bold_qty(s):
     import re
-    m = re.match(r'^([\d½]+\s?(?:ml|sudu kecil|sudu|biji|hiris|potong)?)(.*)$', s)
+    m = re.match(r'^([\d½–]+\s?(?:ml|sudu kecil|sudu|biji|hiris|potong)?)(.*)$', s)
     return f'<b>{m.group(1)}</b>{m.group(2)}' if m else s
 
 def prod(sku):
