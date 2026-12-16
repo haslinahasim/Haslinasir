@@ -67,12 +67,12 @@ def build(lines):
         while True:
             d = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
             ws = [d.textlength(t[0], font=t[1]) for t in toks]; sp = 22; tw = sum(ws) + sp * (len(ws) - 1)
-            if tw <= 840: break
+            if tw <= 760: break
             for t in toks: t[1] = F(t[1].path, int(t[1].size * 0.94))
         asc = max(t[1].getmetrics()[0] for t in toks); dsc = max(t[1].getmetrics()[1] for t in toks)
         rows.append((toks, ws, tw, asc, dsc))
     gap = 6; total = sum(a + dd for *_, a, dd in rows) + gap * (len(rows) - 1)
-    y = min(1470 - total, 1330 - total / 2); y = max(y, 1170); out = []
+    y = min(1450 - total, 1300 - total / 2); y = max(y, 1060); out = []
     for toks, ws, tw, asc, dsc in rows:
         x = CX - tw / 2; base = y + asc
         for (txt, f, col, i), w in zip(toks, ws):
