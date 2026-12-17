@@ -158,7 +158,21 @@ def pcard():
 PRC = pcard()
 CMP = [rcard(PI + "im-033.jpg", 1)] if False else None
 # TPFM
-T0, TE = wt(104), wt(127)
+T0, TM, TE = wt(104), wt(127), wt(152)
+# ---------- konsep meal replacement ----------
+MRH = [stext("KONSEP", F(BLK, 64), ESP), stext("Meal Replacement", fit("Meal Replacement", GV, 130, 840), CARAMEL, shadow=50)]
+def tile(num, label, path):
+    w, h = 360, 260; im = Image.new("RGBA", (w + 40, h + 40), (0, 0, 0, 0)); sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle([20, 32, w + 20, h + 32], 36, fill=(60, 35, 20, 110)); im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(10)))
+    d = ImageDraw.Draw(im); d.rounded_rectangle([20, 20, w + 20, h + 20], 36, fill=(255, 250, 242), outline=CARAMEL, width=4)
+    try: r = rcard(path, 150)
+    except Exception: r = Image.new("RGBA", (250, 250), (0, 0, 0, 0))
+    im.alpha_composite(r, (0, 20 + (h - r.height) // 2 + 6))
+    d.text((282, 20 + h / 2 - 40), num, font=fit(num, BLK, 92, 170), fill=RED, anchor="mm")
+    d.text((282, 20 + h / 2 + 52), label, font=fit(label, XB, 44, 170), fill=ESP, anchor="mm"); return im
+MRT = [(wt(135), tile("2x", "Shake", PI + "pp-f1-summer-berries.png")), (wt(138), tile("1x", "Meal", PI + "mealplan.png")),
+       (wt(140), tile("1x", "Snacking", PI + "snack.png")), (wt(142), tile("1x", "Buah", PI + "buah.png")),
+       (wt(144), tile("3L", "Air", PI + "air.png")), (wt(148), tile("30 min", "Bersenam", PI + "senam.png"))]
 K3 = pill("3 KOMBINASI", F(BLK, 48), CREAM, RED, padx=46)
 KC = [(wt(112), chip("Kalori individu", GREEN, w=640, icon="ok")), (wt(114), chip("Macros & micros", GREEN, w=640, icon="ok")), (wt(118), chip("Saiz hidangan", GREEN, w=640, icon="ok"))]
 FLX = stamp("FLEXIBLE DIETING", CARAMEL, 62)
@@ -208,14 +222,19 @@ for fi in range(int(TOTAL * FPS)):
     if P0 <= t < P1:
         a = fade(t, P0, P1); paste(img, PR1, CX, 760, a=a * ease((t - P0) / 0.35)); paste(img, PRC, W / 2, 960, sc=pop(t, wt(102), 0.45), a=a)
         paste(img, LOGO, CX, 470, sc=0.8 * pop(t, P0, 0.4), a=a)
-    if T0 <= t < TE:
-        a = fade(t, T0, TE); paste(img, LOGO, CX, 470, a=a, sc=0.8)
+    if T0 <= t < TM:
+        a = fade(t, T0, TM); paste(img, LOGO, CX, 470, a=a, sc=0.8)
         paste(img, TPF, CX, 660, a=a * ease((t - T0) / 0.3))
         if t >= wt(110): paste(img, K3, CX, 780, sc=pop(t, wt(110)), a=a)
         for j, (ct, c) in enumerate(KC):
             if t >= ct: paste(img, c, CX, 905 + j * 118, sc=pop(t, ct), a=a)
         if t >= wt(120): paste(img, FLX, CX, 1290, sc=pop(t, wt(120), 0.45), a=a)
         if t >= wt(122): paste(img, NASI, CX, 1440, sc=pop(t, wt(122)), a=a)
+    if TM <= t < TE:
+        a = fade(t, TM, TE); u = ease((t - TM) / 0.4)
+        paste(img, TPF, CX, 330, a=a * u); paste(img, MRH[0], CX, 425, a=a * u); paste(img, MRH[1], CX, 535, sc=0.9 + 0.1 * u, a=a * u)
+        for j, (ct, tl) in enumerate(MRT):
+            if t >= ct: paste(img, tl, CX + (-190 if j % 2 == 0 else 190), 790 + (j // 2) * 280, sc=pop(t, ct, 0.4), a=a)
     if t >= TE:
         paste(img, LOGO, CX, 560, sc=0.75 * pop(t, TE, 0.4)); paste(img, END, W / 2, 950, sc=pop(t, TE + 0.1, 0.5))
     enc.stdin.write(img.convert("RGB").tobytes())
