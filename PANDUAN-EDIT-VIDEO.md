@@ -167,6 +167,7 @@ Video siap disimpan dalam `video-siap/`. Gambar AI dalam `gaya-video/gambar-*/`.
 | Kad penutup bertindih overlay lama | Simpan `clean = fr` sebelum overlay, kaburkan frame bersih. |
 | Tanda baca terpisah dalam kapsyen | Gabung token tanda baca ke perkataan sebelumnya. |
 | Hook terkeluar skrin (Great Vibes besar) | Kecilkan saiz (contoh 120 → 96). |
+| Thumbnail WhatsApp/IG tak nampak tajuk (frame pertama kosong sebab tajuk fade-in) | **Tajuk penuh mesti kelihatan pada frame 0** (contoh "KENALI Herbal Aloe HERBALIFE" + produk) — jangan animasi masuk tajuk dari kosong; klien: "supaya masuk wasap dia blh nampak terus tajuk". |
 | Gambar akhir hilang terlalu cepat sebelum CTA | Beri 2s label untuk gambar terakhir sebelum kad CTA. |
 | Watermark bertindih label/grid | Alih grid ke atas, tukar warna watermark ikut latar. |
 | Label salah ("petang/malam" tak tepat, "Ritual") | Ikut istilah klien ("Ceremony"), jangan andai masa/tempat. |

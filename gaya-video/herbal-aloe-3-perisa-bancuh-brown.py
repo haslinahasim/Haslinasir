@@ -172,7 +172,8 @@ CTA = cta()
 # ---------- masa babak ----------
 T_P1, T_P2, T_P3, T_AV, T_CB, T_INFO, T_TIP, T_Q, T_CTA = WT[7] - 0.1, WT[9] - 0.1, WT[11] - 0.1, WT[13] - 0.1, WT[18] - 0.1, WT[46] - 0.1, WT[67] - 0.1, WT[81] - 0.1, WT[86] - 0.05
 T_FLAV = [T_P1, T_P2, T_P3]; T_END = [T_P2, T_P3, T_AV]
-H_TEA = stext("Herbal Aloe", fit("Herbal Aloe", GV, 200, 860), (88, 150, 80)); H_3 = stext("3 PERISA", F(BLK, 160), ESP); H_HB = stext("Herbalife", F(PF, 64), MOCHA)
+H_K = stext("KENALI", F(BLK, 150), ESP); H_TEA = stext("Herbal Aloe", fit("Herbal Aloe", GV, 210, 880), (78, 140, 70)); H_HB = stext("HERBALIFE", F(BLK, 112), CARAMEL)
+H_3 = pill("3 PERISA", F(BLK, 46), CREAM, (78, 140, 70), padx=44)
 NAME = [stext(f[0], fit(f[0], PF, 120, 820), ESP) for f in FL]; SUB = [stext(f[1], fit(f[1], PFI, 56, 820), f[4]) for f in FL]
 NUM = [HDR(f"PERISA {k + 1}", FL[k][4]) for k in range(3)]
 LBL = [pill(f[0], F(BLK, 34), CREAM, f[4], padx=26) for f in FL]
@@ -207,15 +208,15 @@ for n in range(int(TOTAL * FPS)):
     for (x, y, ph, sp, col) in LEAF:
         y2 = (y - t * 20 * sp) % 1500 + 220; x2 = x + 16 * math.sin(t * 0.7 + ph)
         d.ellipse([x2 - 13, y2 - 6, x2 + 13, y2 + 6], fill=col + (90,))
-    # HOOK
+    # HOOK — tajuk penuh dari frame pertama (thumbnail WhatsApp)
     if t < T_P1 + 0.35:
-        o = 1 - ease((t - T_P1) / 0.35)
-        paste(img, H_TEA, CX, 420 + 40 * (1 - ease(t / 0.5)), ease(t / 0.5) * o)
-        paste(img, H_3, CX, 610, o * ease((t - 0.3) / 0.4), back((t - 0.3) / 0.45))
-        paste(img, H_HB, CX, 735, o * ease((t - 0.5) / 0.4))
+        o = 1 - ease((t - T_P1) / 0.35); br = 1 + 0.015 * math.sin(t * 3)
+        paste(img, H_K, CX, 360, o, br)
+        paste(img, H_TEA, CX, 540, o)
+        paste(img, H_HB, CX, 715, o)
+        q = (t - WT[4] + 0.1) / 0.45; paste(img, H_3, CX, 845, o * ease(q), back(q))
         for k in range(3):
-            q = (t - WT[4] + 0.3 - k * 0.22) / 0.45
-            paste(img, PACK_S[k], CX + (k - 1) * 250, 1100 + 10 * math.sin(t * 2 + k), o * ease(q), back(q))
+            paste(img, PACK_S[k], CX + (k - 1) * 250, 1125 + 10 * math.sin(t * 2 + k), o, 0.95)
     # PERISA 1–3
     for k in range(3):
         st, en = T_FLAV[k], T_END[k]
