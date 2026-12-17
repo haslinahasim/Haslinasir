@@ -159,6 +159,16 @@ PRC = pcard()
 CMP = [rcard(PI + "im-033.jpg", 1)] if False else None
 # TPFM
 T0, TM, TE = wt(104), wt(127), wt(152)
+# ---------- suntikan Mounjaro (klien tambah) ----------
+TJ, TF = wt(152), wt(193)
+MJ = [pill("SUNTIKAN KURUS?", F(BLK, 44), CREAM, RED, padx=44), stext("Mounjaro", F(GV, 150), ESP, shadow=50)]
+INJ = rcard(PI + "inject.png", 280)
+MJC = [(wt(162), chip("Tak cukup protein = boleh kurang otot", RED, icon="!", f=F(XB, 38))),
+       (wt(169), chip("Nak ambil? Tak ada masalah", GREEN, icon="ok", f=F(XB, 38))),
+       (wt(176), chip("Tetap perlukan meal replacement", GREEN, icon="ok", f=F(XB, 38))),
+       (wt(182), chip("Bantu sokong pengambilan protein", GREEN, icon="ok", f=F(XB, 38)))]
+MJS = stamp("MASIH BOLEH JOIN PROGRAM!", RED, 50)
+MJN = pill("Ambil di bawah nasihat doktor", F(XB, 30), CREAM, ESP, padx=30)
 # ---------- konsep meal replacement ----------
 MRH = [stext("KONSEP", F(BLK, 64), ESP), stext("Meal Replacement", fit("Meal Replacement", GV, 130, 840), CARAMEL, shadow=50)]
 def tile(num, label, path):
@@ -235,7 +245,15 @@ for fi in range(int(TOTAL * FPS)):
         paste(img, TPF, CX, 330, a=a * u); paste(img, MRH[0], CX, 425, a=a * u); paste(img, MRH[1], CX, 535, sc=0.9 + 0.1 * u, a=a * u)
         for j, (ct, tl) in enumerate(MRT):
             if t >= ct: paste(img, tl, CX + (-190 if j % 2 == 0 else 190), 790 + (j // 2) * 280, sc=pop(t, ct, 0.4), a=a)
-    if t >= TE:
-        paste(img, LOGO, CX, 560, sc=0.75 * pop(t, TE, 0.4)); paste(img, END, W / 2, 950, sc=pop(t, TE + 0.1, 0.5))
+    if TJ <= t < TF:
+        a = fade(t, TJ, TF); u = ease((t - TJ) / 0.4)
+        paste(img, MJ[0], CX, 330, a=a * u); paste(img, MJ[1], CX, 445, sc=0.9 + 0.1 * u, a=a * u)
+        paste(img, INJ, CX, 690, sc=pop(t, TJ + 0.2, 0.45), a=a)
+        for j, (ct, c) in enumerate(MJC):
+            if t >= ct: paste(img, c, CX, 950 + j * 112, sc=pop(t, ct), a=a)
+        if t >= wt(186): paste(img, MJS, CX, 1415, sc=pop(t, wt(186), 0.45), a=a)
+        paste(img, MJN, CX, 1530, a=a * ease((t - TJ - 0.5) / 0.4))
+    if t >= TF:
+        paste(img, LOGO, CX, 560, sc=0.75 * pop(t, TF, 0.4)); paste(img, END, W / 2, 950, sc=pop(t, TF + 0.1, 0.5))
     enc.stdin.write(img.convert("RGB").tobytes())
 enc.stdin.close(); enc.wait(); print("done", OUT, TOTAL)
