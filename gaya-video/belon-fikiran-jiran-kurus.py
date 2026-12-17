@@ -90,7 +90,18 @@ def chip(txt, col):
 
 CLOUD = [cloud(s[2], s[3]) for s in SC]
 CLOUD = [c.resize((int(c.width * 0.74), int(c.height * 0.74)), Image.LANCZOS) for c in CLOUD]   # klien: kecilkan sikit
-CHIP = [chip(c[1], c[2]).resize((int(chip(c[1], c[2]).width * 0.9), int(chip(c[1], c[2]).height * 0.9)), Image.LANCZOS) for c in CHIPS]
+CHIP = [chip(c[1], c[2]).resize((int(chip(c[1], c[2]).width * 0.8), int(chip(c[1], c[2]).height * 0.8)), Image.LANCZOS) for c in CHIPS]
+def cta_small():
+    f1, f2 = F(BLK, 38), F(BLK, 38); t1, t2 = "Nak kurus dengan Herbalife?", "DM saya yea"
+    d = ImageDraw.Draw(Image.new("RGBA", (1, 1))); w1, w2 = d.textlength(t1, font=f1), d.textlength(t2, font=f2)
+    w = int(w1 + w2 + 110); h = 84; im = Image.new("RGBA", (w + 30, h + 30), (0, 0, 0, 0)); sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle([15, 22, w + 15, h + 22], 42, fill=(0, 0, 0, 140)); im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(8)))
+    dd = ImageDraw.Draw(im); dd.rounded_rectangle([15, 15, w + 15, h + 15], 42, fill=(30, 22, 22, 235))
+    dd.text((45, 15 + h / 2), t1, font=f1, fill=(255, 255, 255), anchor="lm")
+    x2 = 45 + w1 + 20; dd.rounded_rectangle([x2 - 4, 27, x2 + w2 + 34, h + 3], 30, fill=YEL); dd.text((x2 + 15, 15 + h / 2), t2, font=f2, fill=INK, anchor="lm")
+    return im
+CTA = cta_small(); CTA = CTA.resize((min(CTA.width, 880), int(CTA.height * min(CTA.width, 880) / CTA.width)), Image.LANCZOS)
+
 TICK = Image.new("RGBA", (80, 80), (0, 0, 0, 0)); ImageDraw.Draw(TICK).line([(10, 42), (32, 64), (72, 10)], fill=(30, 150, 70), width=12, joint="curve")
 
 def paste(base, im, cx, cy, a=1.0, sc=1.0, rot=0):
@@ -160,10 +171,12 @@ while True:
             le = t - ts
             if le < 0: continue
             y = max(fbt_s := (fbt - (fyy * (1 - 1 / z))) * z if z > 1.001 else fbt, 0)
-            base_y = 1235 + j * 120
+            base_y = 1185 + j * 98
             wig = 4 * math.sin(t * 14) if (j == 2 and t > 10.3) else (-3 + 3 * j)
             sc = back(le / 0.35) * (1.08 if (j == 2 and t > 10.3) else 1)
             paste(img, c, CX, base_y, min(1, ease(le / 0.12)) * oc, sc, rot=wig)
             if t > 10.5 + j * 0.25: paste(img, TICK, CX - c.width / 2 + 95, base_y - 6, oc, back((t - 10.5 - j * 0.25) / 0.3))
+    if t >= 2.0:                                                   # CTA kecil dari saat ke-2 hingga habis
+        q = (t - 2.0) / 0.4; paste(img, CTA, CX, 1465, min(1, ease(q * 1.5)), back(q) * (1 + 0.02 * math.sin(t * 5)))
     enc.stdin.write(img.convert("RGB").tobytes())
 enc.stdin.close(); enc.wait(); print("->", OUT, round(DUR, 1), "s")
