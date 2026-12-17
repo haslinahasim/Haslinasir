@@ -89,6 +89,7 @@ def chip(txt, col):
     dd.text((120, 20 + h / 2), txt, font=f, fill=INK, anchor="lm"); return im
 
 CLOUD = [cloud(s[2], s[3]) for s in SC]
+CLOUD = [c.resize((int(c.width * 0.74), int(c.height * 0.74)), Image.LANCZOS) for c in CLOUD]   # klien: kecilkan sikit
 CHIP = [chip(c[1], c[2]).resize((int(chip(c[1], c[2]).width * 0.9), int(chip(c[1], c[2]).height * 0.9)), Image.LANCZOS) for c in CHIPS]
 TICK = Image.new("RGBA", (80, 80), (0, 0, 0, 0)); ImageDraw.Draw(TICK).line([(10, 42), (32, 64), (72, 10)], fill=(30, 150, 70), width=12, joint="curve")
 
@@ -142,7 +143,7 @@ while True:
         cx = CX
         bot = cy + cl.height / 2 - 40
         # bulatan kecil fikiran dari kepala ke awan
-        for j, (rr, f) in enumerate([(14, 0.25), (22, 0.55), (30, 0.85)]):
+        for j, (rr, f) in enumerate([(11, 0.25), (17, 0.55), (23, 0.85)]):
             q = (le - j * 0.06) / 0.2 if i else 1
             if q <= 0: continue
             px = sx + 90 + (cx - sx - 90) * f * 0.5; py = stp + (bot - stp) * f
