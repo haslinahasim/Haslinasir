@@ -170,6 +170,8 @@ def cta():
 CTA = cta()
 
 # ---------- masa babak ----------
+# ayat "habiskan dalam 30 hari" dibuang (klien) — peta indeks lama → baharu
+WT = {i: words[i if i <= 60 else i - 6]["s"] for i in list(range(61)) + list(range(67, 93))}
 T_P1, T_P2, T_P3, T_AV, T_CB, T_INFO, T_TIP, T_Q, T_CTA = WT[7] - 0.1, WT[9] - 0.1, WT[11] - 0.1, WT[13] - 0.1, WT[18] - 0.1, WT[46] - 0.1, WT[67] - 0.1, WT[81] - 0.1, WT[86] - 0.05
 T_FLAV = [T_P1, T_P2, T_P3]; T_END = [T_P2, T_P3, T_AV]
 H_K = stext("KENALI", F(BLK, 150), ESP); H_TEA = stext("Herbal Aloe", fit("Herbal Aloe", GV, 210, 880), (78, 140, 70)); H_HB = stext("HERBALIFE", F(BLK, 112), CARAMEL)
@@ -181,7 +183,7 @@ AV_T = stext("Semua diperbuat", F(PF, 80), ESP); AV_T2 = stext("daripada aloe ve
 HALAL = chip("Halal (IFANCA)", GREEN, icon="ok", f=F(XB, 40))
 T_CB_T = stext("Cara Bancuh", F(PF, 96), ESP); T_CB_S = stext("senang je!", F(GV, 100), CARAMEL)
 INFO = [chip("Sebelum atau selepas makan", CARAMEL, w=860, icon="1", f=F(XB, 40)), chip("2 kali sehari (dewasa)", CARAMEL, w=860, icon="2", f=F(XB, 40)),
-        chip("Lepas buka, simpan dalam peti sejuk", BLUE, w=860, icon="3", f=F(XB, 38)), chip("Habiskan dalam 30 hari", BLUE, w=860, icon="4", f=F(XB, 40))]
+        chip("Lepas buka, simpan dalam peti sejuk", BLUE, w=860, icon="3", f=F(XB, 38))]
 PLUS = stext("+", F(BLK, 130), CARAMEL)
 TIP_T = stext("boleh mix dengan Tea Mix!", fit("boleh mix dengan Tea Mix!", PFI, 66, 860), ESP); TIP_S = stext("lagi sedap, lagi segar!", fit("lagi sedap, lagi segar!", GV, 110, 860), CARAMEL)
 Q_T = stext("Anda suka perisa", F(PF, 80), ESP); Q_T2 = stext("yang mana?", F(GV, 120), CARAMEL); Q_C = pill("Komen 1, 2 atau 3!", F(BLK, 44), CREAM, ESP, padx=40)
@@ -258,8 +260,8 @@ for n in range(int(TOTAL * FPS)):
         a = sc_alpha(t, T_INFO, T_TIP); dy = -50 * ease((t - T_TIP) / 0.3)
         paste(img, HDR("IKUT LABEL", MOCHA), CX, 330 + dy, a, back((t - T_INFO) / 0.45))
         row3(img, CUP_S, 560, t - T_INFO, a, dy, gap=280)
-        for k, ti in enumerate([WT[48], WT[52], WT[57], WT[62]]):
-            q = (t - ti) / 0.45; paste(img, INFO[k], CX, 790 + 150 * k + dy + 50 * (1 - ease(q)), a * ease(q))
+        for k, ti in enumerate([WT[48], WT[52], WT[57]]):
+            q = (t - ti) / 0.45; paste(img, INFO[k], CX, 820 + 160 * k + dy + 50 * (1 - ease(q)), a * ease(q))
     # TIPS mix Tea Mix
     if T_TIP <= t < T_Q + 0.3:
         a = sc_alpha(t, T_TIP, T_Q); dy = -50 * ease((t - T_Q) / 0.3)
