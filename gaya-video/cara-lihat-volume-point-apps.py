@@ -102,8 +102,8 @@ for i in range(NS):
 
 # ---------- masa ikut suara AI CH (narasi.mp3 + words.json) ----------
 VO = 0.3; WD = json.load(open("words.json")); wt = lambda i: WD[i]["s"] + VO
-A, B, C, P, D, E, U, TP, M = wt(16), wt(29), wt(34), wt(43), wt(51), wt(58), wt(66), wt(79), wt(97)
-END_T = WD[-1]["e"] + VO + 1.2
+A, B, C, P, D, E, U, M, Q = wt(16), wt(29), wt(34), wt(43), wt(51), wt(58), wt(66), wt(79), wt(87)
+END_T = WD[-1]["e"] + VO + 1.6
 # peta masa output -> masa sumber (o0, o1, s0, s1)
 SEG = [(0, A, 0.3, 0.3), (A, A + 2.4, 1.85, 1.85), (A + 2.4, A + 3.4, 1.85, 2.7), (A + 3.4, B, 2.7, 2.7),
        (B, C - 0.6, 4.5, 4.5), (C - 0.6, C + 0.6, 5.3, 6.8),
@@ -196,15 +196,20 @@ def note(lines, col=ESP):
 N3 = note(["Personally Purchased Volume", "= VP pembelian anda sendiri"], GREEN)
 N3B = note(["Downline Volume", "= VP dari downline anda"], CARAMEL)
 N4 = note(["Unaudited Volume", "= volume dibeli oleh anda", "& downline (bulan semasa)"], BLUE)
-N4B = note(["Nota: volume bulan semasa belum", "diaudit & boleh berubah sehingga", "±hari ke-7 bulan berikutnya"], RED)
 def endcard():
-    im = Image.new("RGBA", (W, 520), (0, 0, 0, 0)); sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
-    ImageDraw.Draw(sh).rounded_rectangle([110, 40, W - 170, 490], 48, fill=(30, 18, 12, 140)); im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(16)))
-    d = ImageDraw.Draw(im); d.rounded_rectangle([110, 20, W - 170, 470], 48, fill=ESP); d.rounded_rectangle([128, 38, W - 188, 452], 36, outline=GOLD + (150,), width=2)
-    d.text((CX, 120), "Mudah je kan?", font=F(GV, 116), fill=GOLD, anchor="mm")
-    paste(im, pill("SIMPAN & SHARE video ni!", F(BLK, 44), ESP, CREAM, padx=40), CX, 265)
-    d.text((CX, 385), "Ada soalan? DM saya yea", font=F(XB, 48), fill=CREAM, anchor="mm"); return im
+    im = Image.new("RGBA", (W, 420), (0, 0, 0, 0)); sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle([110, 40, W - 170, 390], 48, fill=(30, 18, 12, 140)); im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(16)))
+    d = ImageDraw.Draw(im); d.rounded_rectangle([110, 20, W - 170, 370], 48, fill=ESP); d.rounded_rectangle([128, 38, W - 188, 352], 36, outline=GOLD + (150,), width=2)
+    d.text((CX, 130), "Mudah je kan?", font=F(GV, 116), fill=GOLD, anchor="mm")
+    paste(im, pill("SIMPAN & SHARE video ni!", F(BLK, 44), ESP, CREAM, padx=40), CX, 275); return im
 END = endcard()
+def askcard():
+    im = Image.new("RGBA", (W, 300), (0, 0, 0, 0)); sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle([130, 36, W - 190, 270], 40, fill=(30, 18, 12, 120)); im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14)))
+    d = ImageDraw.Draw(im); d.rounded_rectangle([130, 20, W - 190, 254], 40, fill=(255, 250, 242), outline=CARAMEL, width=5)
+    t1 = "Nak lagi jelas nak cari di mana?"; d.text((CX, 85), t1, font=fit(t1, XB, 46, 680), fill=ESP, anchor="mm")
+    paste(im, pill("TANYA COACH ANDA!", F(BLK, 48), CREAM, ESP, padx=44), CX, 180); return im
+ASK = askcard()
 STAMP4 = stamp("4 LANGKAH JE!", RED, 62)
 
 def pop(t, t0, d=0.35): return back((t - t0) / d) if t >= t0 else 0
@@ -212,7 +217,7 @@ def pop(t, t0, d=0.35): return back((t - t0) / d) if t >= t0 else 0
 # ---------- render ----------
 music = "music_soft.wav"
 enc = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-    "-i", music, "-i", "narasi.mp3", "-filter_complex",
+    "-i", music, "-i", "narasi.wav", "-filter_complex",
     f"[2:a]adelay={int(VO*1000)}:all=1,highpass=f=110,lowpass=f=11000,afftdn=nr=14:nf=-32:tn=1,deesser=i=0.4,acompressor=threshold=-20dB:ratio=3,loudnorm=I=-15:TP=-1.5,apad,asplit[v][sc];"
     f"[1:a]volume=1.6,atrim=0:{TOTAL},afade=t=in:d=0.5[m];[m][sc]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[md];"
     f"[v][md]amix=inputs=2:duration=first:normalize=0,atrim=0:{TOTAL},afade=t=out:st={TOTAL-1.5}:d=1.5,alimiter=limit=0.95[a]", "-map", "0:v", "-map", "[a]",
@@ -244,10 +249,10 @@ for fi in range(int(TOTAL * FPS)):
         a = 1 - ease((t - M + 0.3) / 0.3); paste(img, LENS, CX - 300, 560, a=a * ease((t - Z4T - 0.2) / 0.3))
         paste(img, Z4A, CX, 720, sc=pop(t, Z4T, 0.45), a=a)
         if t > U - 0.4: paste(img, Z4B, CX, 960, sc=pop(t, U - 0.4, 0.45), a=a)
-        if t > U + 0.3: paste(img, N4, CX, 1260, sc=pop(t, U + 0.3), a=a * (1 - ease((t - TP + 0.15) / 0.25)))
-        if t > TP: paste(img, N4B, CX, 1260, sc=pop(t, TP), a=a)
+        if t > U + 0.3: paste(img, N4, CX, 1260, sc=pop(t, U + 0.3), a=a)
     # penutup
     if t >= M + 0.1:
-        paste(img, END, W / 2, 1000, sc=pop(t, M + 0.1, 0.5))
+        paste(img, END, W / 2, 960, sc=pop(t, M + 0.1, 0.5))
+        if t >= Q - 0.1: paste(img, ASK, W / 2, 1320, sc=pop(t, Q - 0.1, 0.45))
     enc.stdin.write(img.convert("RGB").tobytes())
 enc.stdin.close(); enc.wait(); print("done", OUT, TOTAL)
