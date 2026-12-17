@@ -75,11 +75,10 @@ SNEK_PETANG = [
   ['2 keping roti wholemeal', '1 sb peanut butter (no added sugar & salt)', '½ biji pisang – hiris', 'Tabur sedikit kayu manis (pilihan)']),
  ('popia-basah', 'Popia Basah Sihat', 260,
   ['2 keping kulit popia', 'Isi: sengkuang & lobak merah – tumis sedikit OO', '1 biji telur dadar – hiris + daun salad', 'Sapu sedikit sos cili, gulung']),
- ('sw-telur', 'Roti Wholemeal Telur', 250,
-  ['2 keping roti wholemeal', '1 biji telur rebus – lenyek', '1 sk yogurt asli + lada hitam', 'Daun salad & hirisan timun']),
- ('sw-tuna', 'Roti Wholemeal Tuna', 270,
-  ['2 keping roti wholemeal', '60g tuna dalam air (in water) – toskan', '1 sb yogurt asli + bawang besar cincang', 'Daun salad & hirisan timun']),
-]
+ ('yogurt-fruit', 'Yogurt Fruit Bowl', 230,
+  ['150g yogurt asli (plain)', '1 cawan buah potong – betik, pisang, tembikai', '1 sb rolled oat / kacang panggang', 'Renjis sedikit madu (pilihan)']),
+ ('wrap-tuna', 'Wrap Tuna Wholemeal', 260,
+  ['1 keping wholemeal wrap', '60g tuna dalam air (in water) – toskan', '1 sb yogurt asli + bawang besar cincang', 'Daun salad, timun & tomato – gulung']),]
 
 
 PES = [
@@ -147,18 +146,18 @@ SPEC = [
 
 GROC = [
  ('BAHAN KERING', 'beras', [
-   ('Karbohidrat', ['Beras basmathi', 'Sohoon', 'Roti wholemeal & roti burger wholemeal', 'Kulit popia', 'Rolled oat']),
+   ('Karbohidrat', ['Beras basmathi', 'Sohoon', 'Roti wholemeal, roti burger & wholemeal wrap', 'Kulit popia', 'Rolled oat']),
    ('Perasa & lain-lain', ['Olive oil', 'Garam pink, lada hitam & lada sulah', 'Serbuk kunyit & paprika', 'Kicap rendah garam',
                            'Sos tiram, sos ikan & sos cili', 'Ikan bilis', 'Kacang tanah panggang', 'Peanut butter (no added sugar)', 'Tuna dalam air (in water)'])]),
  ('SAYUR & BUAH', 'groceries', [
    ('Sayuran', ['Bawang besar, merah, putih & holland', 'Halia, serai & daun pandan', 'Cili padi & cili merah', 'Daun bawang & daun ketumbar',
                 'Timun & tomato', 'Kangkung', 'Sawi / pak choy', 'Kobis & lobak merah', 'Taugeh & sengkuang', 'Daun salad',
                 'Limau nipis & limau kasturi']),
-   ('Buah', ['Betik', 'Pisang', 'Limau mandarin', 'Nanas', 'Epal merah'])]),
+   ('Buah', ['Betik', 'Pisang', 'Limau mandarin', 'Nanas', 'Epal merah', 'Tembikai'])]),
  ('PROTEIN & TENUSU', 's-telur', [
-   ('Protein', ['Dada ayam – ±1kg', 'Ayam kisar (dada) – 450g', 'Isi ikan siakap / tilapia – 3 keping', 'Udang – 450g', 'Telur – ±22 biji',
+   ('Protein', ['Dada ayam – ±1kg', 'Ayam kisar (dada) – 450g', 'Isi ikan siakap / tilapia – 3 keping', 'Udang – 450g', 'Telur – ±19 biji',
                 'Tauhu keras – 6 keping']),
-   ('Tenusu', ['Yogurt asli (plain) – ±500g', 'Cheese slice', 'Vsoy multigrain'])]),
+   ('Tenusu', ['Yogurt asli (plain) – ±1kg', 'Cheese slice', 'Vsoy multigrain'])]),
 ]
 
 PACK = [('pc-4462', 'F1 Shake'), ('pc-0242', 'F3 Protein'), ('pc-2864', 'Fibre'), ('pc-0006', 'Aloe Concentrate'),
