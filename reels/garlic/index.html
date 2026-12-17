@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>Product of the Day — Garlic Plus</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#FAF5EC;--cream2:#F1E7D6;--brown:#5B3A29;--brown2:#8B5E3C;--sand:#C9A27E;--ink:#3A2A20;}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#ddd;font-family:'Poppins',sans-serif;color:var(--ink)}
+  .slide{width:1080px;height:1920px;position:relative;overflow:hidden;background:var(--cream);
+    padding:150px 100px 200px;display:flex;flex-direction:column;margin:0 auto 40px}
+  .slide::before{content:"";position:absolute;width:900px;height:900px;border-radius:50%;
+    background:var(--cream2);top:-300px;right:-350px;z-index:0}
+  .slide>*{position:relative;z-index:1}
+  .tag{display:inline-block;align-self:flex-start;background:var(--brown);color:var(--cream);
+    font-weight:600;letter-spacing:6px;font-size:30px;padding:16px 34px;border-radius:60px}
+  h1{font-family:'Playfair Display',serif;color:var(--brown);font-size:120px;line-height:1.05;margin-top:50px}
+  h2{font-family:'Playfair Display',serif;color:var(--brown);font-size:84px;line-height:1.12;margin-top:40px}
+  em{font-style:italic;color:var(--brown2)}
+  p.lead{font-size:42px;line-height:1.5;margin-top:40px;color:var(--ink)}
+  .num{font-family:'Playfair Display',serif;color:var(--sand);font-size:46px;font-weight:700}
+  .list{margin-top:60px;display:flex;flex-direction:column;gap:34px}
+  .item{background:#fff;border-radius:36px;padding:38px 44px;box-shadow:0 10px 30px rgba(91,58,41,.08);
+    border-left:12px solid var(--sand)}
+  .item b{display:block;font-size:42px;color:var(--brown);font-weight:600;margin-bottom:8px}
+  .item span{font-size:34px;line-height:1.45}
+  .item b .num{font-size:44px;margin-right:12px;color:var(--sand)}
+  .compact .list{gap:24px;margin-top:44px}.compact .item{padding:30px 40px}.compact h2{font-size:74px}
+  .bottle{display:flex;justify-content:center;margin-top:auto}
+  .bottle img{height:760px}
+  .handle{position:absolute;bottom:80px;left:0;right:0;text-align:center;font-size:32px;
+    color:var(--brown2);font-weight:500;letter-spacing:1px}
+  .note{font-size:26px;line-height:1.5;color:var(--brown2);margin-top:auto}
+  .pill{display:inline-block;background:var(--cream2);color:var(--brown);border-radius:40px;
+    padding:12px 28px;font-size:30px;font-weight:500;margin:10px 10px 0 0}
+  .big{font-family:'Playfair Display',serif;font-size:150px;color:var(--brown);line-height:1}
+  .cta{background:var(--brown);color:var(--cream);border-radius:44px;padding:56px 60px;margin-top:60px}
+  .cta h3{font-family:'Playfair Display',serif;font-size:66px;line-height:1.2}
+  .cta p{font-size:38px;line-height:1.5;margin-top:24px}
+  .cta .kw{display:inline-block;background:var(--sand);color:var(--brown);font-weight:700;
+    padding:6px 26px;border-radius:20px;letter-spacing:3px}
+  .ing{display:flex;align-items:center;gap:34px;background:#fff;border-radius:36px;padding:38px 44px;box-shadow:0 10px 30px rgba(91,58,41,.08);margin-top:34px}
+  .ing .dose{font-family:'Playfair Display',serif;color:var(--brown);font-size:84px;line-height:1;flex:none;min-width:250px}
+  .ing .dose small{display:block;font-family:'Poppins';font-size:28px;color:var(--brown2);font-weight:500;margin-top:8px}
+  .ing b{display:block;font-size:42px;color:var(--brown);font-weight:600}
+  .ing span{font-size:32px;line-height:1.4}
+  .hero{display:flex;align-items:center;gap:40px;margin-top:40px}
+  .hero .big{font-size:170px}
+  .hero p{font-size:36px;line-height:1.4;color:var(--brown2)}
+</style>
+</head>
+<body>
+
+<!-- 1. Hook -->
+<section class="slide">
+  <div class="tag">PRODUCT OF THE DAY</div>
+  <h1>Garlic Plus</h1>
+  <p class="lead">Nak dapat khasiat <b>bawang putih</b> setiap hari, tapi <b>tanpa bau mulut</b>? Kenali tablet kecil ini 🧄</p>
+  <div class="bottle"><img src="garlic-bottle.png" alt="Garlic Plus"></div>
+</section>
+
+<!-- 2. Apa itu -->
+<section class="slide">
+  <div class="tag">APA ITU GARLIC PLUS?</div>
+  <h2>Ekstrak <em>bawang putih</em> + vitamin C dalam satu tablet</h2>
+  <div class="list">
+    <div class="item"><b>30 tablet sebotol</b><span>1 tablet sehari, cukup untuk 30 hari.</span></div>
+    <div class="item"><b>Tanpa bau bawang putih</b><span>Cara mudah dapat khasiat bawang putih tanpa bau mulut.</span></div>
+    <div class="item"><b>Halal IFANCA</b><span>Disahkan halal oleh Islamic Food and Nutrition Council of America.</span></div>
+    <div class="item"><b>Berdaftar KKM</b><span>MAL15105012NC · KKLIU 0332/2026</span></div>
+  </div>
+</section>
+
+<!-- 3. Kandungan -->
+<section class="slide">
+  <div class="tag">KANDUNGAN AKTIF</div>
+  <h2>2 bahan utama dalam <em>setiap tablet</em></h2>
+  <div class="ing"><div class="dose">600<small>mg</small></div><div><b>Ekstrak Bawang Putih</b><span>(Allium sativum) — bantu sokong badan sihat &amp; kesihatan am.</span></div></div>
+  <div class="ing"><div class="dose">70<small>mg</small></div><div><b>Vitamin C</b><span>(asid askorbik) — 117% keperluan harian*, beri perlindungan antioksidan.</span></div></div>
+  <div class="bottle" style="margin-top:50px"><img src="garlic-bottle.png" alt="Garlic Plus" style="height:520px"></div>
+  <p class="note" style="margin-top:30px">*Nilai Harian berdasarkan diet 2,000 kalori (Garis Panduan FDA A.S.), seperti pada label.</p>
+</section>
+
+<!-- 4. Bawang putih -->
+<section class="slide compact">
+  <div class="tag">01 · EKSTRAK BAWANG PUTIH</div>
+  <div class="hero"><div class="big">600</div><p>mg ekstrak<br><i>Allium sativum</i><br>setiap tablet</p></div>
+  <h2 style="margin-top:20px">Kenapa <em>bawang putih</em>?</h2>
+  <div class="list">
+    <div class="item"><b>🛡️ Sokong badan sihat</b><span>Bantu sokong badan sihat dan kekalkan kesihatan am.</span></div>
+    <div class="item"><b>🧄 Sebatian sulfur semula jadi</b><span>Bawang putih secara semula jadi mengandungi sebatian sulfur seperti allicin.</span></div>
+    <div class="item"><b>😮‍💨 Tanpa bau mulut</b><span>Dapat khasiat bawang putih tanpa perlu makan bawang mentah.</span></div>
+  </div>
+</section>
+
+<!-- 4b. Bawang putih & jantung -->
+<section class="slide compact">
+  <div class="tag">BAWANG PUTIH &amp; JANTUNG ❤️</div>
+  <h2 style="margin-top:40px">Apa kata <em>kajian</em> tentang bawang putih &amp; jantung?</h2>
+  <div class="list">
+    <div class="item"><b>🩺 Tekanan darah</b><span>Kajian mendapati pengambilan bawang putih boleh bantu turunkan sedikit tekanan darah, terutama pada yang tekanan darahnya tinggi.</span></div>
+    <div class="item"><b>🧈 Kolesterol</b><span>Bawang putih juga dikaji dapat bantu turunkan sedikit kolesterol pada sesetengah orang.</span></div>
+    <div class="item"><b>🥗 Bersama gaya hidup sihat</b><span>Jantung sihat datang dari pemakanan seimbang, aktif bergerak, tidur cukup &amp; tidak merokok.</span></div>
+  </div>
+  <div style="margin-top:auto;border:3px solid #C8161D;border-radius:22px;padding:22px 28px;background:#FFF4F1;color:#8E1016;font-size:28px;line-height:1.45">
+    <b style="display:block;font-size:30px;letter-spacing:1px">⚠️ UNTUK KEGUNAAN INTERNAL SAHAJA</b>
+    Bukan untuk dikongsi di media sosial. Info umum tentang bawang putih, bukan dakwaan produk. Garlic Plus bukan untuk mendiagnosis, merawat atau mencegah penyakit jantung.
+  </div>
+</section>
+
+<!-- 5. Vitamin C -->
+<section class="slide compact">
+  <div class="tag">02 · VITAMIN C</div>
+  <div class="hero"><div class="big">70</div><p>mg vitamin C<br>= 117% keperluan<br>harian*</p></div>
+  <h2 style="margin-top:20px">Kenapa <em>vitamin C</em>?</h2>
+  <div class="list">
+    <div class="item"><b>✨ Antioksidan</b><span>Beri perlindungan antioksidan untuk sel badan.</span></div>
+    <div class="item"><b>🩸 Bantu serap zat besi</b><span>Vitamin C bantu penyerapan zat besi daripada makanan.</span></div>
+    <div class="item"><b>🔄 Perlu setiap hari</b><span>Badan tak simpan vitamin C dalam jumlah besar, jadi perlu dapat setiap hari.</span></div>
+  </div>
+</section>
+
+<!-- 6. Cara ambil -->
+<section class="slide">
+  <div class="tag">CARA AMBIL</div>
+  <div class="big" style="margin-top:60px">1 × 1</div>
+  <h2 style="margin-top:20px">1 tablet, <em>sekali sehari</em> bersama makanan</h2>
+  <p class="lead">Dos untuk orang dewasa. Satu botol (30 tablet) cukup untuk <b>30 hari</b>.</p>
+  <div class="item" style="margin-top:60px"><b>💡 Tip</b><span>Ambil waktu makan yang sama setiap hari supaya tak terlupa. Simpan di tempat kering &amp; sejuk, bawah 30°C.</span></div>
+  <p class="note">Produk ini bukan untuk mendiagnosis, merawat, menyembuhkan atau mencegah sebarang penyakit.</p>
+</section>
+
+<!-- 7. CTA -->
+<section class="slide">
+  <div class="tag">PRODUCT OF THE DAY</div>
+  <h2>Khasiat bawang putih, <em>tanpa bau</em> 🧄</h2>
+  <div class="bottle" style="margin-top:40px"><img src="garlic-bottle.png" alt="Garlic Plus" style="height:560px"></div>
+  <div class="cta">
+    <h3>📌 Save &amp; share info ini</h3>
+    <p>Ada soalan tentang Garlic Plus? Tanya terus dalam group, coach sedia bantu 💬</p>
+  </div>
+</section>
+
+</body>
+</html>

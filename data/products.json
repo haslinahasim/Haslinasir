@@ -1,0 +1,3951 @@
+{
+ "meta": {
+  "source": "https://www.herbalife.com/en-my",
+  "scrapedAt": "2026-10-11T13:17:47+0800",
+  "count": 74,
+  "imageCount": 168
+ },
+ "products": [
+  {
+   "sku": "1492",
+   "name": "Basic Program - Normal to Dry Skin",
+   "productId": "1707438541",
+   "productKey": "basic-program---normal-to-dry-skin",
+   "category": "skin-care",
+   "flavor": "",
+   "size": "1 set",
+   "shortDescription": "A selection of skin care products designed to give you the support you need to achieve your goals.",
+   "features": [],
+   "compliance": [],
+   "ingredients": "",
+   "allergens": "",
+   "instructions": "",
+   "disclaimer": "",
+   "salesRank": 89,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-1492-my.png",
+     "kind": "pack",
+     "local": "images/pc-1492-my.png",
+     "thumb": "thumbs/pc-1492-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-face-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-face-pdp.jpg",
+     "thumb": "thumbs/li-woman-face-pdp.jpg",
+     "width": 1920,
+     "height": 1280
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/basic-program-normal-to-dry-skin-1492",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/basic-program-normal-to-dry-skin-1492"
+   ]
+  },
+  {
+   "sku": "1496",
+   "name": "Basic Program - Normal to Oil Skin",
+   "productId": "1707438543",
+   "productKey": "basic-program---normal-to-oily-skin",
+   "category": "skin-care",
+   "flavor": "",
+   "size": "1 set",
+   "shortDescription": "A selection of skin care products designed to give you the support you need to achieve your goals.",
+   "features": [],
+   "compliance": [],
+   "ingredients": "",
+   "allergens": "",
+   "instructions": "",
+   "disclaimer": "",
+   "salesRank": 90,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-1496-my.png",
+     "kind": "pack",
+     "local": "images/pc-1496-my.png",
+     "thumb": "thumbs/pc-1496-my.png",
+     "width": 1280,
+     "height": 658
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-face-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-face-pdp.jpg",
+     "thumb": "thumbs/li-woman-face-pdp.jpg",
+     "width": 1920,
+     "height": 1280
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/basic-program-normal-to-oily-skin-1496",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/basic-program-normal-to-oily-skin-1496"
+   ]
+  },
+  {
+   "sku": "0020",
+   "name": "Calcium Plus",
+   "productId": "1707435159",
+   "productKey": "xtra-cal",
+   "category": "bone-joint-health",
+   "flavor": "",
+   "size": "90 Tablets",
+   "shortDescription": "Helps maintain healthy bones and teeth.",
+   "features": [
+    "Helps to maintain healthy bones and teeth.",
+    "Provides Vitamin D to support calcium utilization.",
+    "Magnesium, zinc and copper help in maintaining good health."
+   ],
+   "compliance": [
+    "This product is certified Halal by Islamic Food and Nutrition Council of America (IFANCA).",
+    "This product is not intended to diagnose, treat, cure or prevent any disease.",
+    "DILULUSKAN",
+    "KKLIU: 0267/2026"
+   ],
+   "ingredients": "Active Ingredients: Calcium Carbonate, Magnesium Oxide, Calcium Citrate, Zinc Sulfate, Copper Gluconate and Vitamin D.",
+   "allergens": "",
+   "instructions": "(Adult Dose) Take 1 tablet three times a day with meals.",
+   "disclaimer": "",
+   "salesRank": 27,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-0020-my.png",
+     "kind": "pack",
+     "local": "images/pc-0020-my.png",
+     "thumb": "thumbs/pc-0020-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/fi-woman-stretching-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/fi-woman-stretching-pdp.jpg",
+     "thumb": "thumbs/fi-woman-stretching-pdp.jpg",
+     "width": 1920,
+     "height": 1280
+    },
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/nutritional-facts/pn-0020-my.jpg",
+     "kind": "nutrition-facts",
+     "local": "images/pn-0020-my.jpg",
+     "thumb": "thumbs/pn-0020-my.jpg",
+     "width": 700,
+     "height": 425
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/xtra-cal-0020",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/xtra-cal-0020"
+   ]
+  },
+  {
+   "sku": "0104",
+   "name": "Celactivo",
+   "productId": "1707435162",
+   "productKey": "cell-activator",
+   "category": "vitamins-supplements",
+   "flavor": "",
+   "size": "90 Vegetable Capsules",
+   "shortDescription": "Provides antioxidants support.",
+   "features": [
+    "Offers the benefits of alpha lipoic acid",
+    "Contains aloe vera that helps to support general health.",
+    "Added with B vitamins for energy metabolism to support healthy active lifestyles.",
+    "It is in vegetable capsule."
+   ],
+   "compliance": [
+    "This product is certified Halal by Islamic Food and Nutrition Council of America (IFANCA).",
+    "This product is not intended to diagnose, treat, cure or prevent any disease.",
+    "DILULUSKAN",
+    "KKLIU: 0331/2026"
+   ],
+   "ingredients": "Active Ingredients: Alpha Lipoic Acid, Aloe Vera Concentrate Powder, Pyridoxine Hydrochloride, Riboflavin and Thiamine Mononitrate.",
+   "allergens": "",
+   "instructions": "(Adult Dose) Take 1 capsule three times daily after meals.\nPRECAUTION: Please consult your doctor/pharmacist before using this product if you are on other medicines. There may be a potential for interactions or side effects.",
+   "disclaimer": "",
+   "salesRank": 22,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-0104-my.png",
+     "kind": "pack",
+     "local": "images/pc-0104-my.png",
+     "thumb": "thumbs/pc-0104-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-man-biking-park-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-man-biking-park-pdp.jpg",
+     "thumb": "thumbs/li-man-biking-park-pdp.jpg",
+     "width": 6000,
+     "height": 4000
+    },
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/nutritional-facts/pn-0104-my.jpg",
+     "kind": "nutrition-facts",
+     "local": "images/pn-0104-my.jpg",
+     "thumb": "thumbs/pn-0104-my.jpg",
+     "width": 700,
+     "height": 377
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/cell-activator-0104",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/cell-activator-0104"
+   ]
+  },
+  {
+   "sku": "0056",
+   "name": "Collagen Plus Powder",
+   "productId": "1707435165",
+   "productKey": "beauty-drink",
+   "category": "skin-health",
+   "flavor": "Orange",
+   "size": "300 g",
+   "shortDescription": "Replenish your body with collagen nutrients.",
+   "features": [
+    "It contains fish hydrolyzed collagen.",
+    "Vitamin C supports the development of collagen and provides antioxidant protection.",
+    "Vitamins B2, B3, B6, Biotin, Zinc, Copper and CoQ10 which is essential for the maintenance of a healthy body."
+   ],
+   "compliance": [
+    "This product is certified Halal by The Indonesian Council of Ulama (MUI).",
+    "This product is not intended to diagnose, treat, cure or prevent any disease.",
+    "DILULUSKAN",
+    "KKLIU: 0235/2026"
+   ],
+   "ingredients": "Active Ingredients: Collagen Hydrolysate Powder, Ubidecarenone, Calcium Ascorbate, Zinc Gluconate, Niacinamide, Biotin, Copper Gluconate, Pyridoxine Hydrochloride and Riboflavin.",
+   "allergens": "CONTAINS FISH INGREDIENT.",
+   "instructions": "(Adult Dose) Mix two spoons (total 10 g) of Herbalife® Collagen Plus Powder with 120 to 240 ml of water or juice once daily. Drink as suggested on an empty stomach.",
+   "disclaimer": "",
+   "salesRank": 16,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-0056-my.png",
+     "kind": "pack",
+     "local": "images/pc-0056-my.png",
+     "thumb": "thumbs/pc-0056-my.png",
+     "width": 1280,
+     "height": 658
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/prepared-product/global/pp-bd-orange.png",
+     "kind": "prepared",
+     "local": "images/pp-bd-orange.png",
+     "thumb": "thumbs/pp-bd-orange.png",
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-drinking-beauty-powder-drink-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-drinking-beauty-powder-drink-pdp.jpg",
+     "thumb": "thumbs/li-woman-drinking-beauty-powder-drink-pdp.jpg",
+     "width": 1162,
+     "height": 1125
+    },
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/nutritional-facts/pn-0056-my.jpg",
+     "kind": "nutrition-facts",
+     "local": "images/pn-0056-my.jpg",
+     "thumb": "thumbs/pn-0056-my.jpg",
+     "width": 700,
+     "height": 542
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/beauty-drink-0056",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/beauty-drink-0056"
+   ]
+  },
+  {
+   "sku": "0769",
+   "name": "Daily Glow Moisturizer",
+   "productId": "1707435179",
+   "productKey": "herbalife-skin-moisturizer",
+   "category": "skin-care",
+   "flavor": "",
+   "size": "30 ml",
+   "shortDescription": "Get naturally radiant and smooth skin.",
+   "features": [
+    "Clinically shown to double skin’s moisture for eight hours.‡",
+    "This product is ideal for any occasion where you want your skin to look fresh and feel silky soft or when you just want some lightweight moisture.",
+    "Perfect for men and women.",
+    "No added parabens.",
+    "Dermatologist tested.",
+    "‡Tested on subjects, measuring skin moisture levels at eight-hour intervals. Skin of 100% of subjects showed double the moisture levels over baseline after eight hours."
+   ],
+   "compliance": [],
+   "ingredients": "Water (Aqua), Caprylic/ Capric Triglyceride, Glycerin, Polysorbate 20, Helianthus annuus (Sunflower) Seed Oil, Stearic Acid, Cetyl Esters, Sorbitol, Methyl Gluceth-20, Niacinamide, Aloe barbadensis Leaf Juice, Ascorbyl Glucoside, Tocopheryl Acetate, Chamomilla recutita (Matricaria) Flower Extract, Spilanthes acmella Flower Extract, Rosmarinus officinalis (Rosemary) Leaf Extract, Juglans regia (Walnut) Seed Extract, Zea mays (Corn) Oil, Macadamia integrifolia Seed Oil, Olea europaea (Olive) Fruit Oil, Sesamum indicum (Sesame) Seed Oil, Dimethicone, Sodium Hyaluronate, Allantoin, Carbomer, Tetrasodium EDTA, Triethanolamine, Sodium Citrate, Citric Acid, Fragrance (Parfum), Ethylhexylglycerin, Hexylene Glycol, Caprylyl Glycol, Phenoxyethanol, Mica, Titanium Dioxide and Iron Oxides.",
+   "allergens": "",
+   "instructions": "Apply after cleanser, toner and serum.\nCaution: Keep out of reach of children. For external use only. Avoid direct contact with eyes.",
+   "disclaimer": "",
+   "salesRank": 58,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-0769-my.png",
+     "kind": "pack",
+     "local": "images/pc-0769-my.png",
+     "thumb": "thumbs/pc-0769-my.png",
+     "width": 1280,
+     "height": 658
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-moisturizing-face-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-moisturizing-face-pdp.jpg",
+     "thumb": "thumbs/li-woman-moisturizing-face-pdp.jpg",
+     "width": 1920,
+     "height": 1206
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/herbalife-skin-moisturizer-0769",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/herbalife-skin-moisturizer-0769"
+   ]
+  },
+  {
+   "sku": "0767",
+   "name": "Energizing Herbal Toner",
+   "productId": "1707435175",
+   "productKey": "herbalife-skin-toner",
+   "category": "skin-care",
+   "flavor": "",
+   "size": "50 ml",
+   "shortDescription": "Hydrate and refresh tired-looking skin.",
+   "features": [
+    "AM/PM use helps prepare your skin to better receive your serum, day or nighttime moisturizer for maximum results.",
+    "Gently conditions your skin.",
+    "Your skin will feel fresh and clean without dryness or stinging.",
+    "No added parabens.",
+    "Dermatologist tested."
+   ],
+   "compliance": [],
+   "ingredients": "Water (Aqua), Aloe barbadensis Leaf Juice, Niacinamide, Ascorbyl Glucoside, Tocopheryl Acetate, Hamamelis virginiana (Witch Hazel) Extract, Rosmarinus officinalis (Rosemary) Leaf Extract, Glycerin, Polysorbate 20, Fragrance (Parfum), Triethanolamine, Sodium Citrate, Citric Acid, Potassium Alum, Ethylhexylglycerin, Hexylene Glycol, Caprylyl Glycol and Phenoxyethanol.",
+   "allergens": "",
+   "instructions": "Apply after cleanser. Spritz lightly on the face or for a deeper clean, apply with a cotton ball. Follow with serum and moisturizer. Use AM and PM.\nCaution: Keep out of reach of children. For external use only. Avoid direct contact with eyes.",
+   "disclaimer": "",
+   "salesRank": 45,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-0767-my.png",
+     "kind": "pack",
+     "local": "images/pc-0767-my.png",
+     "thumb": "thumbs/pc-0767-my.png",
+     "width": 1280,
+     "height": 658
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-applying-toner-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-applying-toner-pdp.jpg",
+     "thumb": "thumbs/li-woman-applying-toner-pdp.jpg",
+     "width": 1920,
+     "height": 1280
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/herbalife-skin-toner-0767",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/herbalife-skin-toner-0767",
+    "https://www.herbalife.com/en-my/u/products/herbalife-skin-toner-0891"
+   ]
+  },
+  {
+   "sku": "0891",
+   "name": "Energizing Herbal Toner",
+   "productId": "1707435175",
+   "productKey": "herbalife-skin-toner",
+   "category": "skin-care",
+   "flavor": "",
+   "size": "150 ml",
+   "shortDescription": "Hydrate and refresh tired-looking skin.",
+   "features": [
+    "AM/PM use helps prepare your skin to better receive your serum, day or nighttime moisturizer for maximum results.",
+    "Gently conditions your skin.",
+    "Your skin will feel fresh and clean without dryness or stinging.",
+    "No added parabens.",
+    "Dermatologist tested."
+   ],
+   "compliance": [],
+   "ingredients": "Water (Aqua), Aloe barbadensis Leaf Juice, Niacinamide, Ascorbyl Glucoside, Tocopheryl Acetate, Hamamelis virginiana (Witch Hazel) Extract, Rosmarinus officinalis (Rosemary) Leaf Extract, Glycerin, Polysorbate 20, Fragrance (Parfum), Triethanolamine, Sodium Citrate, Citric Acid, Potassium Alum, Ethylhexylglycerin, Hexylene Glycol, Caprylyl Glycol and Phenoxyethanol.",
+   "allergens": "",
+   "instructions": "Apply after cleanser. Spritz lightly on the face or for a deeper clean, apply with a cotton ball. Follow with serum and moisturizer. Use AM and PM.\nCaution: Keep out of reach of children. For external use only. Avoid direct contact with eyes.",
+   "disclaimer": "",
+   "salesRank": 103,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-0891-my.png",
+     "kind": "pack",
+     "local": "images/pc-0891-my.png",
+     "thumb": "thumbs/pc-0891-my.png",
+     "width": 1280,
+     "height": 658
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-applying-toner-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-applying-toner-pdp.jpg",
+     "thumb": "thumbs/li-woman-applying-toner-pdp.jpg",
+     "width": 1920,
+     "height": 1280
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/herbalife-skin-toner-0891",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/herbalife-skin-toner-0767",
+    "https://www.herbalife.com/en-my/u/products/herbalife-skin-toner-0891"
+   ]
+  },
+  {
+   "sku": "0770",
+   "name": "Firming Eye Gel",
+   "productId": "1707435184",
+   "productKey": "herbalife-skin-eye-gel",
+   "category": "skin-care",
+   "flavor": "",
+   "size": "15 ml",
+   "shortDescription": "Rejuvenate and refresh the delicate skin around your eyes.",
+   "features": [
+    "Helps improve the appearance of firmness in the eye area.*",
+    "Contains revitalizing cucumber extract.",
+    "No added parabens.",
+    "Dermatologist tested.",
+    "Tested on subjects for firmness and elasticity measured by visual expert grading at intervals of seven days and 42 days. In 85% of subjects, improvement was seen in firmness/elasticity in skin under the eye at 42 days."
+   ],
+   "compliance": [],
+   "ingredients": "Water (Aqua), Butylene Glycol, Glycerin, Polysorbate 80, Niacinamide, Ammonium Acryloyldimethyltaurate/ VP Copolymer, Aloe barbadensis Leaf Juice, Ascorbyl Glucoside, Tocopheryl Acetate, Cucumis sativus (Cucumber) Fruit Extract, Dipeptide-2, Palmitoyl Tetrapeptide-7, Hesperidin Methyl Chalcone, Caprylic/Capric Triglyceride, Steareth-20, Acrylates/ C10-30 Alkyl Acrylate Crosspolymer, Sodium Citrate, Citric Acid, Triethanolamine, Mentha arvensis Leaf Oil, Ethylhexylglycerin, Hexylene Glycol, Caprylyl Glycol and Phenoxyethanol.",
+   "allergens": "",
+   "instructions": "Gently pat a small amount around the eye area until absorbed.\nCaution: Keep out of reach of children. For external use only. Avoid direct contact with eyes.",
+   "disclaimer": "",
+   "salesRank": 70,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-0770-my.png",
+     "kind": "pack",
+     "local": "images/pc-0770-my.png",
+     "thumb": "thumbs/pc-0770-my.png",
+     "width": 1280,
+     "height": 658
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-applying-eye-gel-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-applying-eye-gel-pdp.jpg",
+     "thumb": "thumbs/li-woman-applying-eye-gel-pdp.jpg",
+     "width": 1920,
+     "height": 1013
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/herbalife-skin-eye-gel-0770",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/herbalife-skin-eye-gel-0770"
+   ]
+  },
+  {
+   "sku": "4462",
+   "name": "Formula 1 Nutritious Mixed Soy Protein Drink",
+   "productId": "1707435123",
+   "productKey": "protein-drink-mix",
+   "category": "protein-boost",
+   "flavor": "Banana",
+   "size": "550 g",
+   "shortDescription": "Our best-selling and delicious protein shake.",
+   "features": [
+    "221 calories.*",
+    "18.5 grams of protein.*",
+    "24 vitamins and minerals.",
+    "4.5g Fibre.",
+    "Suitable for Vegetarian.",
+    "Gluten-free.",
+    "When prepared with 240 ml of non-fat milk."
+   ],
+   "compliance": [],
+   "ingredients": "Soy protein isolate (39%), fructose, inulin (7.5 g/100 g), gluten-free oat fibre, soybean oil, mineral mix (calcium citrate, magnesium oxide, maltodextrin, ferrous fumarate, sodium selenite, zinc oxide, manganese carbonate, chromium chloride, potassium iodide and copper citrate), decaffeinated coffee powder, potassium phosphate, emulsifier (lecithin), natural flavouring substance, flaxseed powder, thickeners (xanthan gum, guar gum), natural colour (caramel), vitamin mix (vitamin C, vitamin E, maltodextrin, vitamin B3, vitamin A, biotin, vitamin B5, vitamin D, folic acid, vitamin K1, vitamin B6, vitamin B1, vitamin B12 and vitamin B2), sodium chloride, steviol glycosides, papaya powder, parsley powder, blueberry powder, pomegranate powder, anticaking agent (silicon dioxide).",
+   "allergens": "CONTAINS OAT AND SOYBEAN.",
+   "instructions": "Gently shake the canister prior to each use. Blend or stir two heaping tbsp. (25 g) of Herbalife® Formula 1 Nutritious Mixed Soy Protein Drink with 240 ml of low-fat milk or soymilk or water. Create your own Formula 1 recipes by adding fresh fruit and ice.",
+   "disclaimer": "This product is not intended to diagnose, treat or cure any disease.",
+   "salesRank": 24,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-4462-my.png",
+     "kind": "pack",
+     "local": "images/pc-4462-my.png",
+     "thumb": "thumbs/pc-4462-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/prepared-product/global/pp-f1-banana.png",
+     "kind": "prepared",
+     "local": "images/pp-f1-banana.png",
+     "thumb": "thumbs/pp-f1-banana.png",
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-f1-shake-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-f1-shake-pdp.jpg",
+     "thumb": "thumbs/li-woman-f1-shake-pdp.jpg",
+     "width": 7952,
+     "height": 5304
+    },
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/nutritional-facts/pn-4462-my.jpg",
+     "kind": "nutrition-facts",
+     "local": "images/pn-4462-my.jpg",
+     "thumb": "thumbs/pn-4462-my.jpg",
+     "width": 700,
+     "height": 577
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-banana-550-g-4462",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-banana-550-g-4462",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-cafe-latte-550-g-4465",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-cookies-and-cream-550-g-4467",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-creamy-vanilla-550-g-4466",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-red-bean-and-coix-seed-550g-1927",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-smooth-chocolate-550-g-4468",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-summer-berries-550-g-4470"
+   ]
+  },
+  {
+   "sku": "4465",
+   "name": "Formula 1 Nutritious Mixed Soy Protein Drink",
+   "productId": "1707435123",
+   "productKey": "protein-drink-mix",
+   "category": "protein-boost",
+   "flavor": "Café Latte",
+   "size": "550 g",
+   "shortDescription": "Our best-selling and delicious protein shake.",
+   "features": [
+    "221 calories.*",
+    "18.5 grams of protein.*",
+    "24 vitamins and minerals.",
+    "4.5g Fibre.",
+    "Suitable for Vegetarian.",
+    "Gluten-free.",
+    "When prepared with 240 ml of non-fat milk."
+   ],
+   "compliance": [],
+   "ingredients": "Soy protein isolate (39%), fructose, inulin (7.5 g/100 g), gluten-free oat fibre, soybean oil, mineral mix (calcium citrate, magnesium oxide, maltodextrin, ferrous fumarate, sodium selenite, zinc oxide, manganese carbonate, chromium chloride, potassium iodide and copper citrate), decaffeinated coffee powder, potassium phosphate, emulsifier (lecithin), natural flavouring substance, flaxseed powder, thickeners (xanthan gum, guar gum), natural colour (caramel), vitamin mix (vitamin C, vitamin E, maltodextrin, vitamin B3, vitamin A, biotin, vitamin B5, vitamin D, folic acid, vitamin K1, vitamin B6, vitamin B1, vitamin B12 and vitamin B2), sodium chloride, steviol glycosides, papaya powder, parsley powder, blueberry powder, pomegranate powder, anticaking agent (silicon dioxide).",
+   "allergens": "CONTAINS OAT AND SOYBEAN.",
+   "instructions": "Gently shake the canister prior to each use. Blend or stir two heaping tbsp. (25 g) of Herbalife® Formula 1 Nutritious Mixed Soy Protein Drink with 240 ml of low-fat milk or soymilk or water. Create your own Formula 1 recipes by adding fresh fruit and ice.",
+   "disclaimer": "This product is not intended to diagnose, treat or cure any disease.",
+   "salesRank": 10,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-4465-my.png",
+     "kind": "pack",
+     "local": "images/pc-4465-my.png",
+     "thumb": "thumbs/pc-4465-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/prepared-product/global/pp-f1-cappuccino-cafe-latte.png",
+     "kind": "prepared",
+     "local": "images/pp-f1-cappuccino-cafe-latte.png",
+     "thumb": "thumbs/pp-f1-cappuccino-cafe-latte.png",
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-f1-shake-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-f1-shake-pdp.jpg",
+     "thumb": "thumbs/li-woman-f1-shake-pdp.jpg",
+     "width": 7952,
+     "height": 5304
+    },
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/nutritional-facts/pn-4465-my.jpg",
+     "kind": "nutrition-facts",
+     "local": "images/pn-4465-my.jpg",
+     "thumb": "thumbs/pn-4465-my.jpg",
+     "width": 700,
+     "height": 573
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-cafe-latte-550-g-4465",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-banana-550-g-4462",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-cafe-latte-550-g-4465",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-cookies-and-cream-550-g-4467",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-creamy-vanilla-550-g-4466",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-red-bean-and-coix-seed-550g-1927",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-smooth-chocolate-550-g-4468",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-summer-berries-550-g-4470"
+   ]
+  },
+  {
+   "sku": "4467",
+   "name": "Formula 1 Nutritious Mixed Soy Protein Drink",
+   "productId": "1707435123",
+   "productKey": "protein-drink-mix",
+   "category": "protein-boost",
+   "flavor": "Cookies N' Cream",
+   "size": "550 g",
+   "shortDescription": "Our best-selling and delicious protein shake.",
+   "features": [
+    "221 calories.*",
+    "18.5 grams of protein.*",
+    "24 vitamins and minerals.",
+    "4.5g Fibre.",
+    "Suitable for Vegetarian.",
+    "Gluten-free.",
+    "When prepared with 240 ml of non-fat milk."
+   ],
+   "compliance": [],
+   "ingredients": "Soy protein isolate (39%), fructose, inulin (7.5 g/100 g), gluten-free oat fibre, soybean oil, mineral mix (calcium citrate, magnesium oxide, maltodextrin, ferrous fumarate, sodium selenite, zinc oxide, manganese carbonate, chromium chloride, potassium iodide and copper citrate), decaffeinated coffee powder, potassium phosphate, emulsifier (lecithin), natural flavouring substance, flaxseed powder, thickeners (xanthan gum, guar gum), natural colour (caramel), vitamin mix (vitamin C, vitamin E, maltodextrin, vitamin B3, vitamin A, biotin, vitamin B5, vitamin D, folic acid, vitamin K1, vitamin B6, vitamin B1, vitamin B12 and vitamin B2), sodium chloride, steviol glycosides, papaya powder, parsley powder, blueberry powder, pomegranate powder, anticaking agent (silicon dioxide).",
+   "allergens": "CONTAINS OAT AND SOYBEAN.",
+   "instructions": "Gently shake the canister prior to each use. Blend or stir two heaping tbsp. (25 g) of Herbalife® Formula 1 Nutritious Mixed Soy Protein Drink with 240 ml of low-fat milk or soymilk or water. Create your own Formula 1 recipes by adding fresh fruit and ice.",
+   "disclaimer": "This product is not intended to diagnose, treat or cure any disease.",
+   "salesRank": 3,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-4467-my.png",
+     "kind": "pack",
+     "local": "images/pc-4467-my.png",
+     "thumb": "thumbs/pc-4467-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/prepared-product/global/pp-f1-cookies-n-cream.png",
+     "kind": "prepared",
+     "local": "images/pp-f1-cookies-n-cream.png",
+     "thumb": "thumbs/pp-f1-cookies-n-cream.png",
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-f1-shake-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-f1-shake-pdp.jpg",
+     "thumb": "thumbs/li-woman-f1-shake-pdp.jpg",
+     "width": 7952,
+     "height": 5304
+    },
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/nutritional-facts/pn-4467-my.jpg",
+     "kind": "nutrition-facts",
+     "local": "images/pn-4467-my.jpg",
+     "thumb": "thumbs/pn-4467-my.jpg",
+     "width": 700,
+     "height": 583
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-cookies-and-cream-550-g-4467",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-banana-550-g-4462",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-cafe-latte-550-g-4465",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-cookies-and-cream-550-g-4467",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-creamy-vanilla-550-g-4466",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-red-bean-and-coix-seed-550g-1927",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-smooth-chocolate-550-g-4468",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-summer-berries-550-g-4470"
+   ]
+  },
+  {
+   "sku": "1927",
+   "name": "Formula 1 Nutritious Mixed Soy Protein Drink",
+   "productId": "1707435123",
+   "productKey": "protein-drink-mix",
+   "category": "protein-boost",
+   "flavor": "Red Bean and Coix Seed",
+   "size": "500 g",
+   "shortDescription": "Our best-selling and delicious protein shake.",
+   "features": [
+    "Formula 1 Nutritious Mixed Soy Protein Drink",
+    "This delicious-tasting Formula 1 powder provides 9 vitamins and 5 minerals,10 g of protein and 2 g of fibre with only 92 calories and 1.3 g of fat per serving. Formula 1 is made of ingredients that are gluten-free. Enjoy as part of your Herbalife Program."
+   ],
+   "compliance": [],
+   "ingredients": "INGREDIENTS: Soy protein isolate (41 %), fructose, thickeners (microcrystalline cellulose, xanthan gum, guar gum, carrageenan, pectin), polydextrose, flavouring substances, mineral mix (dicalcium phosphate, calcium carbonate, magnesium oxide, maltodextrin, ferrous fumarate and zinc oxide), calcium caseinate, cocoa powder, canola oil, medium chain triglycerides (palm oil) (0.4 g/100 g), inulin (0.3 g/100 g), vitamin mix (vitamin C, maltodextrin, vitamin E, vitamin B3, vitamin B5, vitamin B12, beta carotene, folic acid, vitamin B6, vitamin B2, vitamin B1 and vitamin D), emulsifier (lecithin), anticaking agent (silicon dioxide), potassium chloride, ginger root powder, honey powder, pomegranate juice powder, papaya fruit powder, blueberry powder, sweetener (sucralose)",
+   "allergens": "CONTAINS MILK AND SOY BEAN.",
+   "instructions": "Gently shake the canister prior to each use. Blend or stir two heaping tbsp. (25 g) of Herbalife® Formula 1 Nutritious Mixed Soy Protein Drink with 240 ml of low-fat milk or soymilk or water. Create your own Formula 1 recipes by adding fresh fruit and ice.",
+   "disclaimer": "This product is not intended to diagnose, treat, cure or prevent any disease.",
+   "salesRank": 999999,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-1927-my.png",
+     "kind": "pack",
+     "local": "images/pc-1927-my.png",
+     "thumb": "thumbs/pc-1927-my.png",
+     "width": 2048,
+     "height": 2048
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-1927-my.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-1927-my.jpg",
+     "thumb": "thumbs/li-1927-my.jpg",
+     "width": 2048,
+     "height": 2048
+    },
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/nutritional-facts/pn-1927-my.jpg",
+     "kind": "nutrition-facts",
+     "local": "images/pn-1927-my.jpg",
+     "thumb": "thumbs/pn-1927-my.jpg",
+     "width": 2048,
+     "height": 2048
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-red-bean-and-coix-seed-550g-1927",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-banana-550-g-4462",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-cafe-latte-550-g-4465",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-cookies-and-cream-550-g-4467",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-creamy-vanilla-550-g-4466",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-red-bean-and-coix-seed-550g-1927",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-smooth-chocolate-550-g-4468",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-summer-berries-550-g-4470"
+   ]
+  },
+  {
+   "sku": "4468",
+   "name": "Formula 1 Nutritious Mixed Soy Protein Drink",
+   "productId": "1707435123",
+   "productKey": "protein-drink-mix",
+   "category": "protein-boost",
+   "flavor": "Smooth Chocolate",
+   "size": "550 g",
+   "shortDescription": "Our best-selling and delicious protein shake.",
+   "features": [
+    "221 calories.*",
+    "18.5 grams of protein.*",
+    "24 vitamins and minerals.",
+    "4.5g Fibre.",
+    "Suitable for Vegetarian.",
+    "Gluten-free.",
+    "When prepared with 240 ml of non-fat milk."
+   ],
+   "compliance": [],
+   "ingredients": "Soy protein isolate (39%), fructose, inulin (7.5 g/100 g), gluten-free oat fibre, soybean oil, mineral mix (calcium citrate, magnesium oxide, maltodextrin, ferrous fumarate, sodium selenite, zinc oxide, manganese carbonate, chromium chloride, potassium iodide and copper citrate), decaffeinated coffee powder, potassium phosphate, emulsifier (lecithin), natural flavouring substance, flaxseed powder, thickeners (xanthan gum, guar gum), natural colour (caramel), vitamin mix (vitamin C, vitamin E, maltodextrin, vitamin B3, vitamin A, biotin, vitamin B5, vitamin D, folic acid, vitamin K1, vitamin B6, vitamin B1, vitamin B12 and vitamin B2), sodium chloride, steviol glycosides, papaya powder, parsley powder, blueberry powder, pomegranate powder, anticaking agent (silicon dioxide).",
+   "allergens": "CONTAINS OAT AND SOYBEAN.",
+   "instructions": "Gently shake the canister prior to each use. Blend or stir two heaping tbsp. (25 g) of Herbalife® Formula 1 Nutritious Mixed Soy Protein Drink with 240 ml of low-fat milk or soymilk or water. Create your own Formula 1 recipes by adding fresh fruit and ice.",
+   "disclaimer": "This product is not intended to diagnose, treat or cure any disease.",
+   "salesRank": 7,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-4468-my.png",
+     "kind": "pack",
+     "local": "images/pc-4468-my.png",
+     "thumb": "thumbs/pc-4468-my.png",
+     "width": 2048,
+     "height": 2048
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/prepared-product/global/pp-f1-smooth-chocolate.png",
+     "kind": "prepared",
+     "local": "images/pp-f1-smooth-chocolate.png",
+     "thumb": "thumbs/pp-f1-smooth-chocolate.png",
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-f1-shake-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-f1-shake-pdp.jpg",
+     "thumb": "thumbs/li-woman-f1-shake-pdp.jpg",
+     "width": 7952,
+     "height": 5304
+    },
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/nutritional-facts/pn-4468-my.jpg",
+     "kind": "nutrition-facts",
+     "local": "images/pn-4468-my.jpg",
+     "thumb": "thumbs/pn-4468-my.jpg",
+     "width": 700,
+     "height": 578
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-smooth-chocolate-550-g-4468",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-banana-550-g-4462",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-cafe-latte-550-g-4465",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-cookies-and-cream-550-g-4467",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-creamy-vanilla-550-g-4466",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-red-bean-and-coix-seed-550g-1927",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-smooth-chocolate-550-g-4468",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-summer-berries-550-g-4470"
+   ]
+  },
+  {
+   "sku": "4470",
+   "name": "Formula 1 Nutritious Mixed Soy Protein Drink",
+   "productId": "1707435123",
+   "productKey": "protein-drink-mix",
+   "category": "protein-boost",
+   "flavor": "Summer Berries",
+   "size": "550 g",
+   "shortDescription": "Our best-selling and delicious protein shake.",
+   "features": [
+    "221 calories.*",
+    "18.5 grams of protein.*",
+    "24 vitamins and minerals.",
+    "4.5g Fibre.",
+    "Suitable for Vegetarian.",
+    "Gluten-free.",
+    "When prepared with 240 ml of non-fat milk."
+   ],
+   "compliance": [],
+   "ingredients": "Soy protein isolate (39%), fructose, inulin (7.5 g/100 g), gluten-free oat fibre, soybean oil, mineral mix (calcium citrate, magnesium oxide, maltodextrin, ferrous fumarate, sodium selenite, zinc oxide, manganese carbonate, chromium chloride, potassium iodide and copper citrate), decaffeinated coffee powder, potassium phosphate, emulsifier (lecithin), natural flavouring substance, flaxseed powder, thickeners (xanthan gum, guar gum), natural colour (caramel), vitamin mix (vitamin C, vitamin E, maltodextrin, vitamin B3, vitamin A, biotin, vitamin B5, vitamin D, folic acid, vitamin K1, vitamin B6, vitamin B1, vitamin B12 and vitamin B2), sodium chloride, steviol glycosides, papaya powder, parsley powder, blueberry powder, pomegranate powder, anticaking agent (silicon dioxide).",
+   "allergens": "CONTAINS OAT AND SOYBEAN.",
+   "instructions": "Gently shake the canister prior to each use. Blend or stir two heaping tbsp. (25 g) of Herbalife® Formula 1 Nutritious Mixed Soy Protein Drink with 240 ml of low-fat milk or soymilk or water. Create your own Formula 1 recipes by adding fresh fruit and ice.",
+   "disclaimer": "This product is not intended to diagnose, treat or cure any disease.",
+   "salesRank": 4,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-4470-my.png",
+     "kind": "pack",
+     "local": "images/pc-4470-my.png",
+     "thumb": "thumbs/pc-4470-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/prepared-product/global/pp-f1-summer-berries.png",
+     "kind": "prepared",
+     "local": "images/pp-f1-summer-berries.png",
+     "thumb": "thumbs/pp-f1-summer-berries.png",
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-f1-shake-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-f1-shake-pdp.jpg",
+     "thumb": "thumbs/li-woman-f1-shake-pdp.jpg",
+     "width": 7952,
+     "height": 5304
+    },
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/nutritional-facts/pn-4470-my.jpg",
+     "kind": "nutrition-facts",
+     "local": "images/pn-4470-my.jpg",
+     "thumb": "thumbs/pn-4470-my.jpg",
+     "width": 700,
+     "height": 578
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-summer-berries-550-g-4470",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-banana-550-g-4462",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-cafe-latte-550-g-4465",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-cookies-and-cream-550-g-4467",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-creamy-vanilla-550-g-4466",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-red-bean-and-coix-seed-550g-1927",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-smooth-chocolate-550-g-4468",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-summer-berries-550-g-4470"
+   ]
+  },
+  {
+   "sku": "4466",
+   "name": "Formula 1 Nutritious Mixed Soy Protein Drink",
+   "productId": "1707435123",
+   "productKey": "protein-drink-mix",
+   "category": "protein-boost",
+   "flavor": "Vanilla Cream",
+   "size": "550 g",
+   "shortDescription": "Our best-selling and delicious protein shake.",
+   "features": [
+    "221 calories.*",
+    "18.5 grams of protein.*",
+    "24 vitamins and minerals.",
+    "4.5g Fibre.",
+    "Suitable for Vegetarian.",
+    "Gluten-free.",
+    "When prepared with 240 ml of non-fat milk."
+   ],
+   "compliance": [],
+   "ingredients": "Soy protein isolate (39%), fructose, inulin (7.5 g/100 g), gluten-free oat fibre, soybean oil, mineral mix (calcium citrate, magnesium oxide, maltodextrin, ferrous fumarate, sodium selenite, zinc oxide, manganese carbonate, chromium chloride, potassium iodide and copper citrate), decaffeinated coffee powder, potassium phosphate, emulsifier (lecithin), natural flavouring substance, flaxseed powder, thickeners (xanthan gum, guar gum), natural colour (caramel), vitamin mix (vitamin C, vitamin E, maltodextrin, vitamin B3, vitamin A, biotin, vitamin B5, vitamin D, folic acid, vitamin K1, vitamin B6, vitamin B1, vitamin B12 and vitamin B2), sodium chloride, steviol glycosides, papaya powder, parsley powder, blueberry powder, pomegranate powder, anticaking agent (silicon dioxide).",
+   "allergens": "CONTAINS OAT AND SOYBEAN.",
+   "instructions": "Gently shake the canister prior to each use. Blend or stir two heaping tbsp. (25 g) of Herbalife® Formula 1 Nutritious Mixed Soy Protein Drink with 240 ml of low-fat milk or soymilk or water. Create your own Formula 1 recipes by adding fresh fruit and ice.",
+   "disclaimer": "This product is not intended to diagnose, treat or cure any disease.",
+   "salesRank": 9,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-4466-my.png",
+     "kind": "pack",
+     "local": "images/pc-4466-my.png",
+     "thumb": "thumbs/pc-4466-my.png",
+     "width": 2048,
+     "height": 2048
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/prepared-product/global/pp-f1-vanilla.png",
+     "kind": "prepared",
+     "local": "images/pp-f1-vanilla.png",
+     "thumb": "thumbs/pp-f1-vanilla.png",
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-f1-shake-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-f1-shake-pdp.jpg",
+     "thumb": "thumbs/li-woman-f1-shake-pdp.jpg",
+     "width": 7952,
+     "height": 5304
+    },
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/nutritional-facts/pn-4466-my.jpg",
+     "kind": "nutrition-facts",
+     "local": "images/pn-4466-my.jpg",
+     "thumb": "thumbs/pn-4466-my.jpg",
+     "width": 700,
+     "height": 588
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-creamy-vanilla-550-g-4466",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-banana-550-g-4462",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-cafe-latte-550-g-4465",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-cookies-and-cream-550-g-4467",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-creamy-vanilla-550-g-4466",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-red-bean-and-coix-seed-550g-1927",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-smooth-chocolate-550-g-4468",
+    "https://www.herbalife.com/en-my/u/products/formula-1-nutritious-mixed-soy-protein-drink-summer-berries-550-g-4470"
+   ]
+  },
+  {
+   "sku": "072K",
+   "name": "Formula 1 Select",
+   "productId": "1755075749",
+   "productKey": "formula-1-select",
+   "category": "weight-management",
+   "flavor": "Vanilla",
+   "size": "550 g",
+   "shortDescription": "Suitable for vegans.",
+   "features": [
+    "Plant-based protein from pea, rice and quinoa",
+    "10 g protein per serving",
+    "6 g fibre per serving",
+    "only 90 calories per serving",
+    "1.5 g fat per serving"
+   ],
+   "compliance": [],
+   "ingredients": "INGREDIENTS: Pea protein (29.7%), fructose, rice protein concentrate (14.2%), thickeners (cellulose & guar gum), inulin (10 g/100 g), canola oil, natural flavouring substances, quinoa powder (3.5%), vitamin mix (pro vitamin A, vitamin C, vitamin E, biotin, vitamin B3, vitamin B12, vitamin B5, folic acid, vitamin D, vitamin B6, vitamin B1 and vitamin B2), mineral mix (dicalcium phosphate, magnesium oxide, sodium selenite, ferrous fumarate, zinc oxide, copper gluconate and chromium chloride), rice fibre, sweetener (steviol glycosides), ginger root powder and blueberry powder.",
+   "allergens": "",
+   "instructions": "Gently shake the canister prior to each use. Blend or stir 2 scoops of Formula 1 Select with 240ml of your favourite plant-based milk or water and enjoy. Create your own Formula 1 Select reicpes by adding fresh fruit and ice.",
+   "disclaimer": "This product is not intended to diagnose, treat or cure any disease.",
+   "salesRank": 999999,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-072k-my.png",
+     "kind": "pack",
+     "local": "images/pc-072k-my.png",
+     "thumb": "thumbs/pc-072k-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/prepared-product/global/pp-f1-vanilla.png",
+     "kind": "prepared",
+     "local": "images/pp-f1-vanilla.png",
+     "thumb": "thumbs/pp-f1-vanilla.png",
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-working-enjoying-shake.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-working-enjoying-shake.jpg",
+     "thumb": "thumbs/li-woman-working-enjoying-shake.jpg",
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/global/li-woman-working-enjoying-shake.jpg",
+     "kind": "tab",
+     "local": "images/li-woman-working-enjoying-shake.jpg",
+     "thumb": "thumbs/li-woman-working-enjoying-shake.jpg",
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/nutritional-facts/pn-072k-my.jpg",
+     "kind": "nutrition-facts",
+     "local": "images/pn-072k-my.jpg",
+     "thumb": "thumbs/pn-072k-my.jpg",
+     "width": 700,
+     "height": 900
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/f1select-vanilla-550g-072k",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/f1select-vanilla-550g-072k"
+   ]
+  },
+  {
+   "sku": "0242",
+   "name": "Formula 3 - Blended Soy and Whey Protein Powder",
+   "productId": "1707435126",
+   "productKey": "personalized-protein-powder",
+   "category": "protein-boost",
+   "flavor": "Peach",
+   "size": "240 g",
+   "shortDescription": "Optimize your protein intake with this blend of whey and soy.",
+   "features": [
+    "Helps build and maintain lean muscle mass.",
+    "Soy protein isolate provides a good and complete source of essential amino acids to help your body build and repair cells and body tissue.",
+    "Whey protein concentrate is easy to be digested and readily to be absorbed by the body."
+   ],
+   "compliance": [],
+   "ingredients": "Soy Protein Isolate (93%), Whey Protein Concentrate (6%), Flavouring Substance and Anticaking Agent (Silicon Dioxide).",
+   "allergens": "CONTAINS MILK AND SOYBEAN",
+   "instructions": "Take 2 to 4 servings daily. This plain, unsweetened formula can be added to your Herbalife® Formula 1 Nutritious Mixed Soy Protein Drink or stirred into other foods and beverages, including cereal, yogurt, sauces and soups.",
+   "disclaimer": "",
+   "salesRank": 1,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-0242-my.png",
+     "kind": "pack",
+     "local": "images/pc-0242-my.png",
+     "thumb": "thumbs/pc-0242-my.png",
+     "width": 1280,
+     "height": 658
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-making-shake-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-making-shake-pdp.jpg",
+     "thumb": "thumbs/li-woman-making-shake-pdp.jpg",
+     "width": 1920,
+     "height": 1080
+    },
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/nutritional-facts/pn-0242-my.jpg",
+     "kind": "nutrition-facts",
+     "local": "images/pn-0242-my.jpg",
+     "thumb": "thumbs/pn-0242-my.jpg",
+     "width": 700,
+     "height": 353
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/personalized-protein-powder-0242",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/personalized-protein-powder-0242"
+   ]
+  },
+  {
+   "sku": "0032",
+   "name": "Garlic Plus",
+   "productId": "1707435152",
+   "productKey": "mega-garlic",
+   "category": "general-health",
+   "flavor": "",
+   "size": "90 Tablets",
+   "shortDescription": "Supports a healthy body and maintains general health.",
+   "features": [
+    "Supports healthy body and maintains good health.",
+    "Added with Vitamin C to provide antioxidant protection.",
+    "Convenient way to obtain the benefits of garlic without the unpleasant garlic breath."
+   ],
+   "compliance": [
+    "This product is certified Halal by Islamic Food and Nutrition Council of America (IFANCA).",
+    "This product is not intended to diagnose, treat, cure or prevent any disease.",
+    "DILULUSKAN",
+    "KKLIU: 0332/2026"
+   ],
+   "ingredients": "Active Ingredients: Allium sativum Extract and Ascorbic Acid.",
+   "allergens": "",
+   "instructions": "(Adult Dose) Take 1 tablet once daily with a meal.",
+   "disclaimer": "",
+   "salesRank": 34,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-0032-my.png",
+     "kind": "pack",
+     "local": "images/pc-0032-my.png",
+     "thumb": "thumbs/pc-0032-my.png",
+     "width": 1300,
+     "height": 1300
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-man-heart-hand-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-man-heart-hand-pdp.jpg",
+     "thumb": "thumbs/li-man-heart-hand-pdp.jpg",
+     "width": 1200,
+     "height": 801
+    },
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/nutritional-facts/pn-0032-my.jpg",
+     "kind": "nutrition-facts",
+     "local": "images/pn-0032-my.jpg",
+     "thumb": "thumbs/pn-0032-my.jpg",
+     "width": 700,
+     "height": 392
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/mega-garlic-0032",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/mega-garlic-0032"
+   ]
+  },
+  {
+   "sku": "0102",
+   "name": "Guarana Powder Plus",
+   "productId": "1707435137",
+   "productKey": "nrg-tea",
+   "category": "energy-boost",
+   "flavor": "",
+   "size": "60 g",
+   "shortDescription": "A refreshing tea for a natural feeling of energy.",
+   "features": [
+    "Rich in antioxidants to reduce oxidative stress to the body.",
+    "Helps you stay healthy all day.",
+    "Mixes instantly with water."
+   ],
+   "compliance": [
+    "This product is certified Halal by Islamic Food and Nutrition Council of America (IFANCA).",
+    "This product is not intended to diagnose, treat, cure or prevent any disease.",
+    "DILULUSKAN",
+    "KKLIU: 0268/2026"
+   ],
+   "ingredients": "Active Ingredients: Camellia sinensis Extract (Black Tea, Green Tea) and Paullinia cupana Extract.",
+   "allergens": "",
+   "instructions": "Mix ½ tsp. of Herbalife® Guarana Powder Plus with 180 ml of hot or cold water. Take once daily, preferably after a meal.",
+   "disclaimer": "",
+   "salesRank": 13,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-0102-my.png",
+     "kind": "pack",
+     "local": "images/pc-0102-my.png",
+     "thumb": "thumbs/pc-0102-my.png",
+     "width": 875,
+     "height": 783
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/prepared-product/global/pp-nrgt-original.png",
+     "kind": "prepared",
+     "local": "images/pp-nrgt-original.png",
+     "thumb": "thumbs/pp-nrgt-original.png",
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-friends-enjoying-tea-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-friends-enjoying-tea-pdp.jpg",
+     "thumb": "thumbs/li-friends-enjoying-tea-pdp.jpg",
+     "width": 1920,
+     "height": 1281
+    },
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/nutritional-facts/pn-0102-my.jpg",
+     "kind": "nutrition-facts",
+     "local": "images/pn-0102-my.jpg",
+     "thumb": "thumbs/pn-0102-my.jpg",
+     "width": 700,
+     "height": 524
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/nrg-tea-0102",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/nrg-tea-0102"
+   ]
+  },
+  {
+   "sku": "384Z",
+   "name": "Healthy Breakfast Pack - F1/ HAC (Original Flavour)/ Tea Mix (Honey Ginger Flavour)",
+   "productId": "1707438532",
+   "productKey": "healthy-breakfast-pack---f1--hac--original-flavour---tea-mix--honey-ginger-flavour-",
+   "category": "protein-shake",
+   "flavor": "Cookies N' Cream",
+   "size": "1 set",
+   "shortDescription": "A selection of nutritional products designed to give you the support you need to achieve your goals.",
+   "features": [],
+   "compliance": [],
+   "ingredients": "",
+   "allergens": "",
+   "instructions": "",
+   "disclaimer": "",
+   "salesRank": 999999,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-384z-my.png",
+     "kind": "pack",
+     "local": "images/pc-384z-my.png",
+     "thumb": "thumbs/pc-384z-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-drinking-shake-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-drinking-shake-pdp.jpg",
+     "thumb": "thumbs/li-woman-drinking-shake-pdp.jpg",
+     "width": 5464,
+     "height": 8192
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/healthy-breakfast-pack-f1-hac-original-flavour-tea-mix-honey-ginger-flavour-384z",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/healthy-breakfast-pack-f1-hac-original-flavour-tea-mix-honey-ginger-flavour-382z",
+    "https://www.herbalife.com/en-my/u/products/healthy-breakfast-pack-f1-hac-original-flavour-tea-mix-honey-ginger-flavour-383z",
+    "https://www.herbalife.com/en-my/u/products/healthy-breakfast-pack-f1-hac-original-flavour-tea-mix-honey-ginger-flavour-384z"
+   ]
+  },
+  {
+   "sku": "383Z",
+   "name": "Healthy Breakfast Pack - F1/ HAC (Original Flavour)/ Tea Mix (Honey Ginger Flavour)",
+   "productId": "1707438532",
+   "productKey": "healthy-breakfast-pack---f1--hac--original-flavour---tea-mix--honey-ginger-flavour-",
+   "category": "protein-shake",
+   "flavor": "Dutch Chocolate",
+   "size": "1 set",
+   "shortDescription": "A selection of nutritional products designed to give you the support you need to achieve your goals.",
+   "features": [],
+   "compliance": [],
+   "ingredients": "",
+   "allergens": "",
+   "instructions": "",
+   "disclaimer": "",
+   "salesRank": 86,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-383z-my.png",
+     "kind": "pack",
+     "local": "images/pc-383z-my.png",
+     "thumb": "thumbs/pc-383z-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-drinking-shake-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-drinking-shake-pdp.jpg",
+     "thumb": "thumbs/li-woman-drinking-shake-pdp.jpg",
+     "width": 5464,
+     "height": 8192
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/healthy-breakfast-pack-f1-hac-original-flavour-tea-mix-honey-ginger-flavour-383z",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/healthy-breakfast-pack-f1-hac-original-flavour-tea-mix-honey-ginger-flavour-382z",
+    "https://www.herbalife.com/en-my/u/products/healthy-breakfast-pack-f1-hac-original-flavour-tea-mix-honey-ginger-flavour-383z",
+    "https://www.herbalife.com/en-my/u/products/healthy-breakfast-pack-f1-hac-original-flavour-tea-mix-honey-ginger-flavour-384z"
+   ]
+  },
+  {
+   "sku": "382Z",
+   "name": "Healthy Breakfast Pack - F1/ HAC (Original Flavour)/ Tea Mix (Honey Ginger Flavour)",
+   "productId": "1707438532",
+   "productKey": "healthy-breakfast-pack---f1--hac--original-flavour---tea-mix--honey-ginger-flavour-",
+   "category": "protein-shake",
+   "flavor": "French Vanilla",
+   "size": "1 set",
+   "shortDescription": "A selection of nutritional products designed to give you the support you need to achieve your goals.",
+   "features": [],
+   "compliance": [],
+   "ingredients": "",
+   "allergens": "",
+   "instructions": "",
+   "disclaimer": "",
+   "salesRank": 92,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-382z-my.png",
+     "kind": "pack",
+     "local": "images/pc-382z-my.png",
+     "thumb": "thumbs/pc-382z-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-drinking-shake-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-drinking-shake-pdp.jpg",
+     "thumb": "thumbs/li-woman-drinking-shake-pdp.jpg",
+     "width": 5464,
+     "height": 8192
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/healthy-breakfast-pack-f1-hac-original-flavour-tea-mix-honey-ginger-flavour-382z",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/healthy-breakfast-pack-f1-hac-original-flavour-tea-mix-honey-ginger-flavour-382z",
+    "https://www.herbalife.com/en-my/u/products/healthy-breakfast-pack-f1-hac-original-flavour-tea-mix-honey-ginger-flavour-383z",
+    "https://www.herbalife.com/en-my/u/products/healthy-breakfast-pack-f1-hac-original-flavour-tea-mix-honey-ginger-flavour-384z"
+   ]
+  },
+  {
+   "sku": "159Z",
+   "name": "Healthy Breakfast Pack -F1/HAC (Original Flavour)/ Tea Mix (Original Flavour)",
+   "productId": "1707438529",
+   "productKey": "healthy-breakfast-pack--f1-hac--original-flavour---tea-mix--original-flavour-",
+   "category": "protein-shake",
+   "flavor": "Cookies N' Cream",
+   "size": "1 set",
+   "shortDescription": "A selection of nutritional products designed to give you the support you need to achieve your goals.",
+   "features": [],
+   "compliance": [],
+   "ingredients": "",
+   "allergens": "",
+   "instructions": "",
+   "disclaimer": "",
+   "salesRank": 999999,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-159z-my.png",
+     "kind": "pack",
+     "local": "images/pc-159z-my.png",
+     "thumb": "thumbs/pc-159z-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-drinking-shake-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-drinking-shake-pdp.jpg",
+     "thumb": "thumbs/li-woman-drinking-shake-pdp.jpg",
+     "width": 5464,
+     "height": 8192
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/healthy-breakfast-pack-f1-hac-original-flavour-tea-mix-original-flavour-159z",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/healthy-breakfast-pack-f1-hac-original-flavour-tea-mix-original-flavour-158z",
+    "https://www.herbalife.com/en-my/u/products/healthy-breakfast-pack-f1-hac-original-flavour-tea-mix-original-flavour-159z",
+    "https://www.herbalife.com/en-my/u/products/healthy-breakfast-pack-f1-hac-original-flavour-tea-mix-original-flavour-160z"
+   ]
+  },
+  {
+   "sku": "160Z",
+   "name": "Healthy Breakfast Pack -F1/HAC (Original Flavour)/ Tea Mix (Original Flavour)",
+   "productId": "1707438529",
+   "productKey": "healthy-breakfast-pack--f1-hac--original-flavour---tea-mix--original-flavour-",
+   "category": "protein-shake",
+   "flavor": "Dutch Chocolate",
+   "size": "1 set",
+   "shortDescription": "A selection of nutritional products designed to give you the support you need to achieve your goals.",
+   "features": [],
+   "compliance": [],
+   "ingredients": "",
+   "allergens": "",
+   "instructions": "",
+   "disclaimer": "",
+   "salesRank": 76,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-160z-my.png",
+     "kind": "pack",
+     "local": "images/pc-160z-my.png",
+     "thumb": "thumbs/pc-160z-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-drinking-shake-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-drinking-shake-pdp.jpg",
+     "thumb": "thumbs/li-woman-drinking-shake-pdp.jpg",
+     "width": 5464,
+     "height": 8192
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/healthy-breakfast-pack-f1-hac-original-flavour-tea-mix-original-flavour-160z",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/healthy-breakfast-pack-f1-hac-original-flavour-tea-mix-original-flavour-158z",
+    "https://www.herbalife.com/en-my/u/products/healthy-breakfast-pack-f1-hac-original-flavour-tea-mix-original-flavour-159z",
+    "https://www.herbalife.com/en-my/u/products/healthy-breakfast-pack-f1-hac-original-flavour-tea-mix-original-flavour-160z"
+   ]
+  },
+  {
+   "sku": "158Z",
+   "name": "Healthy Breakfast Pack -F1/HAC (Original Flavour)/ Tea Mix (Original Flavour)",
+   "productId": "1707438529",
+   "productKey": "healthy-breakfast-pack--f1-hac--original-flavour---tea-mix--original-flavour-",
+   "category": "protein-shake",
+   "flavor": "French Vanilla",
+   "size": "1 set",
+   "shortDescription": "A selection of nutritional products designed to give you the support you need to achieve your goals.",
+   "features": [],
+   "compliance": [],
+   "ingredients": "",
+   "allergens": "",
+   "instructions": "",
+   "disclaimer": "",
+   "salesRank": 91,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-158z-my.png",
+     "kind": "pack",
+     "local": "images/pc-158z-my.png",
+     "thumb": "thumbs/pc-158z-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-drinking-shake-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-drinking-shake-pdp.jpg",
+     "thumb": "thumbs/li-woman-drinking-shake-pdp.jpg",
+     "width": 5464,
+     "height": 8192
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/healthy-breakfast-pack-f1-hac-original-flavour-tea-mix-original-flavour-158z",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/healthy-breakfast-pack-f1-hac-original-flavour-tea-mix-original-flavour-158z",
+    "https://www.herbalife.com/en-my/u/products/healthy-breakfast-pack-f1-hac-original-flavour-tea-mix-original-flavour-159z",
+    "https://www.herbalife.com/en-my/u/products/healthy-breakfast-pack-f1-hac-original-flavour-tea-mix-original-flavour-160z"
+   ]
+  },
+  {
+   "sku": "2631",
+   "name": "Herbal Aloe Concentrate Mix",
+   "productId": "1707435147",
+   "productKey": "herbal-aloe-concentrate",
+   "category": "hydration",
+   "flavor": "Mandarin",
+   "size": "473 ml",
+   "shortDescription": "Support your digestive health with the soothing benefits of aloe vera.",
+   "features": [
+    "Made from aloe vera.",
+    "Include the benefits of chamomile.",
+    "Herbal medicine that supplement your needs and help in digestion."
+   ],
+   "compliance": [
+    "This product is certified Halal by Islamic Food and Nutrition Council of America (IFANCA).",
+    "This product is not intended to diagnose, treat, cure or prevent any disease.",
+    "DILULUSKAN",
+    "KKLIU: 0266/2026"
+   ],
+   "ingredients": "Active Ingredients: Aloe barbadensis Concentrate and Matricaria chamomilla Extract.\nPreservatives: Potassium Sorbate 0.1 % and Sodium Benzoate 0.1 %.",
+   "allergens": "",
+   "instructions": "(Adult Dose) Shake well before use. Mix 3 capfuls (15 ml) of Herbal Aloe Concentrate Mix with 120 ml (4 fl.oz.) of water and drink either before or after meal 2 times per day. Refrigerate after opening and use within 30 days.",
+   "disclaimer": "",
+   "salesRank": 2,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-2631-my.png",
+     "kind": "pack",
+     "local": "images/pc-2631-my.png",
+     "thumb": "thumbs/pc-2631-my.png",
+     "width": 1280,
+     "height": 658
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/prepared-product/global/pp-hac-mandarin.png",
+     "kind": "prepared",
+     "local": "images/pp-hac-mandarin.png",
+     "thumb": "thumbs/pp-hac-mandarin.png",
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-drinking-water-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-drinking-water-pdp.jpg",
+     "thumb": "thumbs/li-woman-drinking-water-pdp.jpg",
+     "width": 4466,
+     "height": 2977
+    },
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/nutritional-facts/pn-2631-my.jpg",
+     "kind": "nutrition-facts",
+     "local": "images/pn-2631-my.jpg",
+     "thumb": "thumbs/pn-2631-my.jpg",
+     "width": 700,
+     "height": 763
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/herbal-aloe-concentrate-2631",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/herbal-aloe-concentrate-0006",
+    "https://www.herbalife.com/en-my/u/products/herbal-aloe-concentrate-1065",
+    "https://www.herbalife.com/en-my/u/products/herbal-aloe-concentrate-2631"
+   ]
+  },
+  {
+   "sku": "1065",
+   "name": "Herbal Aloe Concentrate Mix",
+   "productId": "1707435147",
+   "productKey": "herbal-aloe-concentrate",
+   "category": "hydration",
+   "flavor": "Mango",
+   "size": "473 ml",
+   "shortDescription": "Support your digestive health with the soothing benefits of aloe vera.",
+   "features": [
+    "Made from aloe vera.",
+    "Herbal medicine that supplement your needs and help in digestion."
+   ],
+   "compliance": [
+    "This product is certified Halal by Islamic Food and Nutrition Council of America (IFANCA).",
+    "This product is not intended to diagnose, treat, cure or prevent any disease.",
+    "DILULUSKAN",
+    "KKLIU: 0255/2026"
+   ],
+   "ingredients": "Active Ingredients: Aloe barbadensis Concentrate and Matricaria chamomilla Extract.\nPreservatives: Potassium Sorbate 0.1 % and Sodium Benzoate 0.1 %.",
+   "allergens": "",
+   "instructions": "(Adult Dose) Shake well before use. Mix 3 capfuls (15 ml) of Herbal Aloe Concentrate Mix with 120 ml (4 fl.oz.) of water and drink either before or after meal 2 times per day. Refrigerate after opening and use within 30 days.",
+   "disclaimer": "",
+   "salesRank": 19,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-1065-my.png",
+     "kind": "pack",
+     "local": "images/pc-1065-my.png",
+     "thumb": "thumbs/pc-1065-my.png",
+     "width": 1280,
+     "height": 658
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/prepared-product/global/pp-hac-mango.png",
+     "kind": "prepared",
+     "local": "images/pp-hac-mango.png",
+     "thumb": "thumbs/pp-hac-mango.png",
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-drinking-water-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-drinking-water-pdp.jpg",
+     "thumb": "thumbs/li-woman-drinking-water-pdp.jpg",
+     "width": 4466,
+     "height": 2977
+    },
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/nutritional-facts/pn-1065-my.jpg",
+     "kind": "nutrition-facts",
+     "local": "images/pn-1065-my.jpg",
+     "thumb": "thumbs/pn-1065-my.jpg",
+     "width": 700,
+     "height": 204
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/herbal-aloe-concentrate-1065",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/herbal-aloe-concentrate-0006",
+    "https://www.herbalife.com/en-my/u/products/herbal-aloe-concentrate-1065",
+    "https://www.herbalife.com/en-my/u/products/herbal-aloe-concentrate-2631"
+   ]
+  },
+  {
+   "sku": "0006",
+   "name": "Herbal Aloe Concentrate Mix",
+   "productId": "1707435147",
+   "productKey": "herbal-aloe-concentrate",
+   "category": "hydration",
+   "flavor": "Original",
+   "size": "473 ml",
+   "shortDescription": "Support your digestive health with the soothing benefits of aloe vera.",
+   "features": [
+    "Made from aloe vera.",
+    "Herbal medicine that supplement your needs and help in digestion."
+   ],
+   "compliance": [
+    "This product is certified Halal by Islamic Food and Nutrition Council of America (IFANCA).",
+    "This product is not intended to diagnose, treat, cure or prevent any disease.",
+    "DILULUSKAN",
+    "KKLIU: 0255/2026"
+   ],
+   "ingredients": "Active Ingredients: Aloe barbadensis Concentrate.\nPreservatives: Potassium Sorbate 0.1 % and Sodium Benzoate 0.1 %.",
+   "allergens": "",
+   "instructions": "(Adult Dose) Shake well before use. Mix 3 capfuls (15 ml) of Herbal Aloe Concentrate Mix with 120 ml (4 fl.oz.) of water and drink either before or after meal 2 times per day. Refrigerate after opening and use within 30 days.",
+   "disclaimer": "",
+   "salesRank": 8,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-0006-my.png",
+     "kind": "pack",
+     "local": "images/pc-0006-my.png",
+     "thumb": "thumbs/pc-0006-my.png",
+     "width": 1280,
+     "height": 658
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/prepared-product/global/pp-hac-original.png",
+     "kind": "prepared",
+     "local": "images/pp-hac-original.png",
+     "thumb": "thumbs/pp-hac-original.png",
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-drinking-water-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-drinking-water-pdp.jpg",
+     "thumb": "thumbs/li-woman-drinking-water-pdp.jpg",
+     "width": 4466,
+     "height": 2977
+    },
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/nutritional-facts/pn-0006-my.jpg",
+     "kind": "nutrition-facts",
+     "local": "images/pn-0006-my.jpg",
+     "thumb": "thumbs/pn-0006-my.jpg",
+     "width": 700,
+     "height": 170
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/herbal-aloe-concentrate-0006",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/herbal-aloe-concentrate-0006",
+    "https://www.herbalife.com/en-my/u/products/herbal-aloe-concentrate-1065",
+    "https://www.herbalife.com/en-my/u/products/herbal-aloe-concentrate-2631"
+   ]
+  },
+  {
+   "sku": "2565",
+   "name": "Herbal Aloe Strengthening Conditioner",
+   "productId": "1707435198",
+   "productKey": "herbal-aloe-conditioner",
+   "category": "hair-care",
+   "flavor": "",
+   "size": "250 ml",
+   "shortDescription": "Keep your hair strong, healthy and looking great.",
+   "features": [
+    "Hydrolysed wheat protein helps protect, repair and strengthen your hair.",
+    "Leaves hair feeling stronger.*",
+    "Reduces hair breakage. *",
+    "Colour preserving formula.",
+    "No added parabens.",
+    "No added colorants.",
+    "No added sulphate.",
+    "Tested on 4 tresses of cut human hair (each for treatment and non-treatment group). Tresses were subjected to bleaching and perming damage before treated with Herbal Aloe Strengthening Shampoo and Conditioner. Improvement in hair strength was measured by the reduction of hair breakage in a combing test. Tresses treated with Herbal Aloe Strengthening Shampoo and Conditioner had shown a 90% reduction in hair breakage versus untreated tresses in the combing test (Study reference 101110-HL). Individual results may vary."
+   ],
+   "compliance": [],
+   "ingredients": "Water (Aqua), Cetyl Alcohol, Distearoylethyl Dimonium Chloride, Cetearyl Alcohol, Stearamidopropyl Dimethylamine, Fragrance (Parfum), Bis-Hydroxy/Methoxy Amodimethicone, Aloe barbadensis Leaf Juice, Hydrolyzed Wheat Protein, Behentrimonium Chloride (Hair Conditioning Agent), Yucca schidigera Leaf/Root/Stem Extract, Silybum marianum Extract, Simmondsia chinensis (Jojoba) Seed Extract, Artemisia tridentata Extract, Salvia hispanica Seed Extract, Agave americana Leaf Extract, Glycerin, Guar Hydroxypropyltrimonium Chloride, Citric Acid, Phenoxyethanol and Ethylhexylglycerin.",
+   "allergens": "",
+   "instructions": "Massage into hair. Leave on for up to three minutes. Rinse thoroughly. For optimal results, use with Herbalife® Herbal Aloe Strengthening Shampoo.\nCaution: For external use only. Keep out of reach of children. Avoid contact with eyes. If contact occurs, rinse eyes thoroughly with water. Discontinue if signs of irritation or rash occurs.",
+   "disclaimer": "",
+   "salesRank": 51,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-2565-my.png",
+     "kind": "pack",
+     "local": "images/pc-2565-my.png",
+     "thumb": "thumbs/pc-2565-my.png",
+     "width": 1280,
+     "height": 658
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-combing-hair-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-combing-hair-pdp.jpg",
+     "thumb": "thumbs/li-woman-combing-hair-pdp.jpg",
+     "width": 1920,
+     "height": 1280
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/herbal-aloe-conditioner-2565",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/herbal-aloe-conditioner-2565"
+   ]
+  },
+  {
+   "sku": "2564",
+   "name": "Herbal Aloe Strengthening Shampoo",
+   "productId": "1707435196",
+   "productKey": "herbal-aloe-shampoo",
+   "category": "hair-care",
+   "flavor": "",
+   "size": "250 ml",
+   "shortDescription": "Gently invigorate your hair and leave it feeling healthy and strong.",
+   "features": [
+    "Hydrolysed wheat protein helps protect, repair and strengthen your hair.",
+    "Leaves hair feeling stronger.*",
+    "Reduces hair breakage.*",
+    "Colour preserving formula.",
+    "No added parabens.",
+    "No added colorants.",
+    "No added sulphate.",
+    "Tested on 4 tresses of cut human hair (each for treatment and non-treatment group). Tresses were subjected to bleaching and perming damage before treated with Herbal Aloe Strengthening Shampoo and Conditioner. Improvement in hair strength was measured by the reduction of hair breakage in a combing test. Tresses treated with Herbal Aloe Strengthening Shampoo and Conditioner had shown a 90% reduction in hair breakage versus untreated tresses in the combing test (Study reference 101110-HL). Individual results may vary.“"
+   ],
+   "compliance": [],
+   "ingredients": "Water (Aqua), Sodium Cocoyl Isethionate, Cocamidopropyl Betaine, Fragrance (Parfum), Aloe barbadensis Leaf Juice, Hydrolyzed Wheat Protein, Yucca schidigera Leaf/Root/Stem Extract, Silybum marianum Extract, Simmondsia chinensis (Jojoba) Seed Extract, Artemisia tridentata Extract, Salvia hispanica Seed Extract, Agave americana Leaf Extract, Glycerin, Guar Hydroxypropyltrimonium Chloride, Silicone Quaternium-16, Undeceth-11, Butyloctanol, Undeceth-5, Glycol Distearate, Laureth-4, PEG-150 Distearate, Citric Acid, Triethanolamine, Phenoxyethanol and Ethylhexylglycerin.",
+   "allergens": "",
+   "instructions": "Apply, lather, rinse. For optimal results, use with Herbalife® Herbal Aloe Strengthening Conditioner.\nCaution: For external use only. Keep out of reach of children. Avoid contact with eyes. If contact occurs, rinse eyes thoroughly with water. Discontinue if signs of irritation or rash occur.",
+   "disclaimer": "",
+   "salesRank": 31,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-2564-my.png",
+     "kind": "pack",
+     "local": "images/pc-2564-my.png",
+     "thumb": "thumbs/pc-2564-my.png",
+     "width": 1280,
+     "height": 658
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-combing-hair-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-combing-hair-pdp.jpg",
+     "thumb": "thumbs/li-woman-combing-hair-pdp.jpg",
+     "width": 1920,
+     "height": 1280
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/herbal-aloe-shampoo-2564",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/herbal-aloe-shampoo-2564"
+   ]
+  },
+  {
+   "sku": "044K",
+   "name": "Herbal Retreat Powder",
+   "productId": "1770745878",
+   "productKey": "herbal-retreat-powder",
+   "category": "general-health",
+   "flavor": "Peppermint",
+   "size": "48 g",
+   "shortDescription": "Herbalife Herbal Retreat Powder helps support those who have sleep difficulties or those who want to maintain their overall wellness.",
+   "features": [
+    "Herbalife Herbal Retreat Powder helps support those who have sleep difficulties or those who want to maintain their overall wellness.",
+    "It is specially formulated with herbal blend of lemon balm, chamomile, lavender and passionflower.",
+    "It has no added caffeine, making it perfect for you to embrace soothing tranquility at any time of the day or night."
+   ],
+   "compliance": [],
+   "ingredients": "Lemon Balm Extract (Folium Melissa officinalis) 470mg, Chamomile Extract (Flos Chamomilla recutita) 20mg, Lavender Extract (Flos Lavandula angustifolia) 20mg, Passion Flower Extract (Aerial Passiflora incarnata) 20mg\n*Halal certified by Islamic Food and Nutrition Council of America",
+   "allergens": "",
+   "instructions": "Mix 1 scoop of Herbal Retreat Powder to 180-350ml of hot water and stir well.",
+   "disclaimer": "This product is not intended to diagnose, treat or cure any disease.",
+   "salesRank": 999999,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-044k-my.png",
+     "kind": "pack",
+     "local": "images/pc-044k-my.png",
+     "thumb": "thumbs/pc-044k-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/global-reusable-assets/images/pp-rt-pm.png",
+     "kind": "extra",
+     "local": "images/pp-rt-pm.png",
+     "thumb": "thumbs/pp-rt-pm.png",
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-drinking-tea-reading-a-book.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-drinking-tea-reading-a-book.jpg",
+     "thumb": "thumbs/li-woman-drinking-tea-reading-a-book.jpg",
+     "width": 900,
+     "height": 800
+    },
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/nutritional-facts/pn-044k-my.jpg",
+     "kind": "nutrition-facts",
+     "local": "images/pn-044k-my.jpg",
+     "thumb": "thumbs/pn-044k-my.jpg",
+     "width": 700,
+     "height": 458
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/herbal-retreat-powder-peppermint-48-g-044k",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/herbal-retreat-powder-peppermint-48-g-044k"
+   ]
+  },
+  {
+   "sku": "1463",
+   "name": "Herbalife24® CR 7 Drive",
+   "productId": "1707435140",
+   "productKey": "herbalife24-cr7-drive",
+   "category": "sports-performance",
+   "flavor": "Acai Berry",
+   "size": "810 g",
+   "shortDescription": "Rapidly fuel your workouts and enhance hydration.",
+   "features": [
+    "To replace electrolytes lost resulting from sweating after strenuous physical activity.",
+    "Vitamin B1 is needed for the release of energy from carbohydrates.",
+    "Lightly flavoured and easy to make.",
+    "Contains natural purple carrots & grape colours.",
+    "Prohibited substance tested."
+   ],
+   "compliance": [],
+   "ingredients": "Dextrose, Sugar, Maltodextrin, Acidity Regulator (Citric Acid), Isomaltulose, Sodium\nCitrate (4%), Magnesium Citrate (3 %), Potassium Citrate (2%), Natural Flavouring Substances, Natural Purple Carrot Colour, Natural Grape Colour, Vitamin B12 and Vitamin B1.",
+   "allergens": "",
+   "instructions": "Mix one scoop (13.5g) of Herbalife24® CR7 Drive with 250 ml of water.",
+   "disclaimer": "",
+   "salesRank": 38,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-1463-my.png",
+     "kind": "pack",
+     "local": "images/pc-1463-my.png",
+     "thumb": "thumbs/pc-1463-my.png",
+     "width": 1280,
+     "height": 658
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/prepared-product/global/pp-h24cr7d-acai-berry.png",
+     "kind": "prepared",
+     "local": "images/pp-h24cr7d-acai-berry.png",
+     "thumb": "thumbs/pp-h24cr7d-acai-berry.png",
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-yoga-drinking-juice-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-yoga-drinking-juice-pdp.jpg",
+     "thumb": "thumbs/li-woman-yoga-drinking-juice-pdp.jpg",
+     "width": 1200,
+     "height": 800
+    },
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/nutritional-facts/pn-1463-my.jpg",
+     "kind": "nutrition-facts",
+     "local": "images/pn-1463-my.jpg",
+     "thumb": "thumbs/pn-1463-my.jpg",
+     "width": 700,
+     "height": 481
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/herbalife24-cr7-drive-1463",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/herbalife24-cr7-drive-1463"
+   ]
+  },
+  {
+   "sku": "1521",
+   "name": "Herbalife24® Formula 1 Sport",
+   "productId": "1707435142",
+   "productKey": "herbalife24-formula-1-sport",
+   "category": "protein-boost",
+   "flavor": "Vanilla Cream",
+   "size": "524 g",
+   "shortDescription": "A nutritious meal choice for active people and athletes that contains milk protein.",
+   "features": [
+    "95 calories.",
+    "1 grams of protein, which helps build and repair body tissues.",
+    "8 grams of carbohydrate blend.",
+    "850 milligrams of L-Glutamine.",
+    "Riboflavin and niacin for the release of energy from carbohydrates, fat and protein.",
+    "Contains 14 vitamins & minerals.",
+    "Prohibited substance tested."
+   ],
+   "compliance": [],
+   "ingredients": "Milk Protein (43%), Fructose, Sucrose, Safflower Oil, Inulin, Dextrin, Thickeners (Guar Gurn, Xanthan Gum, Carrageenan Gum), L-Glutamine, Potassium Phosphate, Flavouring Substances, Emulsifier (Lecithin), Magnesium Oxide, Sodium Chloride, Ascorbic Acid, Beta-Carotene, Ferrous Fumarate, Citrus Pectin, Blueberry Juice Concentrate Powder, Pomegranate Juice Powder, Anticaking Agent (Silicon Dioxide), Dl-Alpha-Tocopherol, Niacinamide, Papaya Fruit Powder, Parsley Leaf Powder, Zinc Oxide, Calcium-D-Pantothenate, Manganese Carbonate, Vitamins Mix (Lecithin, Ascorbyl Palmitate, Dl-Alpha-Tocopherol), Cupric Citrate, Cholecalciferol, Pyridoxine Hydrochloride, Folic Acid, Riboflavin, Potassium Iodide, Sodium Selenite And Biotin.",
+   "allergens": "CONTAINS MILK AND SOY. MAY CONTAIN GLUTEN.",
+   "instructions": "Gently shake the canister prior to each use as contents may settle. Blend or stir two scoops (26 g) of Herbalife24® Formula 1 Sport with 250 ml of water or nonfat milk. Create your own Formula 1 Sport recipes by mixing with fresh fruit and ice.",
+   "disclaimer": "",
+   "salesRank": 23,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-1521-my.png",
+     "kind": "pack",
+     "local": "images/pc-1521-my.png",
+     "thumb": "thumbs/pc-1521-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/prepared-product/global/pp-h24f1s-vanilla.png",
+     "kind": "prepared",
+     "local": "images/pp-h24f1s-vanilla.png",
+     "thumb": "thumbs/pp-h24f1s-vanilla.png",
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-yoga-drinking-juice-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-yoga-drinking-juice-pdp.jpg",
+     "thumb": "thumbs/li-woman-yoga-drinking-juice-pdp.jpg",
+     "width": 1200,
+     "height": 800
+    },
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/nutritional-facts/pn-1521-my.jpg",
+     "kind": "nutrition-facts",
+     "local": "images/pn-1521-my.jpg",
+     "thumb": "thumbs/pn-1521-my.jpg",
+     "width": 700,
+     "height": 534
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/herbalife24-formula-1-sport-1521",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/herbalife24-formula-1-sport-1521"
+   ]
+  },
+  {
+   "sku": "1459",
+   "name": "Herbalife24® RS Pro",
+   "productId": "1707435144",
+   "productKey": "herbalife24-rebuild-strength",
+   "category": "protein-boost",
+   "flavor": "Chocolate",
+   "size": "990 g",
+   "shortDescription": "Refuel with a high-protein post-workout shake that supports muscle growth and recovery.",
+   "features": [
+    "Delivers tri-core protein-amino blend (free amino acids, whey and casein protein) to maintain lean muscle mass and support recovery.",
+    "Nutritious blend of carbohydrates and protein.",
+    "Contains branched-chain amino acids (L-leucine, Isoleucine & Valine), L-glutamine and antioxidant vitamins C and E."
+   ],
+   "compliance": [],
+   "ingredients": "Milk Protein Concentrate (32%), Whey Protein Concentrate (23%), Fructose, Sugar, Maltodextrin, L-Glutamine, Whey Protein Isolate (3%), Cocoa Powder, Potassium, Sea Salt, High Oleic Sunflower Oil, Instantized Branched Chain Amino Acids (BCAA), Flavouring Substances, Calcium Caseinate, Anticaking Agent (Silicon Dioxide), Magnesium, Thickener (Guar Gum), Vitamin C, Vitamin E, Stevia Extract, Iron, Vitamin B12, Vitamin B6 and Vitamin B1.",
+   "allergens": "CONTAINS MILK AND SOY. MAY CONTAIN GLUTEN.",
+   "instructions": "Mix two scoops (about 49.5 g) of Herbalife24® RS Pro with 240 ml of water or liquid of your choice. Shake vigorously. Consume one shake per day within 30 minutes following physical activity.",
+   "disclaimer": "",
+   "salesRank": 35,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-1459-my.png",
+     "kind": "pack",
+     "local": "images/pc-1459-my.png",
+     "thumb": "thumbs/pc-1459-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/prepared-product/global/pp-h24rs-chocolate.png",
+     "kind": "prepared",
+     "local": "images/pp-h24rs-chocolate.png",
+     "thumb": "thumbs/pp-h24rs-chocolate.png",
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-drink-shake-kitchen-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-drink-shake-kitchen-pdp.jpg",
+     "thumb": "thumbs/li-woman-drink-shake-kitchen-pdp.jpg",
+     "width": 7978,
+     "height": 5321
+    },
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/nutritional-facts/pn-1459-my.jpg",
+     "kind": "nutrition-facts",
+     "local": "images/pn-1459-my.jpg",
+     "thumb": "thumbs/pn-1459-my.jpg",
+     "width": 700,
+     "height": 987
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/herbalife24-rebuild-strength-1459",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/herbalife24-rebuild-strength-1459"
+   ]
+  },
+  {
+   "sku": "012K",
+   "name": "High Protein Premix Coffee",
+   "productId": "1757619624",
+   "productKey": "high-protein-premix-coffee",
+   "category": "energy-boost",
+   "flavor": "Café Latte",
+   "size": "308 g",
+   "shortDescription": "Low guilt, high protein.",
+   "features": [
+    "High Protein (15g)",
+    "Essential for growth and development",
+    "Provides amino acids necessary for protein synthesis",
+    "Contributes to tissue building and repair",
+    "Helps maintain muscle mass",
+    "Only 80 kcal",
+    "Supports weight management*",
+    "Caffeine (80mg)",
+    "Provides a gentle energy lift and helps you stay active",
+    "Provides temporary metabolism boost",
+    "Naturally occuring caffeine may help you feel energized"
+   ],
+   "compliance": [],
+   "ingredients": "Whey protein concentrate (86 %), coffee powder (robusta coffee) (12%), flavouring substance, sea salt, coconut oil creamer (coconut oil, maltodextrin, sodium caseinate, mono and di-glycerides of fatty acids, silicon dioxide), sweetening substance (stevia extract).",
+   "allergens": "CONTAINS MILK.\"",
+   "instructions": "With Cold Water\nStep 1: Fill shaker cup with 250ml of cold water\nStep 2: Add 2 scoops (22-23g) of High Protein Premix Coffee\nStep 3: Shake and pour over ice\nWith Warm Water\nStep 1: Fill shaker cup with 250ml of warm water <70°C\nStep 2: Add 2 scoops (22-23g) of High Protein Premix Coffee\nStep 3: Shake\nAlternatively use a blender and blend on low speed.",
+   "disclaimer": "This product is not intended to diagnose, treat or cure any disease.",
+   "salesRank": 999999,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-012k-my.png",
+     "kind": "pack",
+     "local": "images/pc-012k-my.png",
+     "thumb": "thumbs/pc-012k-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-women-enjoying-iced-coffee.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-women-enjoying-iced-coffee.jpg",
+     "thumb": "thumbs/li-women-enjoying-iced-coffee.jpg",
+     "width": 1920,
+     "height": 1337
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/global/li-women-enjoying-iced-coffee.jpg",
+     "kind": "tab",
+     "local": "images/li-women-enjoying-iced-coffee.jpg",
+     "thumb": "thumbs/li-women-enjoying-iced-coffee.jpg",
+     "width": 1920,
+     "height": 1337
+    },
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/nutritional-facts/pn-012k-my.jpg",
+     "kind": "nutrition-facts",
+     "local": "images/pn-012k-my.jpg",
+     "thumb": "thumbs/pn-012k-my.jpg",
+     "width": 700,
+     "height": 1091
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/high-protein-premix-coffee-latte-308g-012k",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/high-protein-premix-coffee-latte-308g-012k"
+   ]
+  },
+  {
+   "sku": "0771",
+   "name": "Hydrating Eye Cream",
+   "productId": "1707435186",
+   "productKey": "herbalife-skin-eye-cream",
+   "category": "skin-care",
+   "flavor": "",
+   "size": "15 ml",
+   "shortDescription": "Improve the fine lines around your eyes while you sleep.",
+   "features": [
+    "Clinically tested to show a significant increase in the skin’s moisture over eight hours.",
+    "No added parabens.",
+    "Dermatologist tested.",
+    "Tested on subjects, measuring skin moisture levels at eight-hour intervals. Skin of 100% of subjects showed significantly higher moisture levels over baseline after eight hours."
+   ],
+   "compliance": [],
+   "ingredients": "Water (Aqua), Tridecyl Stearate, Butylene Glycol, Glycerin, Macadamia ternifolia Seed Oil, Hydrogenated Lecithin, Cetyl Alcohol, Cetearyl Alcohol, Niacinamide, Dimethicone, Behenyl Alcohol, Ascorbyl Glucoside, Tocopheryl Acetate, Aloe barbadensis Leaf Juice, Cucumis sativus (Cucumber) Fruit Extract, Camellia sinensis Leaf Extract, Palmitoyl Oligopeptide, Palmitoyl Tetrapeptide-7, Tribehenin, Panthenol, Squalane, Caprylic/ Capric Triglyceride, Polysorbate 60, Polysorbate 20, Carbomer, Triethanolamine, Citric Acid, Sodium Citrate, Tetrasodium EDTA, Ethylhexylglycerin, Hexylene Glycol, Caprylyl Glycol and Phenoxyethanol.",
+   "allergens": "",
+   "instructions": "Gently pat a small amount around the eye area.\nCaution: Keep out of reach of children. For external use only. Avoid direct contact with eyes.",
+   "disclaimer": "",
+   "salesRank": 83,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-0771-my.png",
+     "kind": "pack",
+     "local": "images/pc-0771-my.png",
+     "thumb": "thumbs/pc-0771-my.png",
+     "width": 1280,
+     "height": 658
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-applying-eye-cream-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-applying-eye-cream-pdp.jpg",
+     "thumb": "thumbs/li-woman-applying-eye-cream-pdp.jpg",
+     "width": 1920,
+     "height": 1280
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/herbalife-skin-eye-cream-0771",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/herbalife-skin-eye-cream-0771"
+   ]
+  },
+  {
+   "sku": "145K",
+   "name": "ImmuLift",
+   "productId": "1723073523",
+   "productKey": "best-defense",
+   "category": "general-health",
+   "flavor": "Blackcurrant",
+   "size": "10 x 3.7g",
+   "shortDescription": "Your Shield For Better Resilience.",
+   "features": [
+    "EpiCor®",
+    "Beta-glucan from yeast may help to support the immune system associated with colds.*",
+    "Vitamin C",
+    "Enhance iron absorption from food.",
+    "Vitamin D",
+    "Helps body utilize calcium and phosphorus.",
+    "Zinc",
+    "Essential for growth.",
+    "Amount recommended for claim e­ect is 0.2g per day.",
+    "EpiCor® is a registered trademark of Cargill, Inc."
+   ],
+   "compliance": [],
+   "ingredients": "Maltodextrin, EpiCor® dried fermentate (contains beta-glucan from yeast, 946mg/100g) (13.5%), elderberry fruit extract powder (6.6%), acidity regulator (citric acid), thickener (acacia gum), flavouring substance, ascorbic acid, stevia extract, red beet juice (colour), zinc gluconate, selenium yeast, anticaking agent (silicon dioxide), vitamin D3.\n* Halal certified by Islamic Food and Nutrition Council of America.",
+   "allergens": "",
+   "instructions": "Dissolve one sachet into a glass (240ml) of warm or cold water or add it into your favourite shake, juice, or beverage.",
+   "disclaimer": "This product is not intended to diagnose, treat or cure any disease.",
+   "salesRank": 21,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-145k-my.png",
+     "kind": "pack",
+     "local": "images/pc-145k-my.png",
+     "thumb": "thumbs/pc-145k-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/prepared-product/global/pp-ie-be.png",
+     "kind": "prepared",
+     "local": "images/pp-ie-be.png",
+     "thumb": "thumbs/pp-ie-be.png",
+     "width": 1948,
+     "height": 1000
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-couple-preparing-inmulift-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-couple-preparing-inmulift-pdp.jpg",
+     "thumb": "thumbs/li-couple-preparing-inmulift-pdp.jpg",
+     "width": 1200,
+     "height": 800
+    },
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/nutritional-facts/pn-145k-my.jpg",
+     "kind": "nutrition-facts",
+     "local": "images/pn-145k-my.jpg",
+     "thumb": "thumbs/pn-145k-my.jpg",
+     "width": 700,
+     "height": 947
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/immulift-blackcurrant-10-x-3-7g-145k",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/immulift-blackcurrant-10-x-3-7g-145k"
+   ]
+  },
+  {
+   "sku": "0768",
+   "name": "Line Minimizing Serum",
+   "productId": "1707435177",
+   "productKey": "herbalife-skin-serum",
+   "category": "skin-care",
+   "flavor": "",
+   "size": "30 ml",
+   "shortDescription": "Diminish the appearance of fine lines and wrinkles.",
+   "features": [
+    "AM/PM use helps maximize your results.",
+    "Reduces the appearance of fine lines and wrinkles.",
+    "No added paraben.",
+    "Dermatologist tested."
+   ],
+   "compliance": [],
+   "ingredients": "Water (Aqua), Glycerin, Caprylic/ Capric Triglyceride, Dimethicone, Cyclopentasiloxane, Niacinamide, Caffeine, Butylene Glycol, Cetyl Alcohol, Polysorbate 20, Aloe barbadensis Leaf Juice, Ascorbyl Glucoside, Tocopheryl Acetate, Castanea sativa (Chestnut) Seed Extract, Acetyl Octapeptide-3, Sodium Hyaluronate, Hydrolyzed Wheat Protein, Jojoba Esters, Cyclohexasiloxane, Dimethicone Crosspolymer, Dimethiconol, Glyceryl Stearate, PEG-100 Stearate, Neopentyl Glycol Dicaprylate Dicaprate, Lecithin, Xanthan Gum, Carbomer, Allantoin, Triethanolamine, Tetrasodium EDTA, Sodium Citrate, Citric Acid, Fragrance (Parfum), Ethylhexylglycerin, Hexylene Glycol, Caprylyl Glycol and Phenoxyethanol.",
+   "allergens": "",
+   "instructions": "Apply after cleanser and toner and before moisturizer. Use AM and PM.\nCaution: Keep out of reach of children. For external use only. Avoid direct contact with eyes.",
+   "disclaimer": "",
+   "salesRank": 48,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-0768-my.png",
+     "kind": "pack",
+     "local": "images/pc-0768-my.png",
+     "thumb": "thumbs/pc-0768-my.png",
+     "width": 1280,
+     "height": 658
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-applying-serum-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-applying-serum-pdp.jpg",
+     "thumb": "thumbs/li-woman-applying-serum-pdp.jpg",
+     "width": 1920,
+     "height": 1280
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/herbalife-skin-serum-0768",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/herbalife-skin-serum-0768"
+   ]
+  },
+  {
+   "sku": "2864",
+   "name": "Mixed Fibres with Inulin Powder Drink",
+   "productId": "1707435149",
+   "productKey": "active-fiber-complex",
+   "category": "digestive-health",
+   "flavor": "Apple",
+   "size": "210 g",
+   "shortDescription": "Support the growth of friendly intestinal bacteria and digestion.",
+   "features": [
+    "Provides a good source of soluble and insoluble dietary fibre.",
+    "Each serving provides 5 grams of the recommended 20-30 grams daily intake of dietary fibre.",
+    "Enjoy it with water or add to your favourite shake, juice or tea."
+   ],
+   "compliance": [],
+   "ingredients": "Sugarcane Fibre (33%), Dextrin, Soy Fibre (16%), Inulin (8%), Flavouring Substance, Acidity Regulator (Citric Acid), Citrus Fibre (4%), Thickener (Sodium Carboxymethylcellulose), Sucralose, Anticaking Agent (Silicon Dioxide), Maltodextrin, Caramel Colour and Beet Juice (Colour).",
+   "allergens": "CONTAINS SOYBEAN.",
+   "instructions": "Mix one scoop (7 g) of Herbalife® Mixed Fibres with Inulin Powder Drink with 240 ml of water or to taste. Take 1 to 2 times daily as part of your dietary fibre source.",
+   "disclaimer": "",
+   "salesRank": 5,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-2864-my.png",
+     "kind": "pack",
+     "local": "images/pc-2864-my.png",
+     "thumb": "thumbs/pc-2864-my.png",
+     "width": 1280,
+     "height": 658
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/prepared-product/global/pp-afc-apple.png",
+     "kind": "prepared",
+     "local": "images/pp-afc-apple.png",
+     "thumb": "thumbs/pp-afc-apple.png",
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-relaxing-home-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-relaxing-home-pdp.jpg",
+     "thumb": "thumbs/li-woman-relaxing-home-pdp.jpg",
+     "width": 1920,
+     "height": 1280
+    },
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/nutritional-facts/pn-2864-my.jpg",
+     "kind": "nutrition-facts",
+     "local": "images/pn-2864-my.jpg",
+     "thumb": "thumbs/pn-2864-my.jpg",
+     "width": 700,
+     "height": 339
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/active-fiber-complex-2864",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/active-fiber-complex-2864"
+   ]
+  },
+  {
+   "sku": "2865",
+   "name": "Mixed Fibres with Inulin Powder Drink",
+   "productId": "1707435149",
+   "productKey": "active-fiber-complex",
+   "category": "digestive-health",
+   "flavor": "Original",
+   "size": "210 g",
+   "shortDescription": "Support the growth of friendly intestinal bacteria and digestion.",
+   "features": [
+    "Provides a good source of soluble and insoluble dietary fibre.",
+    "Each serving provides 5 grams of the recommended 20-30 grams daily intake of dietary fibre.",
+    "Enjoy it with water or add to your favourite shake, juice or tea."
+   ],
+   "compliance": [],
+   "ingredients": "Sugarcane Fibre (33%), Dextrin, Soy Fibre (16%), Inulin (8%), Flavouring Substance, Acidity Regulator (Citric Acid), Citrus Fibre (4%), Thickener (Sodium Carboxymethylcellulose), Sucralose, Anticaking Agent (Silicon Dioxide), Maltodextrin, Caramel Colour and Beet Juice (Colour).",
+   "allergens": "CONTAINS SOYBEAN.",
+   "instructions": "Mix one scoop (7 g) of Herbalife® Mixed Fibres with Inulin Powder Drink with 240 ml of water or to taste. Take 1 to 2 times daily as part of your dietary fibre source.",
+   "disclaimer": "This product is not intended to diagnose, treat, cure or prevent any disease.",
+   "salesRank": 999999,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-2865-my.png",
+     "kind": "pack",
+     "local": "images/pc-2865-my.png",
+     "thumb": "thumbs/pc-2865-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/prepared-product/global/pp-afc-un.png",
+     "kind": "prepared",
+     "local": "images/pp-afc-un.png",
+     "thumb": "thumbs/pp-afc-un.png",
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-drinking-herbal-aloe-in-the-kitchen.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-drinking-herbal-aloe-in-the-kitchen.jpg",
+     "thumb": "thumbs/li-woman-drinking-herbal-aloe-in-the-kitchen.jpg",
+     "width": 900,
+     "height": 800
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/apac/images/li-woman-relaxing-home.jpg",
+     "kind": "tab",
+     "local": "images/li-woman-relaxing-home.jpg",
+     "thumb": "thumbs/li-woman-relaxing-home.jpg",
+     "width": 1920,
+     "height": 1280
+    },
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/nutritional-facts/pn-2865-my.jpg",
+     "kind": "nutrition-facts",
+     "local": "images/pn-2865-my.jpg",
+     "thumb": "thumbs/pn-2865-my.jpg",
+     "width": 700,
+     "height": 334
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/active-fiber-complex-original-2865",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/active-fiber-complex-2864",
+    "https://www.herbalife.com/en-my/u/products/active-fiber-complex-original-2865"
+   ]
+  },
+  {
+   "sku": "3115",
+   "name": "Multivitamin & Minerals",
+   "productId": "1707435133",
+   "productKey": "formula-2-multivitamin-complex",
+   "category": "vitamins-supplements",
+   "flavor": "",
+   "size": "90 Tablets",
+   "shortDescription": "Fill in nutritional gaps with this daily nutritional support.",
+   "features": [
+    "Support healthy body.",
+    "Support energy metabolism.",
+    "Provide antioxidant protection and support body function."
+   ],
+   "compliance": [
+    "This product is certified Halal by Islamic Food and Nutrition Council of America (IFANCA).",
+    "This product is not intended to diagnose, treat, cure or prevent any disease.",
+    "DILULUSKAN",
+    "KKLIU: 0177/2026"
+   ],
+   "ingredients": "Active Ingredients: Calcium Carbonate, Magnesium Oxide, Ascorbic Acid, Potassium Chloride, Niacinamide, Zinc Gluconate, DL-Alpha Tocopherol Acetate, Pyridoxine Hydrochloride, Biotin, Thiamine Mononitrate, D-Calcium Pantothenate, Riboflavin, Ferrous Fumarate, Selenomethionine, Chromium Chloride, Beta-Carotene, Manganese Sulfate, Choline Bitartrate, Inositol, Potassium Iodide, Folic Acid, Cholecalciferol, Copper Sulfate and Cyanocobalamin.\nSource of Vitamin D: Ovine.",
+   "allergens": "",
+   "instructions": "(Adult Dose) Take 1 tablet three times a day with meals.",
+   "disclaimer": "",
+   "salesRank": 28,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-3115-my.png",
+     "kind": "pack",
+     "local": "images/pc-3115-my.png",
+     "thumb": "thumbs/pc-3115-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-couple-making-sushi-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-couple-making-sushi-pdp.jpg",
+     "thumb": "thumbs/li-couple-making-sushi-pdp.jpg",
+     "width": 1920,
+     "height": 1281
+    },
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/nutritional-facts/pn-3115-my.jpg",
+     "kind": "nutrition-facts",
+     "local": "images/pn-3115-my.jpg",
+     "thumb": "thumbs/pn-3115-my.jpg",
+     "width": 700,
+     "height": 374
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/formula-2-multivitamin-complex-3115",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/formula-2-multivitamin-complex-3115"
+   ]
+  },
+  {
+   "sku": "3150",
+   "name": "Niteworks",
+   "productId": "1707435156",
+   "productKey": "niteworks",
+   "category": "general-health",
+   "flavor": "Lemon",
+   "size": "150 g",
+   "shortDescription": "Supports a healthy body and maintains general health.",
+   "features": [
+    "Contains L-Arginine which is beneficial to health†.",
+    "Contains Taurine, an amino acid which helps to maintain healthy body.",
+    "Contains vitamins C and E to provide antioxidant support."
+   ],
+   "compliance": [
+    "This product is certified Halal by Islamic Food and Nutrition Council of America (IFANCA).",
+    "This product is not intended to diagnose, treat, cure or prevent any disease.",
+    "†Arginine is not recommended for patients following heart attack. Consult a physician before using this product.",
+    "This is a supplement product advertisement.",
+    "DILULUSKAN",
+    "KKLIU: 0328/2026"
+   ],
+   "ingredients": "Active ingredients: L-Arginine, Vitamin C, Vitamin E, Taurine, L-Citrulline and folic acid",
+   "allergens": "",
+   "instructions": "(Adult Dose): Mix one scoop (one tsp. or about 5 g) of Herbalife® NW Formula Powder Mix in 180 ml of cold water once daily. May also be mixed with sparkling water or juice. It is recommended to consume NW Formula Powder Mix at night or before bedtime.\nPRECAUTION: Arginine is not recommended for patients following a heart attack. Please consult your doctor or pharmacist before using this product if you are on other medicines.",
+   "disclaimer": "",
+   "salesRank": 6,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-3150-my.png",
+     "kind": "pack",
+     "local": "images/pc-3150-my.png",
+     "thumb": "thumbs/pc-3150-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/prepared-product/global/pp-nw-lemon.png",
+     "kind": "prepared",
+     "local": "images/pp-nw-lemon.png",
+     "thumb": "thumbs/pp-nw-lemon.png",
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-man-heart-hand-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-man-heart-hand-pdp.jpg",
+     "thumb": "thumbs/li-man-heart-hand-pdp.jpg",
+     "width": 1200,
+     "height": 801
+    },
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/nutritional-facts/pn-3150-my.jpg",
+     "kind": "nutrition-facts",
+     "local": "images/pn-3150-my.jpg",
+     "thumb": "thumbs/pn-3150-my.jpg",
+     "width": 700,
+     "height": 234
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/niteworks-3150",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/niteworks-3150"
+   ]
+  },
+  {
+   "sku": "0065",
+   "name": "Omega 3 Fish Oil",
+   "productId": "1707435154",
+   "productKey": "herbalifeline",
+   "category": "general-health",
+   "flavor": "",
+   "size": "60 Softgels",
+   "shortDescription": "Supports a healthy body and maintains general health.",
+   "features": [
+    "Contains EPA and DHA Omega-3 fatty acids to help maintain a healthy body, as part of a balanced and varied diet."
+   ],
+   "compliance": [
+    "This product is certified Halal by Islamic Food and Nutrition Council of America (IFANCA).",
+    "This product is not intended to diagnose, treat, cure or prevent any disease.",
+    "DILULUSKAN",
+    "KKLIU: 0327/2026"
+   ],
+   "ingredients": "Active Ingredients: Fish Oil.\nSource of gelatin: Bovine\nActive ingredient derived from seafood.",
+   "allergens": "",
+   "instructions": "(Adult Dose) Take 1 softgel, two to three times per day, preferably with a meal.",
+   "disclaimer": "",
+   "salesRank": 11,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-0065-my.png",
+     "kind": "pack",
+     "local": "images/pc-0065-my.png",
+     "thumb": "thumbs/pc-0065-my.png",
+     "width": 1280,
+     "height": 658
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-couple-aloe-drink-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-couple-aloe-drink-pdp.jpg",
+     "thumb": "thumbs/li-couple-aloe-drink-pdp.jpg",
+     "width": 1920,
+     "height": 1363
+    },
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/nutritional-facts/pn-0065-my.jpg",
+     "kind": "nutrition-facts",
+     "local": "images/pn-0065-my.jpg",
+     "thumb": "thumbs/pn-0065-my.jpg",
+     "width": 700,
+     "height": 370
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/herbalifeline-0065",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/herbalifeline-0065"
+   ]
+  },
+  {
+   "sku": "0766",
+   "name": "Polishing Citrus Cleanser (Normal to Oily Skin)",
+   "productId": "1707435172",
+   "productKey": "herbalife-skin-citrus-cleanser",
+   "category": "skin-care",
+   "flavor": "",
+   "size": "150 ml",
+   "shortDescription": "A gentle citrus-infused cleansing gel with polishing jojoba beads.",
+   "features": [
+    "Vibrantly-scented cleanser with hints of juicy orange and grapefruit.",
+    "Perfect for normal to oily skin.",
+    "Light gel formula with microbeads.",
+    "Leaves your skin feeling amazingly refreshed.",
+    "No added parabens.",
+    "No added sulfates.",
+    "Dermatologist tested."
+   ],
+   "compliance": [],
+   "ingredients": "Water (Aqua), Decyl Glucoside, Cocamidopropyl Betaine, Acrylates Copolymer, Triethanolamine, Niacinamide, Ascorbyl Glucoside, Tocopheryl Acetate, Aloe barbadensis Leaf Juice, Citrus aurantium dulcis (Orange) Oil, Citrus grandis (Grapefruit) Peel Oil, Sodium Cocoyl Apple Amino Acids, Sodium PCA, Jojoba Esters, Salicylic Acid, Glycolic Acid, Lactic Acid, Glycol Distearate, Steareth-4, Sodium Citrate, Citric Acid, Sodium Chloride, Disodium EDTA, Ethylhexylglycerin, Hexylene Glycol, Caprylyl Glycol, Phenoxyethanol and Chromium Oxide Greens.",
+   "allergens": "",
+   "instructions": "Gently massage onto damp skin in a circular motion. Rinse with warm water, pat dry. Follow with toner, serum and moisturizer. Use AM and PM.\nCaution: Keep out of reach of children. For external use only. Avoid direct contact with eyes. Not to be used for children under three years of age.",
+   "disclaimer": "",
+   "salesRank": 41,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-0766-my.png",
+     "kind": "pack",
+     "local": "images/pc-0766-my.png",
+     "thumb": "thumbs/pc-0766-my.png",
+     "width": 1280,
+     "height": 658
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-washing-face-bathroom-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-washing-face-bathroom-pdp.jpg",
+     "thumb": "thumbs/li-woman-washing-face-bathroom-pdp.jpg",
+     "width": 4000,
+     "height": 2667
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/herbalife-skin-citrus-cleanser-0766",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/herbalife-skin-citrus-cleanser-0766"
+   ]
+  },
+  {
+   "sku": "0899",
+   "name": "Protective Moisturizer SPF30/PA+++",
+   "productId": "1707435182",
+   "productKey": "herbalife-skin-sunscreen",
+   "category": "skin-care",
+   "flavor": "",
+   "size": "30 ml",
+   "shortDescription": "Shield your skin from ordinary daily sun exposure and moisturize while you're doing it.",
+   "features": [
+    "Contains aloe that has been shown to moisturize the skin.",
+    "Formulated to smooth and soften the skin.",
+    "Helps prevent sunburn.*",
+    "No added parabens.",
+    "Dermatologist tested.",
+    "When use according to label direction & apply continuously."
+   ],
+   "compliance": [],
+   "ingredients": "Water (Aqua), Homosalate, Dibutyl Adipate, Butyl Methoxydibenzoylmethane, Benzophenone-3, Ethylhexyl Salicylate, Butylene Glycol, Octocrylene, Glycerin, Glyceryl Stearate SE, Stearic Acid, Potassium Cetyl Phosphate, Dimethicone, Styrene/Acrylates Copolymer, Niacinamide, Cetearyl Alcohol, Ceteareth-20, Ammonium Acryloyldimethyltaurate/VP Copolymer, Silica, Aloe barbadensis Leaf Juice, Phenoxyethanol, Triethanolamine, Fragrance (Parfum), Caprylyl Glycol, Ascorbyl Glucoside, Ethylhexylglycerin, Hexylene Glycol, Disodium EDTA, Tocopheryl Acetate, Dipotassium Glycyrrhizate, Xanthan Gum, Sodium Citrate and Citric Acid.",
+   "allergens": "",
+   "instructions": "Apply liberally after cleanser, toner and serum. Use AM or before sun exposure.\nCaution: Keep out of reach of children. For external use only. Avoid direct contact with eyes. Do not stay too long in the sun, even while using sunscreen products.",
+   "disclaimer": "",
+   "salesRank": 49,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-0899-my.png",
+     "kind": "pack",
+     "local": "images/pc-0899-my.png",
+     "thumb": "thumbs/pc-0899-my.png",
+     "width": 1280,
+     "height": 658
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-smiling-beach-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-smiling-beach-pdp.jpg",
+     "thumb": "thumbs/li-woman-smiling-beach-pdp.jpg",
+     "width": 1920,
+     "height": 1281
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/herbalife-skin-sunscreen-0899",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/herbalife-skin-sunscreen-0899"
+   ]
+  },
+  {
+   "sku": "0773",
+   "name": "Purifying Mint Clay Mask",
+   "productId": "1707435189",
+   "productKey": "herbalife-skin-face-mask",
+   "category": "skin-care",
+   "flavor": "",
+   "size": "120 ml",
+   "shortDescription": "Tighten and tone your skin with the power of bentonite clay.",
+   "features": [
+    "Clinically tested to improve the appearance of pores after just one use.*",
+    "A hint of spearmint and rosemary uplift your senses while leaving your skin softer and smoother. Prepares skin to better receive the benefits of our serums and moisturizers.",
+    "No added parabens.",
+    "Dermatologist tested.",
+    "Tested on subjects, measuring pore appearance by visual expert grading immediately after application. 95% showed improvement in the appearance of pores immediately after use."
+   ],
+   "compliance": [],
+   "ingredients": "Water (Aqua), Bentonite, Titanium Dioxide, Butylene Glycol, Aloe barbadensis Leaf Juice, Magnesium Aluminum Silicate, Illite, Niacinamide, Xanthan Gum, Ascorbyl Glucoside, Tocopheryl Acetate, Chamomilla recutita (Matricaria) Flower Extract, Rosmarinus officinalis (Rosemary) Leaf Oil, Mentha viridis (Spearmint) Leaf Oil, Lactic Acid, Glycolic Acid, Glycerin, Sodium Citrate, Citric Acid, Ethylhexylglycerin, Hexylene Glycol, Caprylyl Glycol, Phenoxyethanol and Chromium Oxide Greens.",
+   "allergens": "",
+   "instructions": "Apply after cleanser. Allow mask to set for 5-10 minutes, rinse with warm water, pat dry. Follow with serum and moisturizer. Use 1 to 3 times a week, as needed.\nCaution: Keep out of reach of children. For external use only. Avoid direct contact with eyes.",
+   "disclaimer": "",
+   "salesRank": 62,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-0773-my.png",
+     "kind": "pack",
+     "local": "images/pc-0773-my.png",
+     "thumb": "thumbs/pc-0773-my.png",
+     "width": 1280,
+     "height": 658
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-facial-mask-phone-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-facial-mask-phone-pdp.jpg",
+     "thumb": "thumbs/li-woman-facial-mask-phone-pdp.jpg",
+     "width": 1920,
+     "height": 1280
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/herbalife-skin-face-mask-0773",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/herbalife-skin-face-mask-0773"
+   ]
+  },
+  {
+   "sku": "0774",
+   "name": "Replenishing Night Cream",
+   "productId": "1707435191",
+   "productKey": "herbalife-skin-face-cream",
+   "category": "skin-care",
+   "flavor": "",
+   "size": "30 ml",
+   "shortDescription": "A rich, luxurious cream that helps deliver moisture to the skin at night.",
+   "features": [
+    "Clinically tested to show skin’s moisture is doubled for eight hours.†",
+    "Long-term hydration allows you to awaken with softer, smoother skin.†",
+    "No added parabens.",
+    "Dermatologist-tested.",
+    "†Tested on subjects, measuring skin moisture levels at eight-hour intervals. Skin of 100% of subjects showed double the moisture levels over baseline after eight hours."
+   ],
+   "compliance": [],
+   "ingredients": "Water (Aqua), Glycerin, Caprylic/ Capric Triglyceride, Dimethicone, Cyclopentasiloxane, Niacinamide, Caffeine, Butylene Glycol, Cetyl Alcohol, Polysorbate 20, Aloe barbadensis Leaf Juice, Ascorbyl Glucoside, Tocopheryl Acetate, Castanea sativa (Chestnut) Seed Extract, Acetyl Octapeptide-3, Sodium Hyaluronate, Hydrolyzed Wheat Protein, Jojoba Esters, Cyclohexasiloxane, Dimethicone Crosspolymer, Dimethiconol, Glyceryl Stearate, PEG-100 Stearate, Neopentyl Glycol Dicaprylate Dicaprate, Lecithin, Xanthan Gum, Carbomer, Allantoin, Triethanolamine, Tetrasodium EDTA, Sodium Citrate, Citric Acid, Fragrance (Parfum), Ethylhexylglycerin, Hexylene Glycol, Caprylyl Glycol and Phenoxyethanol.",
+   "allergens": "",
+   "instructions": "Apply after cleanser, toner and serum. Use PM.\nCaution: Keep out of reach of children. For external use only. Avoid direct contact with eyes.",
+   "disclaimer": "",
+   "salesRank": 60,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-0774-my.png",
+     "kind": "pack",
+     "local": "images/pc-0774-my.png",
+     "thumb": "thumbs/pc-0774-my.png",
+     "width": 1280,
+     "height": 658
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-moisturizing-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-moisturizing-pdp.jpg",
+     "thumb": "thumbs/li-woman-moisturizing-pdp.jpg",
+     "width": 3000,
+     "height": 2000
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/herbalife-skin-face-cream-0774",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/herbalife-skin-face-cream-0774"
+   ]
+  },
+  {
+   "sku": "0765",
+   "name": "Soothing Aloe Cleanser (Normal to Dry Skin)",
+   "productId": "1707435170",
+   "productKey": "herbalife-skin-aloe-cleanser",
+   "category": "skin-care",
+   "flavor": "",
+   "size": "150 ml",
+   "shortDescription": "A gentle cleanser that will leave your face soft and clean.",
+   "features": [
+    "Aloe vera-based cleanser with a fresh and gentle scent. Perfect for normal to dry skin.",
+    "Silky, soft lather gently removes excess oil, dirt and light makeup from the skin without irritation.",
+    "Aloe vera softens and moisturizes skin.",
+    "No added parabens.",
+    "No added sulfates.",
+    "Dermatologist tested."
+   ],
+   "compliance": [],
+   "ingredients": "Water (Aqua), Cocamidopropyl Betaine, Aloe barbadensis Leaf Juice, Sodium Hydroxypropylsulfonate Laurylglucoside Crosspolymer, Sodium Methyl Cocoyl Taurate, PEG-120 Methyl Glucose Dioleate, Niacinamide, Ascorbyl Glucoside, Tocopheryl Acetate, Chamomilla recutita (Matricaria) Flower Extract, Rosmarinus officinalis (Rosemary) Leaf Extract, Glycerin, Fragrance (Parfum), Sodium Chloride, Sodium Citrate, Citric Acid, Ethylhexylglycerin, Hexylene Glycol, Caprylyl Glycol and Phenoxyethanol.",
+   "allergens": "",
+   "instructions": "Gently massage onto damp skin in a circular motion. Rinse with warm water, pat dry. Follow with toner, serum and moisturizer. Use AM and PM.\nCaution: Keep out of reach of children. For external use only. Avoid direct contact with eyes.",
+   "disclaimer": "",
+   "salesRank": 36,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-0765-my.png",
+     "kind": "pack",
+     "local": "images/pc-0765-my.png",
+     "thumb": "thumbs/pc-0765-my.png",
+     "width": 1280,
+     "height": 658
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-checking-reflection-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-checking-reflection-pdp.jpg",
+     "thumb": "thumbs/li-woman-checking-reflection-pdp.jpg",
+     "width": 1920,
+     "height": 1280
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/herbalife-skin-aloe-cleanser-0765",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/herbalife-skin-aloe-cleanser-0765"
+   ]
+  },
+  {
+   "sku": "2290",
+   "name": "Start Now Pack F1/ F3 Protein Powder/ Tea Mix (Peach 102 g)",
+   "productId": "1707438534",
+   "productKey": "start-now-pack-f1--f3-protein-powder--tea-mix--peach-102-g-",
+   "category": "protein-shake",
+   "flavor": "Capuccino",
+   "size": "1 set",
+   "shortDescription": "A selection of nutritional products designed to give you the support you need to achieve your goals.",
+   "features": [],
+   "compliance": [],
+   "ingredients": "",
+   "allergens": "",
+   "instructions": "",
+   "disclaimer": "",
+   "salesRank": 77,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-2290-my.png",
+     "kind": "pack",
+     "local": "images/pc-2290-my.png",
+     "thumb": "thumbs/pc-2290-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-drinking-shake-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-drinking-shake-pdp.jpg",
+     "thumb": "thumbs/li-woman-drinking-shake-pdp.jpg",
+     "width": 5464,
+     "height": 8192
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2290",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2239",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2286",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2287",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2288",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2289",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2290"
+   ]
+  },
+  {
+   "sku": "2239",
+   "name": "Start Now Pack F1/ F3 Protein Powder/ Tea Mix (Peach 102 g)",
+   "productId": "1707438534",
+   "productKey": "start-now-pack-f1--f3-protein-powder--tea-mix--peach-102-g-",
+   "category": "protein-shake",
+   "flavor": "Cookies N' Cream",
+   "size": "1 set",
+   "shortDescription": "A selection of nutritional products designed to give you the support you need to achieve your goals.",
+   "features": [],
+   "compliance": [],
+   "ingredients": "",
+   "allergens": "",
+   "instructions": "",
+   "disclaimer": "",
+   "salesRank": 999999,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-2239-my.png",
+     "kind": "pack",
+     "local": "images/pc-2239-my.png",
+     "thumb": "thumbs/pc-2239-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-drinking-shake-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-drinking-shake-pdp.jpg",
+     "thumb": "thumbs/li-woman-drinking-shake-pdp.jpg",
+     "width": 5464,
+     "height": 8192
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2239",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2239",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2286",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2287",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2288",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2289",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2290"
+   ]
+  },
+  {
+   "sku": "2287",
+   "name": "Start Now Pack F1/ F3 Protein Powder/ Tea Mix (Peach 102 g)",
+   "productId": "1707438534",
+   "productKey": "start-now-pack-f1--f3-protein-powder--tea-mix--peach-102-g-",
+   "category": "protein-shake",
+   "flavor": "Dutch Chocolate",
+   "size": "1 set",
+   "shortDescription": "A selection of nutritional products designed to give you the support you need to achieve your goals.",
+   "features": [],
+   "compliance": [],
+   "ingredients": "",
+   "allergens": "",
+   "instructions": "",
+   "disclaimer": "",
+   "salesRank": 87,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-2287-my.png",
+     "kind": "pack",
+     "local": "images/pc-2287-my.png",
+     "thumb": "thumbs/pc-2287-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-drinking-shake-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-drinking-shake-pdp.jpg",
+     "thumb": "thumbs/li-woman-drinking-shake-pdp.jpg",
+     "width": 5464,
+     "height": 8192
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2287",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2239",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2286",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2287",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2288",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2289",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2290"
+   ]
+  },
+  {
+   "sku": "2286",
+   "name": "Start Now Pack F1/ F3 Protein Powder/ Tea Mix (Peach 102 g)",
+   "productId": "1707438534",
+   "productKey": "start-now-pack-f1--f3-protein-powder--tea-mix--peach-102-g-",
+   "category": "protein-shake",
+   "flavor": "French Vanilla",
+   "size": "1 set",
+   "shortDescription": "A selection of nutritional products designed to give you the support you need to achieve your goals.",
+   "features": [],
+   "compliance": [],
+   "ingredients": "",
+   "allergens": "",
+   "instructions": "",
+   "disclaimer": "",
+   "salesRank": 99,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-2286-my.png",
+     "kind": "pack",
+     "local": "images/pc-2286-my.png",
+     "thumb": "thumbs/pc-2286-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-drinking-shake-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-drinking-shake-pdp.jpg",
+     "thumb": "thumbs/li-woman-drinking-shake-pdp.jpg",
+     "width": 5464,
+     "height": 8192
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2286",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2239",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2286",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2287",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2288",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2289",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2290"
+   ]
+  },
+  {
+   "sku": "2288",
+   "name": "Start Now Pack F1/ F3 Protein Powder/ Tea Mix (Peach 102 g)",
+   "productId": "1707438534",
+   "productKey": "start-now-pack-f1--f3-protein-powder--tea-mix--peach-102-g-",
+   "category": "protein-shake",
+   "flavor": "Strawberry",
+   "size": "1 set",
+   "shortDescription": "A selection of nutritional products designed to give you the support you need to achieve your goals.",
+   "features": [],
+   "compliance": [],
+   "ingredients": "",
+   "allergens": "",
+   "instructions": "",
+   "disclaimer": "",
+   "salesRank": 98,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-2288-my.png",
+     "kind": "pack",
+     "local": "images/pc-2288-my.png",
+     "thumb": "thumbs/pc-2288-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-drinking-shake-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-drinking-shake-pdp.jpg",
+     "thumb": "thumbs/li-woman-drinking-shake-pdp.jpg",
+     "width": 5464,
+     "height": 8192
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2288",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2239",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2286",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2287",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2288",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2289",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2290"
+   ]
+  },
+  {
+   "sku": "2289",
+   "name": "Start Now Pack F1/ F3 Protein Powder/ Tea Mix (Peach 102 g)",
+   "productId": "1707438534",
+   "productKey": "start-now-pack-f1--f3-protein-powder--tea-mix--peach-102-g-",
+   "category": "protein-shake",
+   "flavor": "Tropical Fruit",
+   "size": "1 set",
+   "shortDescription": "A selection of nutritional products designed to give you the support you need to achieve your goals.",
+   "features": [],
+   "compliance": [],
+   "ingredients": "",
+   "allergens": "",
+   "instructions": "",
+   "disclaimer": "",
+   "salesRank": 999999,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-2289-my.png",
+     "kind": "pack",
+     "local": "images/pc-2289-my.png",
+     "thumb": "thumbs/pc-2289-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-drinking-shake-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-drinking-shake-pdp.jpg",
+     "thumb": "thumbs/li-woman-drinking-shake-pdp.jpg",
+     "width": 5464,
+     "height": 8192
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2289",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2239",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2286",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2287",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2288",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2289",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-peach-100-g-2290"
+   ]
+  },
+  {
+   "sku": "3460",
+   "name": "Start Now Pack F1/F3 Protein Powder/Tea Mix (LH 102 g)",
+   "productId": "1707438537",
+   "productKey": "start-now-pack-f1-f3-protein-powder-tea-mix--lh-102-g-",
+   "category": "protein-shake",
+   "flavor": "Capuccino",
+   "size": "1 set",
+   "shortDescription": "A selection of nutritional products designed to give you the support you need to achieve your goals.",
+   "features": [],
+   "compliance": [],
+   "ingredients": "",
+   "allergens": "",
+   "instructions": "",
+   "disclaimer": "",
+   "salesRank": 68,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-3460-my.png",
+     "kind": "pack",
+     "local": "images/pc-3460-my.png",
+     "thumb": "thumbs/pc-3460-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-drinking-shake-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-drinking-shake-pdp.jpg",
+     "thumb": "thumbs/li-woman-drinking-shake-pdp.jpg",
+     "width": 5464,
+     "height": 8192
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-3460",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-2238",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-3456",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-3457",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-3458",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-3459",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-3460"
+   ]
+  },
+  {
+   "sku": "2238",
+   "name": "Start Now Pack F1/F3 Protein Powder/Tea Mix (LH 102 g)",
+   "productId": "1707438537",
+   "productKey": "start-now-pack-f1-f3-protein-powder-tea-mix--lh-102-g-",
+   "category": "protein-shake",
+   "flavor": "Cookies N' Cream",
+   "size": "1 set",
+   "shortDescription": "A selection of nutritional products designed to give you the support you need to achieve your goals.",
+   "features": [],
+   "compliance": [],
+   "ingredients": "",
+   "allergens": "",
+   "instructions": "",
+   "disclaimer": "",
+   "salesRank": 999999,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-2238-my.png",
+     "kind": "pack",
+     "local": "images/pc-2238-my.png",
+     "thumb": "thumbs/pc-2238-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-drinking-shake-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-drinking-shake-pdp.jpg",
+     "thumb": "thumbs/li-woman-drinking-shake-pdp.jpg",
+     "width": 5464,
+     "height": 8192
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-2238",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-2238",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-3456",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-3457",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-3458",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-3459",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-3460"
+   ]
+  },
+  {
+   "sku": "3457",
+   "name": "Start Now Pack F1/F3 Protein Powder/Tea Mix (LH 102 g)",
+   "productId": "1707438537",
+   "productKey": "start-now-pack-f1-f3-protein-powder-tea-mix--lh-102-g-",
+   "category": "protein-shake",
+   "flavor": "Dutch Chocolate",
+   "size": "1 set",
+   "shortDescription": "A selection of nutritional products designed to give you the support you need to achieve your goals.",
+   "features": [],
+   "compliance": [],
+   "ingredients": "",
+   "allergens": "",
+   "instructions": "",
+   "disclaimer": "",
+   "salesRank": 74,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-3457-my.png",
+     "kind": "pack",
+     "local": "images/pc-3457-my.png",
+     "thumb": "thumbs/pc-3457-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-drinking-shake-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-drinking-shake-pdp.jpg",
+     "thumb": "thumbs/li-woman-drinking-shake-pdp.jpg",
+     "width": 5464,
+     "height": 8192
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-3457",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-2238",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-3456",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-3457",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-3458",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-3459",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-3460"
+   ]
+  },
+  {
+   "sku": "3456",
+   "name": "Start Now Pack F1/F3 Protein Powder/Tea Mix (LH 102 g)",
+   "productId": "1707438537",
+   "productKey": "start-now-pack-f1-f3-protein-powder-tea-mix--lh-102-g-",
+   "category": "protein-shake",
+   "flavor": "French Vanilla",
+   "size": "1 set",
+   "shortDescription": "A selection of nutritional products designed to give you the support you need to achieve your goals.",
+   "features": [],
+   "compliance": [],
+   "ingredients": "",
+   "allergens": "",
+   "instructions": "",
+   "disclaimer": "",
+   "salesRank": 97,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-3456-my.png",
+     "kind": "pack",
+     "local": "images/pc-3456-my.png",
+     "thumb": "thumbs/pc-3456-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-drinking-shake-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-drinking-shake-pdp.jpg",
+     "thumb": "thumbs/li-woman-drinking-shake-pdp.jpg",
+     "width": 5464,
+     "height": 8192
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-3456",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-2238",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-3456",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-3457",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-3458",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-3459",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-3460"
+   ]
+  },
+  {
+   "sku": "3458",
+   "name": "Start Now Pack F1/F3 Protein Powder/Tea Mix (LH 102 g)",
+   "productId": "1707438537",
+   "productKey": "start-now-pack-f1-f3-protein-powder-tea-mix--lh-102-g-",
+   "category": "protein-shake",
+   "flavor": "Strawberry",
+   "size": "1 set",
+   "shortDescription": "A selection of nutritional products designed to give you the support you need to achieve your goals.",
+   "features": [],
+   "compliance": [],
+   "ingredients": "",
+   "allergens": "",
+   "instructions": "",
+   "disclaimer": "",
+   "salesRank": 95,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-3458-my.png",
+     "kind": "pack",
+     "local": "images/pc-3458-my.png",
+     "thumb": "thumbs/pc-3458-my.png",
+     "width": 1280,
+     "height": 658
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-drinking-shake-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-drinking-shake-pdp.jpg",
+     "thumb": "thumbs/li-woman-drinking-shake-pdp.jpg",
+     "width": 5464,
+     "height": 8192
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-3458",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-2238",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-3456",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-3457",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-3458",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-3459",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-3460"
+   ]
+  },
+  {
+   "sku": "3459",
+   "name": "Start Now Pack F1/F3 Protein Powder/Tea Mix (LH 102 g)",
+   "productId": "1707438537",
+   "productKey": "start-now-pack-f1-f3-protein-powder-tea-mix--lh-102-g-",
+   "category": "protein-shake",
+   "flavor": "Tropical Fruit",
+   "size": "1 set",
+   "shortDescription": "A selection of nutritional products designed to give you the support you need to achieve your goals.",
+   "features": [],
+   "compliance": [],
+   "ingredients": "",
+   "allergens": "",
+   "instructions": "",
+   "disclaimer": "",
+   "salesRank": 999999,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-3459-my.png",
+     "kind": "pack",
+     "local": "images/pc-3459-my.png",
+     "thumb": "thumbs/pc-3459-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-drinking-shake-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-drinking-shake-pdp.jpg",
+     "thumb": "thumbs/li-woman-drinking-shake-pdp.jpg",
+     "width": 5464,
+     "height": 8192
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-3459",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-2238",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-3456",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-3457",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-3458",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-3459",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-102-g-3460"
+   ]
+  },
+  {
+   "sku": "4284",
+   "name": "Start Now Pack F1/F3 Protein Powder/Tea Mix (LH 51 g)",
+   "productId": "1707438539",
+   "productKey": "start-now-pack-f1-f3-protein-powder-tea-mix--lh-51-g-",
+   "category": "protein-shake",
+   "flavor": "Capuccino",
+   "size": "1 set",
+   "shortDescription": "A selection of nutritional products designed to give you the support you need to achieve your goals.",
+   "features": [],
+   "compliance": [],
+   "ingredients": "",
+   "allergens": "",
+   "instructions": "",
+   "disclaimer": "",
+   "salesRank": 88,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-4284-my.png",
+     "kind": "pack",
+     "local": "images/pc-4284-my.png",
+     "thumb": "thumbs/pc-4284-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-drinking-shake-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-drinking-shake-pdp.jpg",
+     "thumb": "thumbs/li-woman-drinking-shake-pdp.jpg",
+     "width": 5464,
+     "height": 8192
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-51-g-4284",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-50-g-2237",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-51-g-4276",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-51-g-4278",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-51-g-4280",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-51-g-4282",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-51-g-4284"
+   ]
+  },
+  {
+   "sku": "2237",
+   "name": "Start Now Pack F1/F3 Protein Powder/Tea Mix (LH 51 g)",
+   "productId": "1707438539",
+   "productKey": "start-now-pack-f1-f3-protein-powder-tea-mix--lh-51-g-",
+   "category": "protein-shake",
+   "flavor": "Cookies N' Cream",
+   "size": "1 set",
+   "shortDescription": "A selection of nutritional products designed to give you the support you need to achieve your goals.",
+   "features": [],
+   "compliance": [],
+   "ingredients": "",
+   "allergens": "",
+   "instructions": "",
+   "disclaimer": "",
+   "salesRank": 999999,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-2237-my.png",
+     "kind": "pack",
+     "local": "images/pc-2237-my.png",
+     "thumb": "thumbs/pc-2237-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-drinking-shake-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-drinking-shake-pdp.jpg",
+     "thumb": "thumbs/li-woman-drinking-shake-pdp.jpg",
+     "width": 5464,
+     "height": 8192
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-50-g-2237",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-50-g-2237",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-51-g-4276",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-51-g-4278",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-51-g-4280",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-51-g-4282",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-51-g-4284"
+   ]
+  },
+  {
+   "sku": "4278",
+   "name": "Start Now Pack F1/F3 Protein Powder/Tea Mix (LH 51 g)",
+   "productId": "1707438539",
+   "productKey": "start-now-pack-f1-f3-protein-powder-tea-mix--lh-51-g-",
+   "category": "protein-shake",
+   "flavor": "Dutch Chocolate",
+   "size": "1 set",
+   "shortDescription": "A selection of nutritional products designed to give you the support you need to achieve your goals.",
+   "features": [],
+   "compliance": [],
+   "ingredients": "",
+   "allergens": "",
+   "instructions": "",
+   "disclaimer": "",
+   "salesRank": 94,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-4278-my.png",
+     "kind": "pack",
+     "local": "images/pc-4278-my.png",
+     "thumb": "thumbs/pc-4278-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-drinking-shake-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-drinking-shake-pdp.jpg",
+     "thumb": "thumbs/li-woman-drinking-shake-pdp.jpg",
+     "width": 5464,
+     "height": 8192
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-51-g-4278",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-50-g-2237",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-51-g-4276",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-51-g-4278",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-51-g-4280",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-51-g-4282",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-51-g-4284"
+   ]
+  },
+  {
+   "sku": "4276",
+   "name": "Start Now Pack F1/F3 Protein Powder/Tea Mix (LH 51 g)",
+   "productId": "1707438539",
+   "productKey": "start-now-pack-f1-f3-protein-powder-tea-mix--lh-51-g-",
+   "category": "protein-shake",
+   "flavor": "French Vanilla",
+   "size": "1 set",
+   "shortDescription": "A selection of nutritional products designed to give you the support you need to achieve your goals.",
+   "features": [],
+   "compliance": [],
+   "ingredients": "",
+   "allergens": "",
+   "instructions": "",
+   "disclaimer": "",
+   "salesRank": 101,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-4276-my.png",
+     "kind": "pack",
+     "local": "images/pc-4276-my.png",
+     "thumb": "thumbs/pc-4276-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-drinking-shake-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-drinking-shake-pdp.jpg",
+     "thumb": "thumbs/li-woman-drinking-shake-pdp.jpg",
+     "width": 5464,
+     "height": 8192
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-51-g-4276",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-50-g-2237",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-51-g-4276",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-51-g-4278",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-51-g-4280",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-51-g-4282",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-51-g-4284"
+   ]
+  },
+  {
+   "sku": "4280",
+   "name": "Start Now Pack F1/F3 Protein Powder/Tea Mix (LH 51 g)",
+   "productId": "1707438539",
+   "productKey": "start-now-pack-f1-f3-protein-powder-tea-mix--lh-51-g-",
+   "category": "protein-shake",
+   "flavor": "Strawberry",
+   "size": "1 set",
+   "shortDescription": "A selection of nutritional products designed to give you the support you need to achieve your goals.",
+   "features": [],
+   "compliance": [],
+   "ingredients": "",
+   "allergens": "",
+   "instructions": "",
+   "disclaimer": "",
+   "salesRank": 102,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-4280-my.png",
+     "kind": "pack",
+     "local": "images/pc-4280-my.png",
+     "thumb": "thumbs/pc-4280-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-drinking-shake-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-drinking-shake-pdp.jpg",
+     "thumb": "thumbs/li-woman-drinking-shake-pdp.jpg",
+     "width": 5464,
+     "height": 8192
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-51-g-4280",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-50-g-2237",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-51-g-4276",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-51-g-4278",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-51-g-4280",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-51-g-4282",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-51-g-4284"
+   ]
+  },
+  {
+   "sku": "4282",
+   "name": "Start Now Pack F1/F3 Protein Powder/Tea Mix (LH 51 g)",
+   "productId": "1707438539",
+   "productKey": "start-now-pack-f1-f3-protein-powder-tea-mix--lh-51-g-",
+   "category": "protein-shake",
+   "flavor": "Tropical Fruit",
+   "size": "1 set",
+   "shortDescription": "A selection of nutritional products designed to give you the support you need to achieve your goals.",
+   "features": [],
+   "compliance": [],
+   "ingredients": "",
+   "allergens": "",
+   "instructions": "",
+   "disclaimer": "",
+   "salesRank": 999999,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-4282-my.png",
+     "kind": "pack",
+     "local": "images/pc-4282-my.png",
+     "thumb": "thumbs/pc-4282-my.png",
+     "width": 1280,
+     "height": 658
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-drinking-shake-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-drinking-shake-pdp.jpg",
+     "thumb": "thumbs/li-woman-drinking-shake-pdp.jpg",
+     "width": 5464,
+     "height": 8192
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-51-g-4282",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-50-g-2237",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-51-g-4276",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-51-g-4278",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-51-g-4280",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-51-g-4282",
+    "https://www.herbalife.com/en-my/u/products/start-now-pack-f1-f3-protein-powder-tea-mix-lh-51-g-4284"
+   ]
+  },
+  {
+   "sku": "0077",
+   "name": "TC Formula",
+   "productId": "1707435135",
+   "productKey": "total-control",
+   "category": "energy-metabolism",
+   "flavor": "",
+   "size": "90 Tablets",
+   "shortDescription": "Infused with selected tea extracts to provide you with energy support.",
+   "features": [
+    "Contains several herbal ingredients that help support your body energy.",
+    "With tea extract benefits and antioxidants properties form green tea, black tea and oolong tea extract."
+   ],
+   "compliance": [
+    "This product is certified Halal by Islamic Food and Nutrition Council of America (IFANCA).",
+    "This product is not intended to diagnose, treat, cure or prevent any disease.",
+    "DILULUSKAN",
+    "KKLIU: 0234/2026"
+   ],
+   "ingredients": "Active Ingredients: Camellia sinensis Extract (Green Tea, Black Tea, Oolong Tea) and Zingiber officinale Extract.",
+   "allergens": "",
+   "instructions": "Take 1 tablet after meals three times per day.",
+   "disclaimer": "",
+   "salesRank": 25,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-0077-my.png",
+     "kind": "pack",
+     "local": "images/pc-0077-my.png",
+     "thumb": "thumbs/pc-0077-my.png",
+     "width": 1280,
+     "height": 658
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-phone-desk-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-phone-desk-pdp.jpg",
+     "thumb": "thumbs/li-woman-phone-desk-pdp.jpg",
+     "width": 1350,
+     "height": 900
+    },
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/nutritional-facts/pn-0077-my.jpg",
+     "kind": "nutrition-facts",
+     "local": "images/pn-0077-my.jpg",
+     "thumb": "thumbs/pn-0077-my.jpg",
+     "width": 700,
+     "height": 424
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/total-control-0077",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/total-control-0077"
+   ]
+  },
+  {
+   "sku": "0105",
+   "name": "Tea Mix Lemon & Hibiscus",
+   "productId": "1707435128",
+   "productKey": "herbal-tea-concentrate---lemon-hibiscus",
+   "category": "energy-boost",
+   "flavor": "Original",
+   "size": "50 g",
+   "shortDescription": "An energizing, instant tea you can enjoy any time of the day.",
+   "features": [
+    "Help you to stay sharp and active.",
+    "Antioxidant benefits of teas.",
+    "Provides energy boost*.",
+    "Only 6 kcal per serving",
+    "Tea Mix with Hibiscus provides an energy boost with its naturally occurring caffeine."
+   ],
+   "compliance": [],
+   "ingredients": "Maltodextrin, Fructose, Orange Pekoe Extract (14.7%), Flavouring Substance, Green Tea Extract (7.0%), Cardamom Seed Extract, Hibiscus Flower Powder (0.1%) and Malva Sylvestris Extract.",
+   "allergens": "",
+   "instructions": "Mix 1/2 a tsp. (more or less as desired) of Herbalife® Tea Mix with 200 to 240 ml hot or cold water and enjoy.",
+   "disclaimer": "",
+   "salesRank": 20,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-0105-my.png",
+     "kind": "pack",
+     "local": "images/pc-0105-my.png",
+     "thumb": "thumbs/pc-0105-my.png",
+     "width": 1280,
+     "height": 658
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/prepared-product/global/pp-htc-original.png",
+     "kind": "prepared",
+     "local": "images/pp-htc-original.png",
+     "thumb": "thumbs/pp-htc-original.png",
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-friends-enjoying-tea-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-friends-enjoying-tea-pdp.jpg",
+     "thumb": "thumbs/li-friends-enjoying-tea-pdp.jpg",
+     "width": 1920,
+     "height": 1281
+    },
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/nutritional-facts/pn-0105-my.jpg",
+     "kind": "nutrition-facts",
+     "local": "images/pn-0105-my.jpg",
+     "thumb": "thumbs/pn-0105-my.jpg",
+     "width": 700,
+     "height": 440
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/herbal-tea-concentrate-lemon-hibiscus-0105",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/herbal-tea-concentrate-lemon-hibiscus-0105",
+    "https://www.herbalife.com/en-my/u/products/herbal-tea-concentrate-lemon-hibiscus-0106"
+   ]
+  },
+  {
+   "sku": "0106",
+   "name": "Tea Mix Lemon & Hibiscus",
+   "productId": "1707435128",
+   "productKey": "herbal-tea-concentrate---lemon-hibiscus",
+   "category": "energy-boost",
+   "flavor": "Original",
+   "size": "102 g",
+   "shortDescription": "An energizing, instant tea you can enjoy any time of the day.",
+   "features": [
+    "Help you to stay sharp and active.",
+    "Antioxidant benefits of teas.",
+    "Provides energy boost*.",
+    "Only 6 kcal per serving.",
+    "Tea Mix with Hibiscus provides an energy boost with its naturally occurring caffeine."
+   ],
+   "compliance": [],
+   "ingredients": "Maltodextrin, Fructose, Orange Pekoe Extract (14.7%), Flavouring Substance, Green Tea Extract (7.0%), Cardamom Seed Extract, Hibiscus Flower Powder (0.1%) and Malva Sylvestris Extract.",
+   "allergens": "",
+   "instructions": "Mix 1/2 a tsp. (more or less as desired) of Herbalife® Tea Mix with 200 to 240 ml hot or cold water and enjoy.",
+   "disclaimer": "",
+   "salesRank": 12,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-0106-my.png",
+     "kind": "pack",
+     "local": "images/pc-0106-my.png",
+     "thumb": "thumbs/pc-0106-my.png",
+     "width": 1280,
+     "height": 658
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/prepared-product/global/pp-htc-original.png",
+     "kind": "prepared",
+     "local": "images/pp-htc-original.png",
+     "thumb": "thumbs/pp-htc-original.png",
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-friends-enjoying-tea-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-friends-enjoying-tea-pdp.jpg",
+     "thumb": "thumbs/li-friends-enjoying-tea-pdp.jpg",
+     "width": 1920,
+     "height": 1281
+    },
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/nutritional-facts/pn-0106-my.jpg",
+     "kind": "nutrition-facts",
+     "local": "images/pn-0106-my.jpg",
+     "thumb": "thumbs/pn-0106-my.jpg",
+     "width": 700,
+     "height": 426
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/herbal-tea-concentrate-lemon-hibiscus-0106",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/herbal-tea-concentrate-lemon-hibiscus-0105",
+    "https://www.herbalife.com/en-my/u/products/herbal-tea-concentrate-lemon-hibiscus-0106"
+   ]
+  },
+  {
+   "sku": "2121",
+   "name": "Tea Mix with Hibiscus",
+   "productId": "1707435130",
+   "productKey": "herbal-tea-concentrate---hibiscus",
+   "category": "energy-boost",
+   "flavor": "Honey Ginger",
+   "size": "102 g",
+   "shortDescription": "An energizing, instant tea you can enjoy any time of the day.",
+   "features": [
+    "Help you to stay sharp and active.",
+    "Antioxidant benefits of teas.",
+    "Provides energy boost*.",
+    "Only 6 kcal per serving.",
+    "Tea Mix with Hibiscus provides an energy boost with its naturally occurring caffeine."
+   ],
+   "compliance": [],
+   "ingredients": "Maltodextrin, Green Tea Extract (14.9%), Orange Pekoe Extract (4.7%), Flavouring Substance, Sucralose, Malva Sylvestris Extract, Cardamom Seed Extract and Hibiscus Flower Powder (0.1%).",
+   "allergens": "",
+   "instructions": "Mix 1/2 a tsp. (more or less as desired) of Herbalife® Tea Mix with 200 to 240 ml hot or cold water and enjoy.",
+   "disclaimer": "",
+   "salesRank": 17,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-2121-my.png",
+     "kind": "pack",
+     "local": "images/pc-2121-my.png",
+     "thumb": "thumbs/pc-2121-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/prepared-product/global/pp-htc-honey-ginger.png",
+     "kind": "prepared",
+     "local": "images/pp-htc-honey-ginger.png",
+     "thumb": "thumbs/pp-htc-honey-ginger.png",
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-friends-enjoying-tea-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-friends-enjoying-tea-pdp.jpg",
+     "thumb": "thumbs/li-friends-enjoying-tea-pdp.jpg",
+     "width": 1920,
+     "height": 1281
+    },
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/nutritional-facts/pn-2121-my.jpg",
+     "kind": "nutrition-facts",
+     "local": "images/pn-2121-my.jpg",
+     "thumb": "thumbs/pn-2121-my.jpg",
+     "width": 700,
+     "height": 420
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/herbal-tea-concentrate-hibiscus-2121",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/herbal-tea-concentrate-hibiscus-0190",
+    "https://www.herbalife.com/en-my/u/products/herbal-tea-concentrate-hibiscus-2121"
+   ]
+  },
+  {
+   "sku": "0190",
+   "name": "Tea Mix with Hibiscus",
+   "productId": "1707435130",
+   "productKey": "herbal-tea-concentrate---hibiscus",
+   "category": "energy-boost",
+   "flavor": "Peach",
+   "size": "102 g",
+   "shortDescription": "An energizing, instant tea you can enjoy any time of the day.",
+   "features": [
+    "Help you to stay sharp and active.",
+    "Antioxidant benefits of teas.",
+    "Provides energy boost*.",
+    "Only 6 kcal per serving.",
+    "Tea Mix with Hibiscus provides an energy boost with its naturally occurring caffeine."
+   ],
+   "compliance": [],
+   "ingredients": "Maltodextrin, Green Tea Extract (14.9%), Orange Pekoe Extract (4.7%), Flavouring Substance, Stevia Rebaudiana Extract, Cardamom Seed Extract, Malva Sylvestris Extract and Hibiscus Flower Powder (0.1%).",
+   "allergens": "",
+   "instructions": "Mix 1/2 a tsp. (more or less as desired) of Herbalife® Tea Mix with 200 to 240 ml hot or cold water and enjoy.",
+   "disclaimer": "",
+   "salesRank": 18,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-0190-my.png",
+     "kind": "pack",
+     "local": "images/pc-0190-my.png",
+     "thumb": "thumbs/pc-0190-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/prepared-product/global/pp-htc-peach.png",
+     "kind": "prepared",
+     "local": "images/pp-htc-peach.png",
+     "thumb": "thumbs/pp-htc-peach.png",
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-friends-enjoying-tea-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-friends-enjoying-tea-pdp.jpg",
+     "thumb": "thumbs/li-friends-enjoying-tea-pdp.jpg",
+     "width": 1920,
+     "height": 1281
+    },
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/nutritional-facts/pn-0190-my.jpg",
+     "kind": "nutrition-facts",
+     "local": "images/pn-0190-my.jpg",
+     "thumb": "thumbs/pn-0190-my.jpg",
+     "width": 700,
+     "height": 421
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/herbal-tea-concentrate-hibiscus-0190",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/herbal-tea-concentrate-hibiscus-0190",
+    "https://www.herbalife.com/en-my/u/products/herbal-tea-concentrate-hibiscus-2121"
+   ]
+  },
+  {
+   "sku": "218K",
+   "name": "TurmeriX",
+   "productId": "1760969848",
+   "productKey": "turmerix",
+   "category": "general-health",
+   "flavor": "Turmeric",
+   "size": "336 mg",
+   "shortDescription": "Your joints deserve proper care.",
+   "features": [
+    "Curcumin is the key bioactive compound in turmeric extract, traditionally used for its natural health benefits. Herbalife TumeriX 336 mg, formulated with turmeric extract (Rhizome Curcuma longa), traditionally used to relieve joint pain."
+   ],
+   "compliance": [],
+   "ingredients": "Each vegetable capsule (350 mg) contains 336 mg Turmeric Extract (Rhizome Curcuma longa)",
+   "allergens": "",
+   "instructions": "Take one capsule per day after meals.",
+   "disclaimer": "This product is not intended to diagnose, treat or cure any disease.",
+   "salesRank": 999999,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-218k-my.png",
+     "kind": "pack",
+     "local": "images/pc-218k-my.png",
+     "thumb": "thumbs/pc-218k-my.png",
+     "width": 1500,
+     "height": 770
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/fi-couple-hiking-outdoors.jpg",
+     "kind": "lifestyle",
+     "local": "images/fi-couple-hiking-outdoors.jpg",
+     "thumb": "thumbs/fi-couple-hiking-outdoors.jpg",
+     "width": 1920,
+     "height": 1280
+    },
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/nutritional-facts/pn-218k-my.jpg",
+     "kind": "nutrition-facts",
+     "local": "images/pn-218k-my.jpg",
+     "thumb": "thumbs/pn-218k-my.jpg",
+     "width": 697,
+     "height": 375
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/turmerix-turmeric-336mg-218k",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/turmerix-turmeric-336mg-218k"
+   ]
+  },
+  {
+   "sku": "111K",
+   "name": "Vitamin Facial Mask Moisturizing",
+   "productId": "1707435193",
+   "productKey": "face-mask",
+   "category": "skin-care",
+   "flavor": "",
+   "size": "Box of 5",
+   "shortDescription": "For skin hydration and nourishment.",
+   "features": [
+    "Herbalife SKIN® Vitamin Facial Mask Moisturizing helps skin hydration and nourishment.",
+    "Formulated for normal, dry or dehydrated skin."
+   ],
+   "compliance": [],
+   "ingredients": "Water, Glycerin, Dipropylene Glycol, Butylene Glycol, Betaine, Hydroxyacetophenone, PEG-40 Hydrogenated Castor Oil, Niacinamide, Allantoin, Caffeine, Carbomer, Tromethamine, Sodium Hyaluronate, Caprylyl Glycol, Xanthan Gum, Ethylhexylglycerin, 1,2-Hexanediol, Fragrance (Parfum), Disodium EDTA, Althaea rosea Flower Extract, Bambusa vulgaris Extract, Methylpropanediol, Adenosine, Aloe barbadensis Leaf Polysaccharides, Centella asiatica Extract, Ethyl Hexanediol, Oryza sativa (Rice) Extract, Sea Salt, Hyaluronic Acid, Aspergillus Ferment, Hydrolyzed Hyaluronic Acid, Ascorbic Acid, Biotin, Cyanocobalamin, Folic Acid, Maltodextrin, Pantothenic Acid, Pyridoxine, Riboflavin, Thiamine HCI, Hydrolyzed Avocado Protein, Hydrolyzed Vegetable Protein, Bioflavonoids, Glutathione, Linoleic Acid, Menadione, Retinol and Tocopherol.",
+   "allergens": "",
+   "instructions": "Cleanse your face and apply toner. Apply mask and adjust around the eyes and mouth. Remove mask after 15 to 20 minutes. Gently pat skin for absorption\nRecommendation: Use it daily",
+   "disclaimer": "",
+   "salesRank": 39,
+   "purchasable": true,
+   "images": [
+    {
+     "src": "https://www.herbalife.com/assets/market-reusable-assets/apac/malaysia/images/canister/pc-111k-my.png",
+     "kind": "pack",
+     "local": "images/pc-111k-my.png",
+     "thumb": "thumbs/pc-111k-my.png",
+     "width": 1300,
+     "height": 1300
+    },
+    {
+     "src": "https://www.herbalife.com/assets/regional-reusable-assets/workflow/fusion/pdp/lifestyle/apac/li-woman-smiling-mirror-pdp.jpg",
+     "kind": "lifestyle",
+     "local": "images/li-woman-smiling-mirror-pdp.jpg",
+     "thumb": "thumbs/li-woman-smiling-mirror-pdp.jpg",
+     "width": 1920,
+     "height": 1013
+    }
+   ],
+   "sourceUrl": "https://www.herbalife.com/en-my/u/products/face-mask-111k",
+   "variantUrls": [
+    "https://www.herbalife.com/en-my/u/products/face-mask-111k"
+   ]
+  }
+ ]
+}
