@@ -23,17 +23,17 @@ LUNCH = [
   kcal=545, prot=48, karbo='Spaghetti wholemeal', protein='Udang',
   bahan=['225g spaghetti wholemeal', '450g udang besar – buang kulit', '6 ulas bawang putih – hiris nipis', '2 sb olive oil',
          '1 sk cili flakes atau 4 biji cili padi – hiris', '250g brokoli – potong kuntum', '10 biji tomato ceri – belah dua',
-         'Segenggam daun pasli – cincang', 'Lada hitam & garam pink', '2 sb keju parmesan parut'],
+         'Segenggam daun pasli – cincang', 'Lada hitam & garam pink', '2 sb keju parut (pilihan)'],
   cara=['Rebus spaghetti ikut arahan paket. Masukkan brokoli 2 minit terakhir. Toskan, simpan ½ cawan air rebusan.',
         'Panaskan OO api perlahan, tumis bawang putih & cili hingga wangi (jangan sampai hangus).',
         'Masukkan udang, masak 2–3 minit hingga bertukar warna. Masukkan tomato ceri.',
         'Masukkan spaghetti, brokoli & sedikit air rebusan. Gaul rata, perasakan dengan lada hitam & garam.',
-        'Tabur pasli. Bahagi ke 3 bekas, tabur parmesan semasa hidang.']),
+        'Tabur pasli. Bahagi ke 3 bekas, tabur keju (pilihan) semasa hidang.']),
  dict(no=3, days='Hari 7 – 9', img='wrap-tandoori', name='Wrap Ayam Tandoori Wholemeal', sub='perapan yogurt, sos pudina & salad segar',
-  kcal=540, prot=50, karbo='Wholemeal wrap', protein='Dada ayam & greek yogurt',
-  bahan=['450g dada ayam – hiris memanjang', '6 keping wholemeal wrap (2 setiap hidangan)', '#Perapan', '100g greek yogurt asli',
+  kcal=540, prot=50, karbo='Wholemeal wrap', protein='Dada ayam & yogurt asli',
+  bahan=['450g dada ayam – hiris memanjang', '6 keping wholemeal wrap (2 setiap hidangan)', '#Perapan', '100g yogurt asli (plain)',
          '1 sb serbuk kari / tandoori + 1 sk paprika', '½ sk jintan putih, 2 ulas bawang putih, jus ½ lemon, garam', '1 sb olive oil',
-         '#Sos pudina', '100g greek yogurt + segenggam daun pudina cincang + secubit garam', '#Isi', 'Daun salad, 2 biji tomato, 1 biji timun',
+         '#Sos pudina', '100g yogurt asli + segenggam daun pudina cincang + secubit garam', '#Isi', 'Daun salad, 2 biji tomato, 1 biji timun',
          '½ biji bawang holland – hiris'],
   cara=['Perap ayam dengan bahan perapan sekurang-kurangnya 1 jam (atau semalaman).',
         'Bakar dalam oven / air fryer 200°C 15–18 minit hingga sedikit hangus di tepi.',
@@ -66,19 +66,19 @@ SNEK_PAGI = [
  ('s-jambu', 'Jambu Batu + 5 Biji Gajus', 115),
  ('s-oren', '1 Biji Oren + 1 Telur Rebus', 130),
  ('s-pisang', '2 Biji Pisang Emas', 120),
- ('s-edamame', '1 Cawan Edamame Rebus', 190),
+ ('s-keledek', '1 Biji Ubi Keledek Kukus (Kecil)', 130),
  ('s-anggur', '15 Biji Anggur + 1 Keping Cheese', 130),
 ]
 
 SNEK_PETANG = [
  ('sw-ayam', 'Sandwich Ayam Wholemeal', 290,
-  ['2 keping roti wholemeal', '60g dada ayam rebus – carik', '1 sb greek yogurt + lada hitam', 'Salad & hirisan timun']),
- ('avo-toast', 'Avocado Toast Telur', 280,
-  ['1 keping roti wholemeal – bakar', '½ biji avocado – lenyek', '1 biji telur rebus', 'Lada hitam & sedikit cili flakes']),
- ('roti-cheese', 'Roti Cheese Tomato Bakar', 240,
-  ['2 keping roti wholemeal', '1 keping cheese slice', '1 biji tomato – hiris', 'Tabur oregano / mixed herbs']),
- ('ubi-telur', 'Ubi Keledek Kukus + Telur', 205,
-  ['150g ubi keledek – kukus', '1 biji telur rebus', 'Secubit garam pink & lada hitam', 'Boleh bawa dalam bekas kecil']),
+  ['2 keping roti wholemeal', '60g dada ayam rebus – carik', '1 sb yogurt asli + lada hitam', 'Salad & hirisan timun']),
+ ('kentang-telur', 'Kentang Kukus + Telur Rebus', 220,
+  ['2 biji kentang kecil (±150g) – kukus', '1 biji telur rebus', 'Secubit garam pink & lada hitam', 'Boleh bawa dalam bekas kecil']),
+ ('tempe-tauhu', 'Tempe & Tauhu Air Fryer', 250,
+  ['100g tauhu keras + 50g tempe – potong kiub', 'Gaul serbuk kunyit, garam pink & sedikit OO', 'Air fryer 180°C, 12–15 minit', 'Cicah sambal sihat / sos cili']),
+ ('roti-dadar', 'Roti Bakar Telur Dadar Sayur', 260,
+  ['2 keping roti wholemeal – bakar', '1 biji telur + bawang, lobak merah & daun bawang', 'Dadar guna sedikit olive oil', 'Sapu sedikit sos cili jika suka']),
  ('lempeng-pisang', 'Lempeng Pisang Oat', 290,
   ['1 biji pisang masak – lenyek', '3 sb rolled oat + 1 biji telur', 'Secubit garam & kayu manis', 'Masak atas pan non-stick + sedikit OO']),
 ]
@@ -154,12 +154,12 @@ GROC = [
                            'Gajus', 'Rolled oat'])]),
  ('SAYUR & BUAH', 'groceries', [
    ('Sayuran', ['Bawang besar, bawang putih & bawang holland', 'Halia & daun bawang', 'Cili merah & cili padi', 'Tomato & tomato ceri', 'Timun',
-                'Kacang buncis', 'Brokoli', 'Cendawan butang', 'Capsicum', 'Lobak merah', 'Daun salad', 'Daun pasli & daun pudina', 'Edamame',
+                'Kacang buncis', 'Brokoli', 'Cendawan butang', 'Capsicum', 'Lobak merah', 'Daun salad', 'Daun pasli & daun pudina', 'Kentang',
                 'Ubi keledek', 'Limau kasturi & lemon']),
-   ('Buah', ['Jambu batu', 'Oren', 'Anggur', 'Avocado', 'Pisang emas & pisang masak'])]),
+   ('Buah', ['Jambu batu', 'Oren', 'Anggur', 'Pisang emas & pisang masak'])]),
  ('PROTEIN & TENUSU', 's-telur', [
-   ('Protein', ['Dada ayam – ±2kg', 'Udang besar – 450g', 'Telur – ±10 biji']),
-   ('Tenusu', ['Greek yogurt asli (plain) – ±500g', 'Cheese slice', 'Keju mozzarella & parmesan'])]),
+   ('Protein', ['Dada ayam – ±2kg', 'Udang besar – 450g', 'Telur – ±12 biji', 'Tauhu keras – 300g', 'Tempe – 150g']),
+   ('Tenusu', ['Yogurt asli (plain) – ±500g', 'Cheese slice', 'Keju mozzarella'])]),
 ]
 
 PACK = [('pc-4462', 'F1 Shake'), ('pc-0242', 'F3 Protein'), ('pc-2864', 'Fibre'), ('pc-0006', 'Aloe Concentrate'),
@@ -259,7 +259,7 @@ rows = ''.join(f'<div style="display:flex;align-items:baseline;gap:16px;padding:
 add(head('KANDUNGAN', 'Isi Kandungan') + f'''
 <div style="position:absolute;left:70px;width:620px;top:330px">{rows}</div>
 <div style="position:absolute;right:70px;width:440px;top:350px;display:grid;gap:22px">
- <div class="ph" style="height:400px"><img src="img/nasi-hainan.jpg"></div><div class="ph" style="height:400px"><img src="img/avo-toast.jpg"></div><div class="ph" style="height:400px"><img src="img/oats.jpg"></div>
+ <div class="ph" style="height:400px"><img src="img/nasi-hainan.jpg"></div><div class="ph" style="height:400px"><img src="img/roti-dadar.jpg"></div><div class="ph" style="height:400px"><img src="img/oats.jpg"></div>
 </div>''', 'KANDUNGAN')
 
 # 4 groceries
@@ -295,7 +295,7 @@ NUT = [('almond-milk', 'Almond Milk', 'Tanpa gula. Untuk shake, overnight oats &
  ('oat-raw', 'Rolled Oats', 'Overnight oats, muffin, pancake & yogurt bowl.'),
  ('kurma', 'Kurma', 'Pemanis semula jadi untuk shake. 1–2 biji sahaja.'),
  ('buah', 'Buah-buahan', 'Pisang, beri, betik, epal — blend atau topping.'),
- ('greek-yogurt', 'Greek Yogurt Asli', 'Tanpa perisa. Shake lebih pekat & tinggi protein.'),
+ ('greek-yogurt', 'Yogurt Asli (Plain)', 'Tanpa perisa. Shake lebih pekat & tinggi protein.'),
  ('chia-seed', 'Chia Seeds', 'Untuk pudding chia & overnight oats.'),
  ('kekacang', 'Kekacang', 'Badam, gajus, walnut — topping, segenggam kecil.'),
  ('madu', 'Madu', 'Sedikit sahaja untuk pancake & yogurt bowl.'),
