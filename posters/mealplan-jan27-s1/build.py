@@ -166,7 +166,7 @@ GROC = [
 
 PACK = [('pc-4462', 'F1 Shake'), ('pc-0242', 'F3 Protein'), ('pc-2864', 'Fibre'), ('pc-0006', 'Aloe Concentrate'),
         ('pc-3150', 'NW Formula'), ('pc-3115', 'Multivitamin & Mineral'), ('pc-0106', 'Teamix'), ('pc-0077', 'TC Formula'),
-        ('pc-0065', 'Omega 3'), ('pc-0104', 'Celactivo'), ('pc-0020', 'Calcium'), ('pc-0056', 'Collagen')]
+        ('pc-0065', 'Omega 3'), ('pc-0104', 'Celactivo'), ('pc-0020', 'Calcium'), ('pc-0056', 'Collagen'), ('pc-145K', 'ImmuLift'), ('pc-218K', 'TurmeriX')]
 
 # ---------- html ----------
 FONTS = '<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">'
@@ -246,11 +246,11 @@ add(head('INFO PESERTA', 'Sebelum Kita Mula', 'Ini pelan pemakanan peribadi anda
  <div class="pf" style="font-size:90px;color:#E0C08F;line-height:1">!</div>
  <div style="font-size:26px;line-height:1.5">Ada alahan pada mana-mana makanan? <b>Rujuk coach anda secara peribadi</b> sebelum mula. Pelan ini dirangka untuk bantu proses penurunan berat badan secara optimum & efektif.</div>
 </div>
-<div class="card fit" data-max="27" style="position:absolute;left:70px;width:530px;top:680px;height:900px;padding:40px">
+<div class="card fit" data-max="32" style="position:absolute;left:70px;width:530px;top:680px;height:900px;padding:40px">
  <div class="lbl">PERKARA PERLU DIELAKKAN</div><ul class="l">{lis(elak)}</ul>
  <div style="font-size:.75em;color:#8A6A54;margin-top:1em">*Kecuali tuna chunks in water — dibenarkan dalam snek.</div>
 </div>
-<div class="card fit" data-max="27" style="position:absolute;right:70px;width:530px;top:680px;height:900px;padding:40px;background:#EEF2E8">
+<div class="card fit" data-max="32" style="position:absolute;right:70px;width:530px;top:680px;height:900px;padding:40px;background:#EEF2E8">
  <div class="lbl" style="color:#6E8B5A">TAK SEMPAT MEAL PREP? TIPS MAKAN LUAR</div><ul class="l">{lis(tips)}</ul>
  <div class="ph" style="height:300px;margin-top:1em"><img src="img/ikan-bakar.jpg"></div>
 </div>''', 'INFO PESERTA')
@@ -270,9 +270,9 @@ cols = ''
 for t, im, groups in GROC:
     inner = ''.join(f'<div class="lbl" style="margin-top:.8em">{E(g.upper())}</div><ul class="l">{lis(it)}</ul>' for g, it in groups)
     cols += f'''<div class="card" style="display:flex;flex-direction:column;overflow:hidden">
- <div class="ph" style="height:200px;border-radius:0"><img src="img/{im}.jpg"></div>
+ <div class="ph" style="height:130px;border-radius:0"><img src="img/{im}.jpg"></div>
  <div style="background:#4A2F22;color:#F7F0E5;font-weight:700;letter-spacing:2px;font-size:24px;padding:14px 24px">{E(t)}</div>
- <div class="fit" data-max="22" style="flex:1;padding:10px 24px 20px">{inner}</div></div>'''
+ <div class="fit" data-max="28" style="flex:1;padding:10px 22px 20px">{inner}</div></div>'''
 add(head('GROCERIES LIST', 'Senarai Barang Dapur', 'Disusun ikut resepi meal plan ini — untuk 15 hari, 1 orang.') +
     f'<div style="position:absolute;left:70px;right:70px;top:390px;height:1250px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px">{cols}</div>', 'GROCERIES LIST')
 
@@ -306,8 +306,8 @@ def two(tag, title, sub, recs):
     for i, (im, name, bahan, cara) in enumerate(recs):
         y = 380 + i * 640
         out += f'''<div class="card" style="position:absolute;left:70px;right:70px;top:{y}px;height:610px;display:flex;overflow:hidden">
- <div class="ph" style="width:400px;border-radius:0"><img src="img/{im}.jpg"></div>
- <div class="fit" data-max="24" style="flex:1;padding:30px 36px">
+ <div class="ph" style="width:300px;border-radius:0"><img src="img/{im}.jpg"></div>
+ <div class="fit" data-max="30" style="flex:1;padding:28px 34px">
   <div class="pf" style="font-size:1.75em;line-height:1.1;margin-bottom:.4em">{E(name)}</div>
   <div style="display:grid;grid-template-columns:1fr 1.1fr;gap:1.2em">
    <div><div class="lbl">BAHAN</div><ul class="l">{lis(bahan)}</ul></div>
@@ -321,9 +321,9 @@ add(two('TPFM SPECIALTY', 'Resepi Istimewa TPFM', 'Sarapan rasa dessert — teta
 add(two('TPFM SPECIALTY', 'Resepi Istimewa TPFM', 'Tukar-tukar perisa F1 supaya tak bosan.', SPEC[4:]), 'TPFM SPECIALTY')
 
 # 12 rujukan nutrition
-grid = ''.join(f'<div class="card" style="padding:20px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center"><img src="img/{im}.png" style="height:200px;max-width:230px;object-fit:contain"><div style="font-weight:600;font-size:22px;margin-top:12px;line-height:1.25">{E(t)}</div></div>' for im, t in PACK)
+grid = ''.join(f'<div class="card" style="width:255px;height:280px;padding:16px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center"><img src="img/{im}.png" style="height:180px;max-width:220px;object-fit:contain"><div style="font-weight:600;font-size:25px;margin-top:12px;line-height:1.25">{E(t)}</div></div>' for im, t in PACK)
 add(head('NUTRITION GUIDANCE', 'Rujukan Nutrition', 'Produk yang mungkin ada dalam kit anda. Sukatan ikut apa yang anda terima — Junior atau Senior TPFM.') +
-    f'<div style="position:absolute;left:70px;right:70px;top:420px;display:grid;grid-template-columns:repeat(4,1fr);gap:22px;height:1200px">{grid}</div>', 'NUTRITION GUIDANCE')
+    f'<div style="position:absolute;left:70px;right:70px;top:420px;display:flex;flex-wrap:wrap;justify-content:center;gap:22px">{grid}</div>', 'NUTRITION GUIDANCE')
 
 # 13 juniors
 add(head('NUTRITION GUIDANCE', 'Penyediaan Nutrition · Juniors', 'Cara bancuh sarapan (Meal 1) & makan malam (Meal 5).') + f'''
@@ -340,59 +340,80 @@ add(head('NUTRITION GUIDANCE', 'Penyediaan Nutrition · Juniors', 'Cara bancuh s
 </div>
 <div class="card" style="position:absolute;left:70px;right:70px;top:1380px;height:200px;padding:40px;background:#4A2F22;color:#F7F0E5;font-size:28px;display:flex;align-items:center">Rujuk video briefing cara bancuhan dalam group coaching masing-masing.</div>''', 'NUTRITION GUIDANCE')
 
-# 14 seniors
-slots = [
- ('PAGI · MEAL 1', '#C89B5C', ['Collagen 1–2 sudu + Aloe 3 caps + ImmuLift', 'Teamix 1 scoop + 300ml air (sejuk / panas)', 'Shake: 3 scoop F1 + 1 scoop F3 + 1 sudu Fibre — atau 3 scoop F1 Select + 1 scoop F3', 'Omega 3: 1–2 biji · Calcium: 1 biji · Celactivo: 1 biji · Multivitamin & Mineral: 1 biji']),
- ('TENGAHARI · MEAL 3', '#6E8B5A', ['TC Formula: 1 biji sebelum lunch', 'Lunch meal prep seperti biasa']),
- ('PETANG · MEAL 4', '#A67C52', ['Celactivo: 1 biji', 'Snek petang seperti biasa']),
- ('MALAM · MEAL 5', '#4A2F22', ['NW Formula: 1 scoop + 1 caps Aloe + 300ml air kosong', 'Teamix 1 scoop + 300ml air', 'Shake: 3 scoop F1 + 1 scoop F3 + 1 sudu Fibre — atau 3 scoop F1 Select + 1 scoop F3', 'Omega 3: 1–2 biji · Calcium: 1 biji · Celactivo: 1 biji · Multivitamin & Mineral: 1 biji']),
+# 14 seniors — jadual
+COLS = [('M1', 'PAGI'), ('M2', 'SNEK PAGI'), ('M3', 'LUNCH'), ('M4', 'SNEK PETANG'), ('M5', 'MALAM')]
+SEN = [
+ ('pc-4462', 'F1 Shake', ['3 scoop', '', '', '', '3 scoop']),
+ ('pc-0242', 'F3 Protein', ['1 scoop', '', '', '', '1 scoop']),
+ ('pc-2864', 'Fibre', ['1 sudu', '', '', '', '1 sudu']),
+ ('pc-0006', 'Aloe Concentrate', ['3 caps', '', '', '', '1 caps']),
+ ('pc-0106', 'Teamix', ['1 scoop + 300ml air', '', '', '', '1 scoop + 300ml air']),
+ ('pc-0056', 'Collagen', ['1–2 sudu', '', '', '', '']),
+ ('pc-145K', 'ImmuLift', ['bersama Collagen', '', '', '', '']),
+ ('pc-0065', 'Omega 3', ['1–2 biji', '', '', '', '1–2 biji']),
+ ('pc-0020', 'Calcium', ['1 biji', '', '', '', '1 biji']),
+ ('pc-3115', 'Multivitamin & Mineral', ['1 biji', '', '', '', '1 biji']),
+ ('pc-0104', 'Celactivo', ['1 biji', '', '', '1 biji', '1 biji']),
+ ('pc-218K', 'TurmeriX', ['1 kapsul', '', '', '', '']),
+ ('pc-0077', 'TC Formula', ['', '', '1 biji', '', '']),
+ ('pc-3150', 'NW Formula', ['', '', '', '', '1 scoop + 300ml air']),
 ]
-blk = ''.join(f'<div class="card" style="display:flex;overflow:hidden"><div style="width:200px;background:{c};color:#fff;font-weight:700;letter-spacing:2px;font-size:22px;display:flex;align-items:center;justify-content:center;text-align:center;padding:16px">{E(t)}</div><div class="fit" data-max="24" style="flex:1;padding:24px 32px"><ul class="l">{lis(it)}</ul></div></div>' for t, c, it in slots)
-add(head('NUTRITION GUIDANCE', 'Penyediaan Nutrition · Seniors', 'Jadual harian ikut waktu makan.') +
-    f'<div style="position:absolute;left:70px;right:70px;top:400px;height:1210px;display:grid;grid-template-rows:1.45fr .7fr .7fr 1.45fr;gap:22px">{blk}</div>', 'NUTRITION GUIDANCE')
+CC = ['#C89B5C', '#A67C52', '#6E8B5A', '#A67C52', '#4A2F22']
+G = 'display:grid;grid-template-columns:330px repeat(5,1fr);gap:6px'
+th = '<div></div>' + ''.join(f'<div style="background:{CC[i]};color:#fff;border-radius:14px 14px 0 0;text-align:center;padding:10px 4px;font-weight:700"><div style="font-size:30px;line-height:1">{m}</div><div style="font-size:16px;letter-spacing:1px">{t}</div></div>' for i, (m, t) in enumerate(COLS))
+food = ['F1 Shake', 'Snek pagi', 'Meal prep', 'Snek petang', 'F1 Shake']
+tr = f'<div style="{G};height:60px"><div style="display:flex;align-items:center;font-weight:700;font-size:23px;padding-left:16px;background:#EEF2E8;border-radius:12px">Makan ikut pelan</div>' + ''.join(f'<div style="background:#EEF2E8;border-radius:12px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:600;font-size:20px">{f}</div>' for f in food) + '</div>'
+for k, (im, nm, d) in enumerate(SEN):
+    bg = '#fff' if k % 2 == 0 else '#FBF6EE'
+    cells = ''.join(f'<div style="background:{bg};border-radius:12px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:21px;font-weight:600;line-height:1.15;padding:4px 10px;color:{CC[i] if v else "#D8C8B0"}">{E(v) if v else "–"}</div>' for i, v in enumerate(d))
+    tr += f'<div style="{G};height:66px"><div style="background:{bg};border-radius:12px;display:flex;align-items:center;gap:12px;padding:0 12px"><img src="img/{im}.png" style="height:58px;width:52px;object-fit:contain"><span style="font-weight:700;font-size:22px;line-height:1.15">{E(nm)}</span></div>{cells}</div>'
+add(head('NUTRITION GUIDANCE', 'Jadual Nutrition · Seniors', 'Pagi & malam: semua nutrition · siang: snek & meal prep ikut pelan.') +
+    f'<div style="position:absolute;left:70px;right:70px;top:380px"><div style="{G}">{th}</div><div style="display:grid;gap:6px;margin-top:6px">{tr}</div></div>'
+    '<div style="position:absolute;left:70px;right:70px;top:1548px;font-size:21px;color:#8A6A54;line-height:1.45"><b>Pilihan shake:</b> 3 scoop F1 + 1 scoop F3 + 1 sudu Fibre <i>atau</i> 3 scoop F1 Select + 1 scoop F3. TC Formula diambil sebelum lunch. NW Formula dibancuh bersama 1 caps Aloe. TurmeriX diambil selepas makan, tidak sesuai untuk ibu mengandung.</div>', 'NUTRITION GUIDANCE')
 
 # 15 summary
 srows = ''
 for i, L in enumerate(LUNCH):
     sp, spn, spk = SNEK_PAGI[i]; st = SNEK_PETANG[i]
-    cell = lambda t, s, c='#fff': f'<div style="background:{c};border-radius:16px;padding:14px 16px;font-size:20px;line-height:1.3;display:flex;flex-direction:column;justify-content:center"><b>{t}</b><span style="color:#8A6A54;font-size:17px;margin-top:4px">{s}</span></div>'
+    cell = lambda t, s, c='#fff': f'<div style="background:{c};border-radius:16px;padding:14px 16px;font-size:23px;line-height:1.25;display:flex;flex-direction:column;justify-content:center"><b>{t}</b><span style="color:#8A6A54;font-size:19px;margin-top:4px">{s}</span></div>'
     srows += f'''<div style="display:grid;grid-template-columns:150px 1fr 1fr 1.3fr 1fr 1fr;gap:10px;height:205px">
  <div style="background:#4A2F22;color:#F7F0E5;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center"><span style="font-size:18px;letter-spacing:2px;color:#E0C08F">MEAL PLAN</span><span class="pf" style="font-size:60px;line-height:1">{L["no"]}</span><span style="font-size:17px">{L["days"]}</span></div>
  {cell('F1 Shake', 'Nutrition shake')}{cell(E(spn), f'±{spk} kcal')}{cell(E(L["name"]), f'±{L["kcal"]} kcal · {L["prot"]}g protein', '#EEF2E8')}{cell(E(st[1]), f'±{st[2]} kcal')}{cell('F1 Shake', 'Nutrition shake')}</div>'''
-hdr = ''.join(f'<div style="text-align:center;font-weight:700;font-size:17px;letter-spacing:1px;color:#A67C52;line-height:1.25">{t}</div>' for t in ['', 'SARAPAN<br>7:30–8:00', 'SNEK PAGI<br>10:00', 'TENGAHARI<br>12:30–2:30', 'SNEK PETANG<br>5:00', 'MALAM<br>8:00–9:00'])
+hdr = ''.join(f'<div style="text-align:center;font-weight:700;font-size:19px;letter-spacing:1px;color:#A67C52;line-height:1.25">{t}</div>' for t in ['', 'M1 · SARAPAN<br>7:30–8:00', 'M2 · SNEK<br>10:00', 'M3 · LUNCH<br>12:30–2:30', 'M4 · SNEK<br>5:00', 'M5 · MALAM<br>8:00–9:00'])
 add(head('MEAL PREP', 'Ringkasan Meal Plan 15 Hari', 'Setiap meal plan untuk 3 hari — masak sekali, makan 3 kali.') + f'''
 <div style="position:absolute;left:70px;right:70px;top:390px;display:grid;grid-template-columns:150px 1fr 1fr 1.3fr 1fr 1fr;gap:10px">{hdr}</div>
 <div style="position:absolute;left:70px;right:70px;top:450px;display:grid;gap:14px">{srows}</div>
 <div style="position:absolute;left:70px;right:70px;top:1560px;font-size:19px;color:#8A6A54;line-height:1.5"><b>Singkatan:</b> F1 – Formula 1 Shake · F3 – Protein · OO – Olive Oil · CO – Coconut Oil · PB – Peanut Butter · sb – sudu besar · sk – sudu kecil · kcal anggaran setiap hidangan</div>''', 'MEAL PREP')
 
-# 16-20 meal plans
+# meal plans: 2 pages each (menu harian + resepi lunch)
+def mrow(m, t, c, im, title, sub, extra=''):
+    return (f'<div class="card" style="display:flex;gap:26px;align-items:center;padding:18px;height:246px">'
+            f'<div style="width:108px;height:108px;border-radius:50%;background:{c};color:#fff;font-weight:800;font-size:40px;display:flex;align-items:center;justify-content:center;flex:none">{m}</div>'
+            f'<div class="ph" style="width:210px;height:210px;flex:none"><img src="img/{im}.jpg"></div>'
+            f'<div class="fit" data-max="36" style="flex:1;height:210px;display:flex;flex-direction:column;justify-content:center">'
+            f'<div class="lbl" style="font-size:.7em">{t}</div><div style="font-weight:700;font-size:1.15em;line-height:1.2">{title}</div>'
+            f'<div style="color:#8A6A54;font-size:.85em;margin-top:.2em">{sub}</div>{extra}</div></div>')
+F1SUB = 'Smoothie / puding / overnight oats / muffin / pancake (m/s 9–11)'
 for i, L in enumerate(LUNCH):
     sp = SNEK_PAGI[i]; st = SNEK_PETANG[i]
-    def tl(no, t, inner, c='#C89B5C'):
-        return f'<div style="display:flex;gap:16px"><div style="width:64px;height:64px;border-radius:50%;background:{c};color:#fff;font-weight:700;font-size:24px;display:flex;align-items:center;justify-content:center;flex:none">{no}</div><div style="flex:1"><div class="lbl" style="margin-top:6px">{t}</div>{inner}</div></div>'
-    f1 = '<div style="font-size:22px;font-weight:600">F1 Shake</div><div style="font-size:18px;color:#8A6A54">smoothie / puding / overnight oats / muffin / pancake — m/s 9–11</div>'
-    left = f'''<div style="display:flex;flex-direction:column;gap:22px">
- {tl(1, 'SARAPAN · 7:30', f1)}
- {tl(2, 'SNEK PAGI · 10:00', f'<div class="ph" style="height:180px;margin:6px 0 8px"><img src="img/{sp[0]}.jpg"></div><div style="font-size:21px;font-weight:600;line-height:1.3">{E(sp[1])}</div><div style="font-size:18px;color:#8A6A54">±{sp[2]} kcal</div>')}
- {tl(3, 'TENGAHARI · 12:30', '<div style="font-size:21px;font-weight:600">Meal prep →</div>', '#6E8B5A')}
- {tl(4, 'SNEK PETANG · 5:00', f'<div class="ph" style="height:180px;margin:6px 0 8px"><img src="img/{st[0]}.jpg"></div><div style="font-size:21px;font-weight:600">{E(st[1])}</div><div style="font-size:18px;color:#8A6A54">±{st[2]} kcal</div><ul class="l" style="font-size:17px;margin-top:4px">{lis(st[3])}</ul>')}
- {tl(5, 'MALAM · 8:00', f1, '#4A2F22')}</div>'''
-    right = f'''<div class="card" style="position:absolute;left:470px;right:70px;top:250px;bottom:110px;overflow:hidden;display:flex;flex-direction:column">
- <div class="ph" style="height:440px;border-radius:0;position:relative"><img src="img/{L["img"]}.jpg">
-  <div style="position:absolute;left:24px;top:24px;background:#F7F0E5;color:#4A2F22;font-weight:700;letter-spacing:2px;font-size:18px;padding:8px 16px;border-radius:30px">MEAL 3 · MEAL PREP 3 HIDANGAN</div></div>
- <div style="padding:26px 34px 0">
-  <div class="pf" style="font-size:48px;line-height:1.05">{E(L["name"])}</div>
-  <div style="font-size:21px;color:#7A5A44;margin-top:6px">{E(L["sub"])}</div>
-  <div style="display:flex;gap:10px;margin-top:16px;flex-wrap:wrap"><span class="badge" style="font-size:22px">±{L["kcal"]} <small>kcal / hidangan</small></span><span class="badge g" style="font-size:22px">{L["prot"]}g <small>protein</small></span></div>
-  <div style="font-size:19px;margin-top:14px;color:#4A2F22"><b>Karbo:</b> {E(L["karbo"])} &nbsp;·&nbsp; <b>Protein:</b> {E(L["protein"])}</div>
- </div>
- <div class="fit" data-max="21" style="flex:1;padding:16px 34px 26px;display:grid;grid-template-columns:1fr 1.15fr;gap:1.2em">
-  <div><div class="lbl">BAHAN (3 HIDANGAN)</div><ul class="l">{lis(L["bahan"])}</ul></div>
-  <div><div class="lbl">CARA PENYEDIAAN</div><ol class="s">{steps(L["cara"])}</ol></div>
- </div></div>'''
-    add(f'''<div style="position:absolute;left:70px;top:140px;width:360px"><span class="h1" style="position:static"><span class="tag">{E(L["days"].upper())}</span></span>
- <div class="pf" style="font-size:64px;line-height:1;margin-top:14px">Meal Plan {L["no"]}</div></div>
- <div style="position:absolute;left:70px;top:330px;width:370px">{left}</div>{right}''', f'MEAL PLAN {L["no"]}')
+    sti = f'<ul class="l" style="font-size:.78em;margin-top:.3em;display:grid;grid-template-columns:1fr 1fr;column-gap:1em">{lis(st[3])}</ul>'
+    rows = (mrow('M1', 'SARAPAN · 7:30 – 8:00', '#C89B5C', 'shake', 'F1 Nutrition Shake', F1SUB) +
+            mrow('M2', 'SNEK PAGI · 10:00', '#A67C52', sp[0], E(sp[1]), f'±{sp[2]} kcal') +
+            mrow('M3', 'LUNCH · 12:30 – 2:30', '#6E8B5A', L['img'], E(L['name']), f'±{L["kcal"]} kcal · {L["prot"]}g protein · resepi di halaman sebelah →') +
+            mrow('M4', 'SNEK PETANG · 5:00', '#A67C52', st[0], E(st[1]), f'±{st[2]} kcal', sti) +
+            mrow('M5', 'MALAM · 8:00 – 9:00', '#4A2F22', 'shake', 'F1 Nutrition Shake', F1SUB))
+    add(head(L['days'].upper(), f'Meal Plan {L["no"]}', 'Menu harian — ulang 3 hari.') +
+        f'<div style="position:absolute;left:70px;right:70px;top:370px;display:grid;gap:18px">{rows}</div>', f'MEAL PLAN {L["no"]}')
+    add(f'<div class="ph" style="position:absolute;left:0;top:0;width:1240px;height:620px;border-radius:0"><img src="img/{L["img"]}.jpg"></div>'
+        f'<div style="position:absolute;left:60px;top:50px;background:#F7F0E5;color:#4A2F22;font-weight:700;letter-spacing:2px;font-size:22px;padding:10px 20px;border-radius:30px">MEAL PLAN {L["no"]} · M3 · MEAL PREP 3 HIDANGAN</div>'
+        f'<div class="card" style="position:absolute;left:70px;right:70px;top:540px;bottom:110px;padding:40px 50px;display:flex;flex-direction:column">'
+        f'<div class="pf" style="font-size:62px;line-height:1.05">{E(L["name"])}</div>'
+        f'<div style="font-size:26px;color:#7A5A44;margin-top:6px">{E(L["sub"])}</div>'
+        f'<div style="display:flex;gap:12px;margin-top:18px;flex-wrap:wrap;align-items:center"><span class="badge" style="font-size:28px">±{L["kcal"]} <small>kcal / hidangan</small></span><span class="badge g" style="font-size:28px">{L["prot"]}g <small>protein</small></span>'
+        f'<span style="font-size:23px;margin-left:10px"><b>Karbo:</b> {E(L["karbo"])} · <b>Protein:</b> {E(L["protein"])}</span></div>'
+        f'<div class="fit" data-max="28" style="flex:1;margin-top:24px;display:grid;grid-template-columns:1fr 1.15fr;gap:1.4em">'
+        f'<div><div class="lbl">BAHAN (3 HIDANGAN)</div><ul class="l">{lis(L["bahan"])}</ul></div>'
+        f'<div><div class="lbl">CARA PENYEDIAAN</div><ol class="s">{steps(L["cara"])}</ol></div></div></div>', f'MEAL PLAN {L["no"]} · RESEPI')
 
 for n, (b, s) in enumerate(pages, 1):
     page(n, b, s)
