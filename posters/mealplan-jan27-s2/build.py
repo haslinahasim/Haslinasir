@@ -65,7 +65,7 @@ LUNCH = [
 SNEK_PAGI = [
  ('s-jambu', 'Jambu Batu + 5 Biji Gajus', 115),
  ('s-oren', '1 Biji Oren + 1 Telur Rebus', 130),
- ('s-hummus', 'Batang Lobak & Timun + 2 sb Hummus', 120),
+ ('s-pisang', '2 Biji Pisang Emas', 120),
  ('s-edamame', '1 Cawan Edamame Rebus', 190),
  ('s-anggur', '15 Biji Anggur + 1 Keping Cheese', 130),
 ]
@@ -79,8 +79,8 @@ SNEK_PETANG = [
   ['2 keping roti wholemeal', '1 keping cheese slice', '1 biji tomato – hiris', 'Tabur oregano / mixed herbs']),
  ('ubi-telur', 'Ubi Keledek Kukus + Telur', 205,
   ['150g ubi keledek – kukus', '1 biji telur rebus', 'Secubit garam pink & lada hitam', 'Boleh bawa dalam bekas kecil']),
- ('wrap-hummus', 'Wrap Hummus & Sayur', 235,
-  ['1 keping wholemeal wrap', '2 sb hummus', 'Lobak merah parut & hirisan timun', 'Daun salad']),
+ ('lempeng-pisang', 'Lempeng Pisang Oat', 290,
+  ['1 biji pisang masak – lenyek', '3 sb rolled oat + 1 biji telur', 'Secubit garam & kayu manis', 'Masak atas pan non-stick + sedikit OO']),
 ]
 
 PES = [
@@ -151,12 +151,12 @@ GROC = [
    ('Karbohidrat', ['Beras basmathi', 'Spaghetti wholemeal', 'Roti wholemeal', 'Wholemeal wrap']),
    ('Perasa & lain-lain', ['Olive oil', 'Garam pink, lada hitam & lada sulah', 'Cili kering & cili flakes', 'Tomato paste', 'Kayu manis & bunga lawang',
                            'Serbuk kunyit, kari / tandoori, paprika & jintan putih', 'Kicap rendah garam', 'Madu', 'Mixed herbs / oregano',
-                           'Gajus', 'Hummus (siap / buat sendiri)'])]),
+                           'Gajus', 'Rolled oat'])]),
  ('SAYUR & BUAH', 'groceries', [
    ('Sayuran', ['Bawang besar, bawang putih & bawang holland', 'Halia & daun bawang', 'Cili merah & cili padi', 'Tomato & tomato ceri', 'Timun',
                 'Kacang buncis', 'Brokoli', 'Cendawan butang', 'Capsicum', 'Lobak merah', 'Daun salad', 'Daun pasli & daun pudina', 'Edamame',
                 'Ubi keledek', 'Limau kasturi & lemon']),
-   ('Buah', ['Jambu batu', 'Oren', 'Anggur', 'Avocado'])]),
+   ('Buah', ['Jambu batu', 'Oren', 'Anggur', 'Avocado', 'Pisang emas & pisang masak'])]),
  ('PROTEIN & TENUSU', 's-telur', [
    ('Protein', ['Dada ayam – ±2kg', 'Udang besar – 450g', 'Telur – ±10 biji']),
    ('Tenusu', ['Greek yogurt asli (plain) – ±500g', 'Cheese slice', 'Keju mozzarella & parmesan'])]),
