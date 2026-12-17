@@ -168,6 +168,29 @@ MJC = [(wt(162), chip("Tak cukup protein = boleh kurang otot", RED, icon="!", f=
        (wt(176), chip("Tetap perlukan meal replacement", GREEN, icon="ok", f=F(XB, 38))),
        (wt(182), chip("Bantu sokong pengambilan protein", GREEN, icon="ok", f=F(XB, 38)))]
 MJS = stamp("MASIH BOLEH JOIN PROGRAM!", RED, 50)
+# ---------- pengalaman CH (penutup) ----------
+TK = wt(208)
+KH = pill("PENGALAMAN SAYA", F(BLK, 44), CREAM, ESP, padx=44)
+K20 = stext("20 TAHUN", F(BLK, 150), CARAMEL)
+KM = chip("Makan macam biasa", GREEN, icon="ok")
+def kcard():
+    w, h = 820, 300; im = Image.new("RGBA", (w + 40, h + 40), (0, 0, 0, 0)); sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle([20, 34, w + 20, h + 34], 40, fill=(60, 35, 20, 120)); im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(12)))
+    d = ImageDraw.Draw(im); d.rounded_rectangle([20, 20, w + 20, h + 20], 40, fill=ESP); d.rounded_rectangle([36, 36, w + 4, h + 4], 30, outline=GOLD + (150,), width=2)
+    p = cut(PI + "pc-4470-my.png", 250); im.alpha_composite(p, (40, 20 + (h - p.height) // 2 + 10))
+    x = 20 + 290 + (w - 300) / 2
+    d.text((x, 20 + 80), "Ganti 1–2 meal", font=F(BLK, 58), fill=GOLD, anchor="mm")
+    d.text((x, 20 + 160), "dengan meal replacement", font=fit("dengan meal replacement", XB, 40, 430), fill=CREAM, anchor="mm")
+    d.text((x, 20 + 225), "Herbalife", font=F(GV, 80), fill=GOLD, anchor="mm"); return im
+KC2 = kcard()
+KS = [pill("SIMPLE", F(BLK, 50), CREAM, GREEN, padx=46), pill("MUDAH", F(BLK, 50), CREAM, BLUE, padx=46)]
+KK2 = stamp("KEKAL SAMPAI BILA-BILA!", RED, 52)
+def disc():
+    f = F(XB, 26); l1 = "Produk ini tidak bertujuan untuk mendiagnosis, merawat,"; l2 = "menyembuh atau mencegah sebarang penyakit."
+    d = ImageDraw.Draw(Image.new("RGBA", (1, 1))); w = int(max(d.textlength(l1, font=f), d.textlength(l2, font=f))) + 60
+    im = Image.new("RGBA", (w, 96), (0, 0, 0, 0)); d = ImageDraw.Draw(im); d.rounded_rectangle([0, 0, w - 1, 95], 26, fill=(40, 25, 18, 200))
+    d.text((w / 2, 30), l1, font=f, fill=CREAM, anchor="mm"); d.text((w / 2, 66), l2, font=f, fill=CREAM, anchor="mm"); return im
+DISC = disc()
 MJN = pill("Ambil di bawah nasihat doktor", F(XB, 30), CREAM, ESP, padx=30)
 # ---------- konsep meal replacement ----------
 MRH = [stext("KONSEP", F(BLK, 64), ESP), stext("Meal Replacement", fit("Meal Replacement", GV, 130, 840), CARAMEL, shadow=50)]
@@ -253,7 +276,18 @@ for fi in range(int(TOTAL * FPS)):
             if t >= ct: paste(img, c, CX, 950 + j * 112, sc=pop(t, ct), a=a)
         if t >= wt(186): paste(img, MJS, CX, 1415, sc=pop(t, wt(186), 0.45), a=a)
         paste(img, MJN, CX, 1530, a=a * ease((t - TJ - 0.5) / 0.4))
-    if t >= TF:
-        paste(img, LOGO, CX, 560, sc=0.75 * pop(t, TF, 0.4)); paste(img, END, W / 2, 950, sc=pop(t, TF + 0.1, 0.5))
+    if TF <= t < TK:
+        a = 1 - ease((t - TK + 0.3) / 0.3) if t > TK - 0.3 else 1
+        paste(img, LOGO, CX, 560, sc=0.75 * pop(t, TF, 0.4), a=a); paste(img, END, W / 2, 950, sc=pop(t, TF + 0.1, 0.5), a=a)
+    if t >= TK:
+        u = ease((t - TK) / 0.4)
+        paste(img, KH, CX, 330, a=u)
+        if t >= wt(212): paste(img, K20, CX, 470, sc=pop(t, wt(212), 0.45))
+        if t >= wt(215): paste(img, KM, CX, 650, sc=pop(t, wt(215)))
+        if t >= wt(219): paste(img, KC2, CX, 880, sc=pop(t, wt(219), 0.45))
+        if t >= wt(228): paste(img, KS[0], CX - 150, 1130, sc=pop(t, wt(228)))
+        if t >= wt(229): paste(img, KS[1], CX + 150, 1130, sc=pop(t, wt(229)))
+        if t >= wt(232): paste(img, KK2, CX, 1280, sc=pop(t, wt(232), 0.45))
+        if t >= wt(223): paste(img, DISC, CX, 1480, a=ease((t - wt(223)) / 0.4))
     enc.stdin.write(img.convert("RGB").tobytes())
 enc.stdin.close(); enc.wait(); print("done", OUT, TOTAL)
