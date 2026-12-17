@@ -87,6 +87,7 @@ VO = 0.3; WD = json.load(open("words.json")); wt = lambda i: WD[i]["s"] + VO
 TOTAL = WD[-1]["e"] + VO + 2.0
 pop = lambda t, t0, d=0.35: back((t - t0) / d) if t >= t0 else 0
 G = "/home/user/Haslinasir/gaya-video/"
+WP = sys.argv[1] if len(sys.argv) > 1 else "wp.mov"   # rakaman skrin Wellness Profile klien
 
 def circ(path, d, bg=(255, 250, 242), ring=CARAMEL, zoom=1.0):
     im = Image.open(path).convert("RGBA")
@@ -158,12 +159,33 @@ LISTEN = endc([(105, "Dengar sampai", F(XB, 54), CREAM), (205, "HABIS ya!", F(BL
 ASK = endc([(100, "Ada soalan?", F(GV, 110), GOLD), (225, "Tanya di GRUP", F(BLK, 54), CREAM), (305, "atau COACH anda", F(BLK, 54), CREAM)], 370)
 
 enc = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-    "-i", "music_soft.wav", "-i", "narasi.mp3", "-filter_complex",
+    "-i", "music_soft.wav", "-i", "narasi.wav", "-filter_complex",
     f"[2:a]adelay={int(VO*1000)}:all=1,highpass=f=110,lowpass=f=11000,afftdn=nr=14:nf=-32:tn=1,deesser=i=0.4,acompressor=threshold=-20dB:ratio=3,loudnorm=I=-15:TP=-1.5,apad,asplit[v][sc];"
     f"[1:a]volume=1.6,atrim=0:{TOTAL},afade=t=in:d=0.5[m];[m][sc]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[md];"
     f"[v][md]amix=inputs=2:duration=first:normalize=0,atrim=0:{TOTAL},afade=t=out:st={TOTAL-1.5}:d=1.5,alimiter=limit=0.95,aresample=48000[a]", "-map", "0:v", "-map", "[a]",
     "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-ac", "2", "-movflags", "+faststart", OUT], stdin=subprocess.PIPE)
 T_OK, T_MORE, T_SO, T_ASK = wt(27), wt(54), wt(65), wt(71)
+# ---------- contoh rakaman Wellness Profile (dipercepatkan) ----------
+CW, CH_ = 420, 933; SP = 12.0; CL0 = wt(47) + 0.6; CLD = 56.5 / SP + 0.9
+raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", "4", "-t", "56.5", "-i", WP, "-vf", f"setpts=PTS/{SP},fps=30,scale={CW}:{CH_}:flags=lanczos,tpad=stop_mode=clone:stop_duration=1.0",
+                      "-f", "rawvideo", "-pix_fmt", "rgb24", "-an", "-"], capture_output=True).stdout
+CLIP = np.frombuffer(raw, np.uint8).reshape(-1, CH_, CW, 3).copy()
+for k in range(len(CLIP)):   # kaburkan notifikasi atas (ada nama ahli) bila keluar ~saat 59+
+    if 4 + k / 30 * SP >= 58.6 or k / 30 >= 56.5 / SP: CLIP[k, 40:165] = cv2.GaussianBlur(CLIP[k, 40:165], (0, 0), 9)
+CMASK = Image.new("L", (CW, CH_), 0); ImageDraw.Draw(CMASK).rounded_rectangle([0, 0, CW - 1, CH_ - 1], 34, fill=255)
+CBEZ = Image.new("RGBA", (CW + 110, CH_ + 110), (0, 0, 0, 0)); sh = Image.new("RGBA", CBEZ.size, (0, 0, 0, 0))
+ImageDraw.Draw(sh).rounded_rectangle([40, 54, CW + 70, CH_ + 80], 52, fill=(20, 12, 8, 150)); CBEZ.alpha_composite(sh.filter(ImageFilter.GaussianBlur(16)))
+ImageDraw.Draw(CBEZ).rounded_rectangle([40, 40, CW + 70, CH_ + 70], 50, fill=(40, 28, 22), outline=GOLD, width=3)
+CLBL = pill("CONTOH: WELLNESS PROFILE", F(BLK, 42), ESP, GOLD, padx=40)
+CSUB = pill("dalam apps  |  dipercepatkan", F(XB, 30), CREAM, ESP, padx=30)
+def clip_layer(img, t):
+    u = ease((t - CL0) / 0.35) * (1 - ease((t - CL0 - CLD + 0.3) / 0.3))
+    ov = Image.new("RGBA", (W, H), ESP + (int(170 * u),)); img.alpha_composite(ov)
+    if u < 0.02: return
+    k = min(int((t - CL0) * 30), len(CLIP) - 1); fr = Image.fromarray(CLIP[max(k, 0)]).filter(ImageFilter.UnsharpMask(2, 60, 2))
+    lay = Image.new("RGBA", CBEZ.size, (0, 0, 0, 0)); lay.alpha_composite(CBEZ); lay.paste(fr, (55, 55), CMASK)
+    paste(img, lay, CX, 1010, sc=0.85 + 0.15 * u, a=u)
+    paste(img, CLBL, CX, 455, a=u); paste(img, CSUB, CX, 1555, a=u)
 for fi in range(int(TOTAL * FPS)):
     t = fi / FPS; img = BG.copy(); dl = ImageDraw.Draw(img)
     for (x, y, ph, sp, col) in LEAF[:12]:
@@ -191,5 +213,6 @@ for fi in range(int(TOTAL * FPS)):
         paste(img, LOGO, CX, 470, sc=0.85 * pop(t, T_SO + 0.3, 0.45))
         paste(img, LISTEN, W / 2, 790, sc=pop(t, T_SO + 0.3, 0.45))
         if t > T_ASK: paste(img, ASK, W / 2, 1180, sc=pop(t, T_ASK, 0.45))
+    if CL0 <= t < CL0 + CLD: clip_layer(img, t)
     enc.stdin.write(img.convert("RGB").tobytes())
 enc.stdin.close(); enc.wait(); print("done", OUT, TOTAL)
