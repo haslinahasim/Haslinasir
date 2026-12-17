@@ -175,7 +175,7 @@ while True:
             wig = 4 * math.sin(t * 14) if (j == 2 and t > 10.3) else (-3 + 3 * j)
             sc = back(le / 0.35) * (1.08 if (j == 2 and t > 10.3) else 1)
             paste(img, c, CX, base_y, min(1, ease(le / 0.12)) * oc, sc, rot=wig)
-            if t > 10.5 + j * 0.25: paste(img, TICK, CX - c.width / 2 + 95, base_y - 6, oc, back((t - 10.5 - j * 0.25) / 0.3))
+            if j == 2 and t > 10.5: paste(img, TICK, CX - c.width / 2 + 64, base_y - 10, oc, back((t - 10.5) / 0.3) * 1.1)   # tick Herbalife sahaja
     if t >= 2.0:                                                   # CTA kecil dari saat ke-2 hingga habis
         q = (t - 2.0) / 0.4; paste(img, CTA, CX, 1465, min(1, ease(q * 1.5)), back(q) * (1 + 0.02 * math.sin(t * 5)))
     enc.stdin.write(img.convert("RGB").tobytes())
