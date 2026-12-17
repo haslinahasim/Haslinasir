@@ -173,27 +173,27 @@ FONTS = '<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:i
 CSS = '''
 *{margin:0;padding:0;box-sizing:border-box}
 body{background:#ddd}
-.poster{width:1240px;height:1754px;position:relative;overflow:hidden;background:#F7F0E5;font-family:Poppins,sans-serif;color:#4A2F22}
+.poster{width:1240px;height:1754px;position:relative;overflow:hidden;background:#F7F0E5;font-family:Poppins,sans-serif;color:#2E1C14;font-weight:500}
 .pf{font-family:'Playfair Display',serif}
-.top{position:absolute;left:70px;right:70px;top:54px;display:flex;justify-content:space-between;align-items:center;font-size:20px;letter-spacing:3px;font-weight:600;color:#A67C52}
+.top{position:absolute;left:70px;right:70px;top:54px;display:flex;justify-content:space-between;align-items:center;font-size:20px;letter-spacing:3px;font-weight:600;color:#8B5A2B}
 .top img{height:62px}
-.foot{position:absolute;left:70px;right:70px;bottom:40px;display:flex;justify-content:space-between;font-size:18px;letter-spacing:2px;color:#A67C52;font-weight:500;border-top:2px solid #E3D3BD;padding-top:16px}
+.foot{position:absolute;left:70px;right:70px;bottom:40px;display:flex;justify-content:space-between;font-size:18px;letter-spacing:2px;color:#8B5A2B;font-weight:500;border-top:2px solid #E3D3BD;padding-top:16px}
 .h1{position:absolute;left:70px;right:70px;top:140px}
-.h1 .tag{display:inline-block;background:#6E8B5A;color:#fff;font-weight:700;font-size:20px;letter-spacing:3px;padding:8px 18px;border-radius:30px}
-.h1 h1{font-family:'Playfair Display',serif;font-size:76px;line-height:1.05;color:#4A2F22;margin-top:16px}
-.h1 p{font-size:26px;color:#7A5A44;margin-top:10px}
+.h1 .tag{display:inline-block;background:#4F7A3D;color:#fff;font-weight:700;font-size:20px;letter-spacing:3px;padding:8px 18px;border-radius:30px}
+.h1 h1{font-family:'Playfair Display',serif;font-size:76px;line-height:1.05;color:#2E1C14;margin-top:16px}
+.h1 p{font-size:26px;color:#3F2A1F;margin-top:10px}
 .card{background:#fff;border-radius:28px;box-shadow:0 6px 24px rgba(90,60,40,.08)}
 .ph{border-radius:24px;overflow:hidden}.ph img{width:100%;height:100%;object-fit:cover;display:block}
 ul.l{list-style:none}ul.l li{position:relative;padding-left:1.1em;margin:.28em 0;line-height:1.35}
-ul.l li:before{content:'';position:absolute;left:0;top:.52em;width:.42em;height:.42em;border-radius:50%;background:#C89B5C}
-ul.l li.sh{padding-left:0;font-weight:700;color:#6E8B5A;margin-top:.6em;letter-spacing:1px;font-size:.88em;text-transform:uppercase}ul.l li.sh:before{display:none}
+ul.l li:before{content:'';position:absolute;left:0;top:.52em;width:.42em;height:.42em;border-radius:50%;background:#B07A3A}
+ul.l li.sh{padding-left:0;font-weight:700;color:#4F7A3D;margin-top:.6em;letter-spacing:1px;font-size:.88em;text-transform:uppercase}ul.l li.sh:before{display:none}
 ol.s{list-style:none;counter-reset:s}ol.s li{counter-increment:s;position:relative;padding-left:1.8em;margin:.42em 0;line-height:1.38}
-ol.s li:before{content:counter(s);position:absolute;left:0;top:.05em;width:1.3em;height:1.3em;border-radius:50%;background:#4A2F22;color:#F7F0E5;font-weight:700;font-size:.85em;display:flex;align-items:center;justify-content:center}
-.lbl{font-weight:700;letter-spacing:3px;font-size:.78em;color:#A67C52;margin-bottom:.3em}
+ol.s li:before{content:counter(s);position:absolute;left:0;top:.05em;width:1.3em;height:1.3em;border-radius:50%;background:#2E1C14;color:#F7F0E5;font-weight:700;font-size:.85em;display:flex;align-items:center;justify-content:center}
+.lbl{font-weight:700;letter-spacing:3px;font-size:.78em;color:#8B5A2B;margin-bottom:.3em}
 .fit{overflow:hidden}
-.badge{display:inline-flex;align-items:baseline;gap:6px;background:#4A2F22;color:#F7F0E5;border-radius:40px;padding:10px 22px;font-weight:700;font-size:26px}
+.badge{display:inline-flex;align-items:baseline;gap:6px;background:#2E1C14;color:#F7F0E5;border-radius:40px;padding:10px 22px;font-weight:700;font-size:26px}
 .badge small{font-size:18px;font-weight:500;opacity:.85}
-.badge.g{background:#6E8B5A}.badge.o{background:#C89B5C}
+.badge.g{background:#4F7A3D}.badge.o{background:#B07A3A}
 '''
 FIT = '''<script>document.fonts.ready.then(()=>{let mn=99;document.querySelectorAll('.fit').forEach(b=>{let f=+b.dataset.max||28;b.style.fontSize=f+'px';
 while((b.scrollHeight>b.clientHeight+1||b.scrollWidth>b.clientWidth+1)&&f>14){f-=.5;b.style.fontSize=f+'px'}mn=Math.min(mn,f)});document.body.dataset.fs=mn})</script>'''
@@ -219,18 +219,18 @@ def add(body, sec=''):
 
 # 1 cover
 add(f'''
-<div style="position:absolute;inset:0;background:#4A2F22"></div>
+<div style="position:absolute;inset:0;background:#2E1C14"></div>
 <div class="ph" style="position:absolute;left:0;top:0;width:1240px;height:1000px;border-radius:0"><img src="img/cover-prep.jpg"></div>
-<div style="position:absolute;left:0;top:700px;width:1240px;height:300px;background:linear-gradient(rgba(74,47,34,0),#4A2F22)"></div>
+<div style="position:absolute;left:0;top:700px;width:1240px;height:300px;background:linear-gradient(rgba(74,47,34,0),#2E1C14)"></div>
 <div style="position:absolute;left:60px;top:56px;background:#F7F0E5;border-radius:24px;padding:14px 22px"><img src="img/tpfm.png" style="height:84px;display:block"></div>
-<div style="position:absolute;right:60px;top:70px;background:#C89B5C;color:#fff;font-weight:700;letter-spacing:3px;font-size:22px;padding:12px 24px;border-radius:40px">{EDISI}</div>
+<div style="position:absolute;right:60px;top:70px;background:#B07A3A;color:#fff;font-weight:700;letter-spacing:3px;font-size:22px;padding:12px 24px;border-radius:40px">{EDISI}</div>
 <div style="position:absolute;left:80px;right:80px;top:930px;color:#F7F0E5">
  <div style="font-size:26px;letter-spacing:8px;font-weight:600;color:#E0C08F">TEAM POWERFIT MALAYSIA</div>
  <div class="pf" style="font-size:150px;line-height:.95;margin-top:18px">Meal Plan</div>
  <div class="pf" style="font-size:64px;font-style:italic;color:#E0C08F;margin-top:6px">& Groceries List</div>
  <div style="font-size:28px;margin-top:26px;line-height:1.5;opacity:.92">15 hari · 5 resepi meal prep (3 hidangan setiap satu) · snek office-friendly · panduan nutrition</div>
  <div style="display:flex;gap:16px;margin-top:40px">
-  <span class="badge o">500–600 <small>kcal lunch</small></span><span class="badge g">≤ 350 <small>kcal snek petang</small></span><span class="badge" style="background:#F7F0E5;color:#4A2F22">Meal prep <small>3 hidangan</small></span>
+  <span class="badge o">500–600 <small>kcal lunch</small></span><span class="badge g">≤ 350 <small>kcal snek petang</small></span><span class="badge" style="background:#F7F0E5;color:#2E1C14">Meal prep <small>3 hidangan</small></span>
  </div>
 </div>
 <div style="position:absolute;left:80px;right:80px;bottom:110px;display:flex;justify-content:space-between;color:#E0C08F;font-size:24px;letter-spacing:6px;font-weight:600"><span>LOOK GREAT</span><span>FEEL GREAT</span><span>BE GREAT</span></div>
@@ -242,23 +242,23 @@ elak = ['Daging merah', 'Gula (gula putih, gula perang dll.)', 'Air berperisa, b
 tips = ['Jangan pilih makanan bergoreng atau bersalut tepung', 'Pilih hidangan bakar, rebus atau kukus', 'Elakkan kuah (lebih daripada 3 sudu)',
         'Elakkan sayur bergoreng — pilih ulam atau sayur segar', 'Ikut portion yang disarankan dalam program']
 add(head('INFO PESERTA', 'Sebelum Kita Mula', 'Ini pelan pemakanan peribadi anda. Pemantauan & bimbingan coach penting untuk penurunan berat badan yang sihat.') + f'''
-<div class="card" style="position:absolute;left:70px;right:70px;top:420px;height:220px;padding:34px 40px;display:flex;gap:30px;align-items:center;background:#4A2F22;color:#F7F0E5">
+<div class="card" style="position:absolute;left:70px;right:70px;top:420px;height:220px;padding:34px 40px;display:flex;gap:30px;align-items:center;background:#2E1C14;color:#F7F0E5">
  <div class="pf" style="font-size:90px;color:#E0C08F;line-height:1">!</div>
  <div style="font-size:26px;line-height:1.5">Ada alahan pada mana-mana makanan? <b>Rujuk coach anda secara peribadi</b> sebelum mula. Pelan ini dirangka untuk bantu proses penurunan berat badan secara optimum & efektif.</div>
 </div>
 <div class="card fit" data-max="32" style="position:absolute;left:70px;width:530px;top:680px;height:900px;padding:40px">
  <div class="lbl">PERKARA PERLU DIELAKKAN</div><ul class="l">{lis(elak)}</ul>
- <div style="font-size:.75em;color:#8A6A54;margin-top:1em">*Kecuali tuna chunks in water — dibenarkan dalam snek.</div>
+ <div style="font-size:.75em;color:#4A3426;margin-top:1em">*Kecuali tuna chunks in water — dibenarkan dalam snek.</div>
 </div>
 <div class="card fit" data-max="32" style="position:absolute;right:70px;width:530px;top:680px;height:900px;padding:40px;background:#EEF2E8">
- <div class="lbl" style="color:#6E8B5A">TAK SEMPAT MEAL PREP? TIPS MAKAN LUAR</div><ul class="l">{lis(tips)}</ul>
+ <div class="lbl" style="color:#4F7A3D">TAK SEMPAT MEAL PREP? TIPS MAKAN LUAR</div><ul class="l">{lis(tips)}</ul>
  <div class="ph" style="height:300px;margin-top:1em"><img src="img/ikan-bakar.jpg"></div>
 </div>''', 'INFO PESERTA')
 
 # 3 kandungan
 toc = [('Senarai Barang Dapur', 4), ('Bahan Kering Asas', 5), ('Bahan Asas Nutrition', 6), ('Extra Resepi: Pes & Sos', 7), ('TPFM Specialty', 9),
        ('Panduan Nutrition', 12), ('Ringkasan Meal Plan 15 Hari', 15), ('Meal Plan 1 – 5 & Resepi Meal Prep', 16)]
-rows = ''.join(f'<div style="display:flex;align-items:baseline;gap:16px;padding:26px 0;border-bottom:2px dashed #E3D3BD"><span class="pf" style="font-size:44px;color:#C89B5C;width:80px">{p:02d}</span><span style="font-size:34px;font-weight:600;flex:1">{E(t)}</span></div>' for t, p in toc)
+rows = ''.join(f'<div style="display:flex;align-items:baseline;gap:16px;padding:26px 0;border-bottom:2px dashed #E3D3BD"><span class="pf" style="font-size:44px;color:#B07A3A;width:80px">{p:02d}</span><span style="font-size:34px;font-weight:600;flex:1">{E(t)}</span></div>' for t, p in toc)
 add(head('KANDUNGAN', 'Isi Kandungan') + f'''
 <div style="position:absolute;left:70px;width:620px;top:330px">{rows}</div>
 <div style="position:absolute;right:70px;width:440px;top:350px;display:grid;gap:22px">
@@ -271,14 +271,14 @@ for t, im, groups in GROC:
     inner = ''.join(f'<div class="lbl" style="margin-top:.8em">{E(g.upper())}</div><ul class="l">{lis(it)}</ul>' for g, it in groups)
     cols += f'''<div class="card" style="display:flex;flex-direction:column;overflow:hidden">
  <div class="ph" style="height:130px;border-radius:0"><img src="img/{im}.jpg"></div>
- <div style="background:#4A2F22;color:#F7F0E5;font-weight:700;letter-spacing:2px;font-size:24px;padding:14px 24px">{E(t)}</div>
+ <div style="background:#2E1C14;color:#F7F0E5;font-weight:700;letter-spacing:2px;font-size:24px;padding:14px 24px">{E(t)}</div>
  <div class="fit" data-max="28" style="flex:1;padding:10px 22px 20px">{inner}</div></div>'''
 add(head('GROCERIES LIST', 'Senarai Barang Dapur', 'Disusun ikut resepi meal plan ini — untuk 15 hari, 1 orang.') +
     f'<div style="position:absolute;left:70px;right:70px;top:390px;height:1250px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px">{cols}</div>', 'GROCERIES LIST')
 
 # 5 bahan kering asas
 def tile(im, t, d, h=330):
-    return f'<div class="card" style="overflow:hidden"><div class="ph" style="height:{h}px;border-radius:0"><img src="img/{im}.jpg"></div><div style="padding:22px 28px"><div style="font-weight:700;font-size:28px">{E(t)}</div><div style="font-size:22px;color:#7A5A44;margin-top:6px;line-height:1.4">{d}</div></div></div>'
+    return f'<div class="card" style="overflow:hidden"><div class="ph" style="height:{h}px;border-radius:0"><img src="img/{im}.jpg"></div><div style="padding:22px 28px"><div style="font-weight:700;font-size:28px">{E(t)}</div><div style="font-size:22px;color:#3F2A1F;margin-top:6px;line-height:1.4">{d}</div></div></div>'
 add(head('GROCERIES LIST', 'Bahan Kering Asas', 'Pilihan yang betul dari awal — senang untuk konsisten.') + f'''
 <div style="position:absolute;left:70px;right:70px;top:390px;display:grid;grid-template-columns:1fr 1fr;gap:26px">
 {tile('beras', 'Beras', 'Beras perang, beras basmathi, beras rebus, beras merah atau beras low GI.')}
@@ -288,7 +288,7 @@ add(head('GROCERIES LIST', 'Bahan Kering Asas', 'Pilihan yang betul dari awal �
 </div>
 <div class="card" style="position:absolute;left:70px;right:70px;top:1330px;height:250px;overflow:hidden;display:flex">
  <div class="ph" style="width:380px;border-radius:0"><img src="img/garam.jpg"></div>
- <div style="padding:40px;display:flex;flex-direction:column;justify-content:center"><div style="font-weight:700;font-size:30px">Garam Pink</div><div style="font-size:23px;color:#7A5A44;margin-top:8px;line-height:1.45">Ganti garam biasa. Guna sedikit sahaja — elakkan perencah segera & kiub.</div></div>
+ <div style="padding:40px;display:flex;flex-direction:column;justify-content:center"><div style="font-weight:700;font-size:30px">Garam Pink</div><div style="font-size:23px;color:#3F2A1F;margin-top:8px;line-height:1.45">Ganti garam biasa. Guna sedikit sahaja — elakkan perencah segera & kiub.</div></div>
 </div>''', 'GROCERIES LIST')
 
 # 6 bahan asas nutrition
@@ -304,7 +304,7 @@ NUT = [('almond-milk', 'Almond Milk', 'Tanpa gula. Untuk shake, overnight oats &
  ('madu', 'Madu', 'Sedikit sahaja untuk pancake & yogurt bowl.'),
  ('pb', 'Peanut Butter', 'No added sugar & salt. 1 sudu besar.'),
  ('shake', 'F1 Nutrition Shake', 'Sarapan & makan malam. Cara bancuh m/s 13–14.')]
-ncards = ''.join(f'<div class="card" style="display:flex;overflow:hidden;height:186px"><div class="ph" style="width:186px;flex:none;border-radius:0"><img src="img/{im}.jpg"></div><div style="padding:18px 22px;display:flex;flex-direction:column;justify-content:center"><div style="font-weight:700;font-size:27px;line-height:1.15">{E(t)}</div><div style="font-size:21px;color:#7A5A44;margin-top:6px;line-height:1.35">{E(d)}</div></div></div>' for im, t, d in NUT)
+ncards = ''.join(f'<div class="card" style="display:flex;overflow:hidden;height:186px"><div class="ph" style="width:186px;flex:none;border-radius:0"><img src="img/{im}.jpg"></div><div style="padding:18px 22px;display:flex;flex-direction:column;justify-content:center"><div style="font-weight:700;font-size:27px;line-height:1.15">{E(t)}</div><div style="font-size:21px;color:#3F2A1F;margin-top:6px;line-height:1.35">{E(d)}</div></div></div>' for im, t, d in NUT)
 add(head('GROCERIES LIST', 'Bahan Asas Nutrition', 'Bahan sampingan untuk shake, puding & resepi TPFM Specialty.') +
     f'<div style="position:absolute;left:70px;right:70px;top:380px;display:grid;grid-template-columns:1fr 1fr;gap:20px">{ncards}</div>', 'GROCERIES LIST')
 
@@ -346,7 +346,7 @@ add(head('NUTRITION GUIDANCE', 'Penyediaan Nutrition · Juniors', 'Cara bancuh s
  <div class="card" style="padding:40px;font-size:26px;height:300px"><div class="lbl">GUNA BLENDER</div>Masukkan air & ais dahulu, kemudian F1. Blend hingga pekat & berbuih.</div>
  <div class="card" style="padding:40px;font-size:26px;height:300px"><div class="lbl">GUNA SHAKER</div>Isi air sejuk, masukkan F1, tutup rapat & goncang kuat. Tambah ais selepas itu.</div>
 </div>
-<div class="card" style="position:absolute;left:70px;right:70px;top:1380px;height:200px;padding:40px;background:#4A2F22;color:#F7F0E5;font-size:28px;display:flex;align-items:center">Rujuk video briefing cara bancuhan dalam group coaching masing-masing.</div>''', 'NUTRITION GUIDANCE')
+<div class="card" style="position:absolute;left:70px;right:70px;top:1380px;height:200px;padding:40px;background:#2E1C14;color:#F7F0E5;font-size:28px;display:flex;align-items:center">Rujuk video briefing cara bancuhan dalam group coaching masing-masing.</div>''', 'NUTRITION GUIDANCE')
 
 # 14 seniors — jadual
 COLS = [('M1', 'PAGI'), ('M2', 'SNEK PAGI'), ('M3', 'LUNCH'), ('M4', 'SNEK PETANG'), ('M5', 'MALAM')]
@@ -366,7 +366,7 @@ SEN = [
  ('pc-0077', 'TC Formula', ['', '', '1 biji', '', '']),
  ('pc-3150', 'NW Formula', ['', '', '', '', '1 scoop + 300ml air']),
 ]
-CC = ['#C89B5C', '#A67C52', '#6E8B5A', '#A67C52', '#4A2F22']
+CC = ['#B07A3A', '#8B5A2B', '#4F7A3D', '#8B5A2B', '#2E1C14']
 G = 'display:grid;grid-template-columns:330px repeat(5,1fr);gap:6px'
 th = '<div></div>' + ''.join(f'<div style="background:{CC[i]};color:#fff;border-radius:14px 14px 0 0;text-align:center;padding:10px 4px;font-weight:700"><div style="font-size:30px;line-height:1">{m}</div><div style="font-size:16px;letter-spacing:1px">{t}</div></div>' for i, (m, t) in enumerate(COLS))
 food = ['F1 Shake', 'Snek pagi', 'Meal prep', 'Snek petang', 'F1 Shake']
@@ -377,21 +377,21 @@ for k, (im, nm, d) in enumerate(SEN):
     tr += f'<div style="{G};height:66px"><div style="background:{bg};border-radius:12px;display:flex;align-items:center;gap:12px;padding:0 12px"><img src="img/{im}.png" style="height:58px;width:52px;object-fit:contain"><span style="font-weight:700;font-size:22px;line-height:1.15">{E(nm)}</span></div>{cells}</div>'
 add(head('NUTRITION GUIDANCE', 'Jadual Nutrition · Seniors', 'Pagi & malam: semua nutrition · siang: snek & meal prep ikut pelan.') +
     f'<div style="position:absolute;left:70px;right:70px;top:380px"><div style="{G}">{th}</div><div style="display:grid;gap:6px;margin-top:6px">{tr}</div></div>'
-    '<div style="position:absolute;left:70px;right:70px;top:1548px;font-size:21px;color:#8A6A54;line-height:1.45"><b>Pilihan shake:</b> 3 scoop F1 + 1 scoop F3 + 1 sudu Fibre <i>atau</i> 3 scoop F1 Select + 1 scoop F3. TC Formula diambil sebelum lunch. NW Formula dibancuh bersama 1 caps Aloe. TurmeriX diambil selepas makan, tidak sesuai untuk ibu mengandung.</div>', 'NUTRITION GUIDANCE')
+    '<div style="position:absolute;left:70px;right:70px;top:1548px;font-size:21px;color:#4A3426;line-height:1.45"><b>Pilihan shake:</b> 3 scoop F1 + 1 scoop F3 + 1 sudu Fibre <i>atau</i> 3 scoop F1 Select + 1 scoop F3. TC Formula diambil sebelum lunch. NW Formula dibancuh bersama 1 caps Aloe. TurmeriX diambil selepas makan, tidak sesuai untuk ibu mengandung.</div>', 'NUTRITION GUIDANCE')
 
 # 15 summary
 srows = ''
 for i, L in enumerate(LUNCH):
     sp, spn, spk = SNEK_PAGI[i]; st = SNEK_PETANG[i]
-    cell = lambda t, s, c='#fff': f'<div style="background:{c};border-radius:16px;padding:14px 16px;font-size:23px;line-height:1.25;display:flex;flex-direction:column;justify-content:center"><b>{t}</b><span style="color:#8A6A54;font-size:19px;margin-top:4px">{s}</span></div>'
+    cell = lambda t, s, c='#fff': f'<div style="background:{c};border-radius:16px;padding:14px 16px;font-size:23px;line-height:1.25;display:flex;flex-direction:column;justify-content:center"><b>{t}</b><span style="color:#4A3426;font-size:19px;margin-top:4px">{s}</span></div>'
     srows += f'''<div style="display:grid;grid-template-columns:150px 1fr 1fr 1.3fr 1fr 1fr;gap:10px;height:205px">
- <div style="background:#4A2F22;color:#F7F0E5;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center"><span style="font-size:18px;letter-spacing:2px;color:#E0C08F">MEAL PLAN</span><span class="pf" style="font-size:60px;line-height:1">{L["no"]}</span><span style="font-size:17px">{L["days"]}</span></div>
+ <div style="background:#2E1C14;color:#F7F0E5;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center"><span style="font-size:18px;letter-spacing:2px;color:#E0C08F">MEAL PLAN</span><span class="pf" style="font-size:60px;line-height:1">{L["no"]}</span><span style="font-size:17px">{L["days"]}</span></div>
  {cell('F1 Shake', 'Nutrition shake')}{cell(E(spn), f'±{spk} kcal')}{cell(E(L["name"]), f'±{L["kcal"]} kcal · {L["prot"]}g protein', '#EEF2E8')}{cell(E(st[1]), f'±{st[2]} kcal')}{cell('F1 Shake', 'Nutrition shake')}</div>'''
-hdr = ''.join(f'<div style="text-align:center;font-weight:700;font-size:19px;letter-spacing:1px;color:#A67C52;line-height:1.25">{t}</div>' for t in ['', 'M1 · SARAPAN<br>7:30–8:00', 'M2 · SNEK<br>10:00', 'M3 · LUNCH<br>12:30–2:30', 'M4 · SNEK<br>5:00', 'M5 · MALAM<br>8:00–9:00'])
+hdr = ''.join(f'<div style="text-align:center;font-weight:700;font-size:19px;letter-spacing:1px;color:#8B5A2B;line-height:1.25">{t}</div>' for t in ['', 'M1 · SARAPAN<br>7:30–8:00', 'M2 · SNEK<br>10:00', 'M3 · LUNCH<br>12:30–2:30', 'M4 · SNEK<br>5:00', 'M5 · MALAM<br>8:00–9:00'])
 add(head('MEAL PREP', 'Ringkasan Meal Plan 15 Hari', 'Setiap meal plan untuk 3 hari — masak sekali, makan 3 kali.') + f'''
 <div style="position:absolute;left:70px;right:70px;top:390px;display:grid;grid-template-columns:150px 1fr 1fr 1.3fr 1fr 1fr;gap:10px">{hdr}</div>
 <div style="position:absolute;left:70px;right:70px;top:450px;display:grid;gap:14px">{srows}</div>
-<div style="position:absolute;left:70px;right:70px;top:1560px;font-size:19px;color:#8A6A54;line-height:1.5"><b>Singkatan:</b> F1 – Formula 1 Shake · F3 – Protein · OO – Olive Oil · CO – Coconut Oil · PB – Peanut Butter · sb – sudu besar · sk – sudu kecil · kcal anggaran setiap hidangan</div>''', 'MEAL PREP')
+<div style="position:absolute;left:70px;right:70px;top:1560px;font-size:19px;color:#4A3426;line-height:1.5"><b>Singkatan:</b> F1 – Formula 1 Shake · F3 – Protein · OO – Olive Oil · CO – Coconut Oil · PB – Peanut Butter · sb – sudu besar · sk – sudu kecil · kcal anggaran setiap hidangan</div>''', 'MEAL PREP')
 
 # meal plans: 2 pages each (menu harian + resepi lunch)
 def mrow(m, t, c, im, title, sub, extra=''):
@@ -400,23 +400,23 @@ def mrow(m, t, c, im, title, sub, extra=''):
             f'<div class="ph" style="width:210px;height:210px;flex:none"><img src="img/{im}.jpg"></div>'
             f'<div class="fit" data-max="36" style="flex:1;height:210px;display:flex;flex-direction:column;justify-content:center">'
             f'<div class="lbl" style="font-size:.7em">{t}</div><div style="font-weight:700;font-size:1.15em;line-height:1.2">{title}</div>'
-            f'<div style="color:#8A6A54;font-size:.85em;margin-top:.2em">{sub}</div>{extra}</div></div>')
+            f'<div style="color:#4A3426;font-size:.85em;margin-top:.2em">{sub}</div>{extra}</div></div>')
 F1SUB = 'Smoothie / puding / overnight oats / muffin / pancake (m/s 9–11)'
 for i, L in enumerate(LUNCH):
     sp = SNEK_PAGI[i]; st = SNEK_PETANG[i]
-    sti = f'<ul class="l" style="font-size:.78em;margin-top:.3em;display:grid;grid-template-columns:1fr 1fr;column-gap:1em">{lis(st[3])}</ul>'
-    rows = (mrow('M1', 'SARAPAN · 7:30 – 8:00', '#C89B5C', 'shake', 'F1 Nutrition Shake', F1SUB) +
-            mrow('M2', 'SNEK PAGI · 10:00', '#A67C52', sp[0], E(sp[1]), f'±{sp[2]} kcal') +
-            mrow('M3', 'LUNCH · 12:30 – 2:30', '#6E8B5A', L['img'], E(L['name']), f'±{L["kcal"]} kcal · {L["prot"]}g protein · resepi di halaman sebelah →') +
-            mrow('M4', 'SNEK PETANG · 5:00', '#A67C52', st[0], E(st[1]), f'±{st[2]} kcal', sti) +
-            mrow('M5', 'MALAM · 8:00 – 9:00', '#4A2F22', 'shake', 'F1 Nutrition Shake', F1SUB))
+    sti = f'<div style="font-size:.8em;margin-top:.3em;line-height:1.35">{E(" · ".join(st[3]))}</div>'
+    rows = (mrow('M1', 'SARAPAN · 7:30 – 8:00', '#B07A3A', 'shake', 'F1 Nutrition Shake', F1SUB) +
+            mrow('M2', 'SNEK PAGI · 10:00', '#8B5A2B', sp[0], E(sp[1]), f'±{sp[2]} kcal') +
+            mrow('M3', 'LUNCH · 12:30 – 2:30', '#4F7A3D', L['img'], E(L['name']), f'±{L["kcal"]} kcal · {L["prot"]}g protein · resepi di halaman sebelah →') +
+            mrow('M4', 'SNEK PETANG · 5:00', '#8B5A2B', st[0], E(st[1]), f'±{st[2]} kcal', sti) +
+            mrow('M5', 'MALAM · 8:00 – 9:00', '#2E1C14', 'shake', 'F1 Nutrition Shake', F1SUB))
     add(head(L['days'].upper(), f'Meal Plan {L["no"]}', 'Menu harian — ulang 3 hari.') +
         f'<div style="position:absolute;left:70px;right:70px;top:370px;display:grid;gap:18px">{rows}</div>', f'MEAL PLAN {L["no"]}')
     add(f'<div class="ph" style="position:absolute;left:0;top:0;width:1240px;height:620px;border-radius:0"><img src="img/{L["img"]}.jpg"></div>'
-        f'<div style="position:absolute;left:60px;top:50px;background:#F7F0E5;color:#4A2F22;font-weight:700;letter-spacing:2px;font-size:22px;padding:10px 20px;border-radius:30px">MEAL PLAN {L["no"]} · M3 · MEAL PREP 3 HIDANGAN</div>'
+        f'<div style="position:absolute;left:60px;top:50px;background:#F7F0E5;color:#2E1C14;font-weight:700;letter-spacing:2px;font-size:22px;padding:10px 20px;border-radius:30px">MEAL PLAN {L["no"]} · M3 · MEAL PREP 3 HIDANGAN</div>'
         f'<div class="card" style="position:absolute;left:70px;right:70px;top:540px;bottom:110px;padding:40px 50px;display:flex;flex-direction:column">'
         f'<div class="pf" style="font-size:62px;line-height:1.05">{E(L["name"])}</div>'
-        f'<div style="font-size:26px;color:#7A5A44;margin-top:6px">{E(L["sub"])}</div>'
+        f'<div style="font-size:26px;color:#3F2A1F;margin-top:6px">{E(L["sub"])}</div>'
         f'<div style="display:flex;gap:12px;margin-top:18px;flex-wrap:wrap;align-items:center"><span class="badge" style="font-size:28px">±{L["kcal"]} <small>kcal / hidangan</small></span><span class="badge g" style="font-size:28px">{L["prot"]}g <small>protein</small></span>'
         f'<span style="font-size:23px;margin-left:10px"><b>Karbo:</b> {E(L["karbo"])} · <b>Protein:</b> {E(L["protein"])}</span></div>'
         f'<div class="fit" data-max="28" style="flex:1;margin-top:24px;display:grid;grid-template-columns:1fr 1.15fr;gap:1.4em">'
