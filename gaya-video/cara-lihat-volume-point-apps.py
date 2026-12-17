@@ -1,4 +1,4 @@
-"""Tutorial: cara lihat Volume Point dalam apps Herbalife (rakaman skrin klien) — brown aesthetic, bingkai telefon, LANGKAH 1–4, bulatan tekan, kad zoom, nama & ID ahli dikaburkan, muzik lembut, tiada suara."""
+"""Tutorial (suara AI CH): cara lihat Volume Point dalam apps Herbalife (rakaman skrin klien) — brown aesthetic, bingkai telefon, LANGKAH 1–4, bulatan tekan, kad zoom, nama & ID ahli dikaburkan, muzik lembut, tiada suara."""
 import json, math, subprocess, sys, numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
@@ -100,12 +100,16 @@ for i in range(NS):
         r = cv2.matchTemplate(gray(SRC[i]), TPL, cv2.TM_CCOEFF_NORMED); _, mv, _, ml = cv2.minMaxLoc(r)
         if mv > 0.6: blur(SRC[i], 140, ml[1] + 40, 222, ml[1] + 60)
 
+# ---------- masa ikut suara AI CH (narasi.mp3 + words.json) ----------
+VO = 0.3; WD = json.load(open("words.json")); wt = lambda i: WD[i]["s"] + VO
+A, B, C, P, D, E, U, TP, M = wt(16), wt(29), wt(34), wt(43), wt(51), wt(58), wt(66), wt(79), wt(97)
+END_T = WD[-1]["e"] + VO + 1.2
 # peta masa output -> masa sumber (o0, o1, s0, s1)
-SEG = [(0, 4.0, 0.3, 0.3), (4.0, 5.6, 1.85, 1.85), (5.6, 7.0, 1.85, 2.7),
-       (7.0, 9.6, 4.5, 4.5), (9.6, 11.4, 5.3, 6.8),
-       (11.4, 13.6, 6.8, 9.5), (13.6, 19.8, 9.5, 9.5),
-       (19.8, 21.6, 9.5, 15.5), (21.6, 29.0, 15.5, 15.5), (29.0, 33.5, 15.5, 15.5)]
-TOTAL = SEG[-1][1]
+SEG = [(0, A, 0.3, 0.3), (A, A + 2.4, 1.85, 1.85), (A + 2.4, A + 3.4, 1.85, 2.7), (A + 3.4, B, 2.7, 2.7),
+       (B, C - 0.6, 4.5, 4.5), (C - 0.6, C + 0.6, 5.3, 6.8),
+       (C + 0.6, C + 2.4, 6.8, 9.5), (C + 2.4, E, 9.5, 9.5),
+       (E, E + 1.8, 9.5, 15.5), (E + 1.8, M, 15.5, 15.5), (M, END_T, 15.5, 15.5)]
+TOTAL = END_T
 def src_t(t):
     for o0, o1, s0, s1 in SEG:
         if o0 <= t < o1: return s0 + (s1 - s0) * (t - o0) / (o1 - o0)
@@ -114,7 +118,7 @@ def src_t(t):
 # ---------- telefon ----------
 PW, PH, PCX, PCY = 432, 960, CX, 1068
 def cam(t):   # (zoom, pusat x, pusat y) dalam koordinat sumber
-    k = [(0, 1, 144, 320), (7.2, 1, 144, 320), (8.0, 1.45, 100, 250), (9.4, 1.45, 100, 250), (9.9, 1, 144, 320)]
+    k = [(0, 1, 144, 320), (B + 0.05, 1, 144, 320), (B + 0.7, 1.45, 100, 250), (C - 0.9, 1.45, 100, 250), (C - 0.4, 1, 144, 320)]
     for a, b in zip(k, k[1:]):
         if a[0] <= t < b[0]:
             u = ease((t - a[0]) / (b[0] - a[0])); return tuple(a[i] + (b[i] - a[i]) * u for i in (1, 2, 3))
@@ -160,10 +164,10 @@ def step_top(n, l1, l2=None):
     paste(im, stext(l1, fit(l1, XB, 54, 860), ESP, shadow=40), CX, 140)
     if l2: paste(im, stext(l2, fit(l2, XB, 54, 860), ESP, shadow=40), CX, 212)
     return im
-STEPS = [(4.0, 7.0, step_top(1, "Buka apps Herbalife,", "tekan ikon menu (3 garis)")),
-         (7.0, 11.4, step_top(2, "Tekan “My Volume”")),
-         (11.4, 19.8, step_top(3, "Scroll ke bawah, cari", "“Your Unaudited Volume”")),
-         (19.8, 29.0, step_top(4, "Scroll lagi, tengok", "“My Volume Summary”"))]
+STEPS = [(A, B, step_top(1, "Buka apps Herbalife,", "tekan ikon menu (3 garis)")),
+         (B, C, step_top(2, "Tekan “My Volume”")),
+         (C, E, step_top(3, "Scroll ke bawah, cari", "“Your Unaudited Volume”")),
+         (E, M, step_top(4, "Scroll lagi, tengok", "“My Volume Summary”"))]
 
 # ---------- kad zoom (petikan skrin dibesarkan) ----------
 def zcard(src_s, box, hl=None, w=860, hx=54):
@@ -208,37 +212,42 @@ def pop(t, t0, d=0.35): return back((t - t0) / d) if t >= t0 else 0
 # ---------- render ----------
 music = "music_soft.wav"
 enc = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-    "-i", music, "-filter_complex", f"[1:a]volume=2.2,atrim=0:{TOTAL},afade=t=in:d=0.5,afade=t=out:st={TOTAL-1.8}:d=1.8[a]", "-map", "0:v", "-map", "[a]",
-    "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-shortest", OUT], stdin=subprocess.PIPE)
+    "-i", music, "-i", "narasi.mp3", "-filter_complex",
+    f"[2:a]adelay={int(VO*1000)}:all=1,highpass=f=110,lowpass=f=11000,afftdn=nr=14:nf=-32:tn=1,deesser=i=0.4,acompressor=threshold=-20dB:ratio=3,loudnorm=I=-15:TP=-1.5,apad,asplit[v][sc];"
+    f"[1:a]volume=1.6,atrim=0:{TOTAL},afade=t=in:d=0.5[m];[m][sc]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[md];"
+    f"[v][md]amix=inputs=2:duration=first:normalize=0,atrim=0:{TOTAL},afade=t=out:st={TOTAL-1.5}:d=1.5,alimiter=limit=0.95[a]", "-map", "0:v", "-map", "[a]",
+    "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", "-shortest", OUT], stdin=subprocess.PIPE)
 for fi in range(int(TOTAL * FPS)):
     t = fi / FPS; img = BG.copy()
     for (x, y, ph, sp, col) in LEAF[:10]:
         yy2 = (y - t * 30 * sp) % 1500 + 250; ImageDraw.Draw(img).ellipse([x - 7, yy2 - 4, x + 7, yy2 + 4], fill=col + (90,))
-    dim = 0.55 * ease((t - 29.0) / 0.5) if t > 29.0 else 0
+    dim = 0.55 * ease((t - M) / 0.5) if t > M else 0
     camv = phone(img, t, dim)
     # teks atas
-    if t < 4.0: paste(img, HOOK, W / 2, 425, a=1 - ease((t - 3.7) / 0.3) if t > 3.7 else 1)
+    if t < A: paste(img, HOOK, W / 2, 425, a=1 - ease((t - A + 0.3) / 0.3) if t > A - 0.3 else 1)
     for a0, a1, im_ in STEPS:
         if a0 <= t < a1:
             u = ease((t - a0) / 0.35); paste(img, im_, W / 2 - 40 * (1 - u) + 0, 425, a=u * (1 - ease((t - a1 + 0.2) / 0.2)))
-    if 0.4 < t < 3.8: paste(img, STAMP4, CX + 40, 1340, sc=pop(t, 0.4), a=1 - ease((t - 3.5) / 0.3))
+    if 2.4 < t < A - 0.1: paste(img, STAMP4, CX + 40, 1340, sc=pop(t, 2.4), a=1 - ease((t - A + 0.4) / 0.3))
     # bulatan tekan
-    tap(img, t, 4.3, 5.6, 21, 53, camv)
-    tap(img, t, 8.0, 9.6, 66, 258, camv)
+    tap(img, t, A + 0.4, A + 2.4, 21, 53, camv)
+    tap(img, t, B + 0.7, C - 0.6, 66, 258, camv)
     # langkah 3: kad zoom + nota
-    if 14.0 <= t < 19.8:
-        a = 1 - ease((t - 19.5) / 0.3); paste(img, Z3, CX, 900, sc=pop(t, 14.0, 0.45), a=a); paste(img, LENS, CX - 300, 560, a=a * ease((t - 14.2) / 0.3))
-        if t > 15.4: paste(img, N3, CX, 1370, sc=pop(t, 15.4), a=a * (1 - ease((t - 17.4) / 0.25)))
-        if t > 17.5: paste(img, N3B, CX, 1370, sc=pop(t, 17.5), a=a)
+    Z3T = C + 2.5
+    if Z3T <= t < E:
+        a = 1 - ease((t - E + 0.3) / 0.3); paste(img, Z3, CX, 900, sc=pop(t, Z3T, 0.45), a=a); paste(img, LENS, CX - 300, 560, a=a * ease((t - Z3T - 0.2) / 0.3))
+        if t > P: paste(img, N3, CX, 1370, sc=pop(t, P), a=a * (1 - ease((t - D + 0.15) / 0.25)))
+        if t > D: paste(img, N3B, CX, 1370, sc=pop(t, D), a=a)
     # langkah 4
-    if 22.0 <= t < 29.0:
-        a = 1 - ease((t - 28.7) / 0.3); paste(img, LENS, CX - 300, 560, a=a * ease((t - 22.2) / 0.3))
-        paste(img, Z4A, CX, 720, sc=pop(t, 22.0, 0.45), a=a)
-        if t > 23.0: paste(img, Z4B, CX, 960, sc=pop(t, 23.0, 0.45), a=a)
-        if t > 24.2: paste(img, N4, CX, 1260, sc=pop(t, 24.2), a=a * (1 - ease((t - 26.4) / 0.25)))
-        if t > 26.5: paste(img, N4B, CX, 1260, sc=pop(t, 26.5), a=a)
+    Z4T = E + 1.9
+    if Z4T <= t < M:
+        a = 1 - ease((t - M + 0.3) / 0.3); paste(img, LENS, CX - 300, 560, a=a * ease((t - Z4T - 0.2) / 0.3))
+        paste(img, Z4A, CX, 720, sc=pop(t, Z4T, 0.45), a=a)
+        if t > U - 0.4: paste(img, Z4B, CX, 960, sc=pop(t, U - 0.4, 0.45), a=a)
+        if t > U + 0.3: paste(img, N4, CX, 1260, sc=pop(t, U + 0.3), a=a * (1 - ease((t - TP + 0.15) / 0.25)))
+        if t > TP: paste(img, N4B, CX, 1260, sc=pop(t, TP), a=a)
     # penutup
-    if t >= 29.2:
-        paste(img, END, W / 2, 1000, sc=pop(t, 29.2, 0.5))
+    if t >= M + 0.1:
+        paste(img, END, W / 2, 1000, sc=pop(t, M + 0.1, 0.5))
     enc.stdin.write(img.convert("RGB").tobytes())
 enc.stdin.close(); enc.wait(); print("done", OUT, TOTAL)
