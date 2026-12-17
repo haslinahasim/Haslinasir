@@ -292,13 +292,21 @@ add(head('GROCERIES LIST', 'Bahan Kering Asas', 'Pilihan yang betul dari awal �
 </div>''', 'GROCERIES LIST')
 
 # 6 bahan asas nutrition
-add(head('GROCERIES LIST', 'Bahan Asas Nutrition', 'Bahan sampingan untuk shake, puding & resepi TPFM Specialty.') + f'''
-<div style="position:absolute;left:70px;right:70px;top:390px;display:grid;grid-template-columns:1fr 1fr;gap:26px">
-{tile('susu', 'Soy / Almond Milk', 'Vsoy multigrain atau almond milk tanpa gula — untuk shake, oats & puding.', 400)}
-{tile('evco', 'Extra Virgin Coconut Oil', 'Untuk sapu acuan muffin, waffle & pancake.', 400)}
-{tile('oat-raw', 'Rolled Oats', 'Untuk overnight oats, muffin, pancake & yogurt bowl.', 400)}
-{tile('shake', 'F1 Nutrition Shake', 'Sarapan & makan malam anda. Rujuk cara bancuh di m/s 13–14.', 400)}
-</div>''', 'GROCERIES LIST')
+NUT = [('almond-milk', 'Almond Milk', 'Tanpa gula. Untuk shake, overnight oats & puding.'),
+ ('vsoy', 'Vsoy Multigrain', 'Ganti susu dalam shake — 100ml + 200–250ml air.'),
+ ('evco', 'Extra Virgin Coconut Oil', 'Sapu acuan muffin, waffle & pancake.'),
+ ('oat-raw', 'Rolled Oats', 'Overnight oats, muffin, pancake & yogurt bowl.'),
+ ('kurma', 'Kurma', 'Pemanis semula jadi untuk shake. 1–2 biji sahaja.'),
+ ('buah', 'Buah-buahan', 'Pisang, beri, betik, epal — blend atau topping.'),
+ ('greek-yogurt', 'Greek Yogurt Asli', 'Tanpa perisa. Shake lebih pekat & tinggi protein.'),
+ ('chia-seed', 'Chia Seeds', 'Untuk pudding chia & overnight oats.'),
+ ('kekacang', 'Kekacang', 'Badam, gajus, walnut — topping, segenggam kecil.'),
+ ('madu', 'Madu', 'Sedikit sahaja untuk pancake & yogurt bowl.'),
+ ('pb', 'Peanut Butter', 'No added sugar & salt. 1 sudu besar.'),
+ ('shake', 'F1 Nutrition Shake', 'Sarapan & makan malam. Cara bancuh m/s 13–14.')]
+ncards = ''.join(f'<div class="card" style="display:flex;overflow:hidden;height:186px"><div class="ph" style="width:186px;flex:none;border-radius:0"><img src="img/{im}.jpg"></div><div style="padding:18px 22px;display:flex;flex-direction:column;justify-content:center"><div style="font-weight:700;font-size:27px;line-height:1.15">{E(t)}</div><div style="font-size:21px;color:#7A5A44;margin-top:6px;line-height:1.35">{E(d)}</div></div></div>' for im, t, d in NUT)
+add(head('GROCERIES LIST', 'Bahan Asas Nutrition', 'Bahan sampingan untuk shake, puding & resepi TPFM Specialty.') +
+    f'<div style="position:absolute;left:70px;right:70px;top:380px;display:grid;grid-template-columns:1fr 1fr;gap:20px">{ncards}</div>', 'GROCERIES LIST')
 
 # 7-8 pes, 9-11 specialty: 2 recipes per page
 def two(tag, title, sub, recs):
