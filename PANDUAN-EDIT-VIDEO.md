@@ -191,5 +191,5 @@ Video siap disimpan dalam `video-siap/`. Gambar AI dalam `gaya-video/gambar-*/`.
 
 - Repo: `haslinahasim/Haslinasir`, branch kerja `claude/new-session-8exr0i` (draf PR #2).
 - Push: `git push -u origin claude/new-session-8exr0i` (cuba semula sehingga 4 kali).
-- Fail video > 50MB beri amaran GitHub tetapi tetap berjaya.
+- Fail video > 50MB beri amaran GitHub tetapi tetap berjaya. **> 100MB ditolak** — mampatkan semula (`-crf 23 -preset slow`, video 170s → ±70MB).
 - Akhir setiap tugasan: SendUserFile (`display: render`) + ringkasan BM: aliran video, apa yang diubah, nota (audio, CTA, disclaimer).
