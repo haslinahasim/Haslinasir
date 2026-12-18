@@ -51,13 +51,12 @@ CTA = cta()
 
 dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", IN], capture_output=True, text=True).stdout)
 raw = subprocess.run(["ffmpeg", "-v", "error", "-i", IN, "-vf", "hqdn3d=1.2:1.2:3:3,unsharp=5:5:0.6,eq=contrast=1.05:saturation=1.08,scale=1080:1920", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True).stdout
-FR = np.frombuffer(raw, np.uint8).reshape(-1, H, W, 3); N = len(FR); TOTAL = N * 2 / FPS
-T2 = N / FPS   # mula ulangan kedua
-IT = [1.0 + k * 0.9 for k in range(7)]; TC = TOTAL - 2.6
+FR = np.frombuffer(raw, np.uint8).reshape(-1, H, W, 3); N = min(len(FR), int(7.6 * FPS)); TOTAL = N / FPS  # 7.6s depan sahaja (klien)
+IT = [0.6 + k * 0.7 for k in range(7)]; TC = TOTAL - 1.8
 enc = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-    "-stream_loop", "1", "-i", IN, "-map", "0:v", "-map", "1:a", "-af", f"atrim=0:{TOTAL},afade=t=out:st={TOTAL-0.4}:d=0.4", "-c:v", "libx264", "-crf", "18", "-preset", "medium",
+    "-i", IN, "-map", "0:v", "-map", "1:a", "-af", f"atrim=0:{TOTAL},afade=t=out:st={TOTAL-0.4}:d=0.4", "-c:v", "libx264", "-crf", "18", "-preset", "medium",
     "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-movflags", "+faststart", "-shortest", OUT], stdin=subprocess.PIPE)
-for fi in range(N * 2):
+for fi in range(N):
     t = fi / FPS; img = Image.fromarray(FR[fi % N]).convert("RGBA")
     # tajuk + intro body shaming bersambung atas kepala (frame 0 penuh) -> CTA di hujung
     if t < TC:
