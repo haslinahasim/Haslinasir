@@ -93,6 +93,14 @@ def cta():
     d.text((440, 84), "Nak saya bantu kurus,", font=F(PF, 58), fill=ESP, anchor="mm"); d.text((440, 152), "cantik & sihat?", font=F(PF, 58), fill=ESP, anchor="mm")
     d.rounded_rectangle([230, 200, 650, 276], 38, fill=RED); d.text((440, 238), "DM “CANTIK”", font=F(BLK, 46), fill=(255, 255, 255), anchor="mm"); return im
 CTA = cta()
+def info():   # info berat CH (klien) — fon kecil di atas kepala
+    l1, l2 = "Saya turun 9 kg", "Sekarang: 54 kg · 158 cm · 47 tahun"
+    f1, f2 = F(BLK, 44), F(XB, 36); d = ImageDraw.Draw(Image.new("RGBA", (1, 1))); w = int(max(d.textlength(l1, font=f1), d.textlength(l2, font=f2))) + 80
+    im = Image.new("RGBA", (w + 30, 160), (0, 0, 0, 0)); sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle([15, 20, w + 15, 150], 34, fill=(0, 0, 0, 130)); im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(8)))
+    d = ImageDraw.Draw(im); d.rounded_rectangle([15, 12, w + 15, 142], 34, fill=(20, 14, 10, 225), outline=GOLD, width=3)
+    d.text((15 + w / 2, 52), l1, font=f1, fill=GOLD, anchor="mm"); d.text((15 + w / 2, 106), l2, font=f2, fill=(255, 255, 255), anchor="mm"); return im
+INFO = info(); T_IN, T_OUT = 22.2, 29.7 + 3.0
 # scrim bawah supaya teks jelas
 yy = np.arange(H, dtype=np.float32); al = np.clip((yy - 1050) / 250, 0, 1) * 0.55 * np.clip((1750 - yy) / 200, 0, 1) ** 0.3
 SCRIM = Image.fromarray(np.dstack([np.zeros((H, W, 3), np.uint8), np.repeat((al * 255).astype(np.uint8)[:, None], W, 1)]), "RGBA")
@@ -117,6 +125,7 @@ for fi in range(NT):
         for k in range(5):   # kad makanan aktif
             if T_F[k] <= t < T_F[k + 1] + 0.3:
                 q = (t - T_F[k]) / 0.45; a = ease(q) * (1 - ease((t - T_F[k + 1]) / 0.3)); paste(img, CARDS[k], CX, 1175, a, back(q))
+        if T_IN <= t < T_OUT + 0.3: q = (t - T_IN) / 0.4; paste(img, INFO, CX, 300, ease(q) * (1 - ease((t - T_OUT) / 0.3)), back(q))
         if 16.4 <= t < 21.0: q = (t - 16.4) / 0.4; paste(img, SAVE, CX, 1180, ease(q) * (1 - ease((t - 20.7) / 0.3)), back(q))
         if 29.0 <= t < 32.3: q = (t - 29.0) / 0.4; paste(img, DMC, CX, 1180, ease(q) * (1 - ease((t - 32.0) / 0.3)), back(q))
         if 34.5 <= t < 45.0: q = (t - 34.5) / 0.4; paste(img, PEROSAK, CX, 1170, ease(q) * (1 - ease((t - 44.7) / 0.3)), back(q))
