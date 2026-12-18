@@ -33,8 +33,8 @@ def paste(base, im, cx, cy, a=1.0, sc=1.0):
     if a < 1: im = im.copy(); im.putalpha(im.getchannel("A").point(lambda v: int(v * a)))
     base.alpha_composite(im, (int(cx - im.width / 2), int(cy - im.height / 2)))
 
-TITLE = boxlines(["Tolong jaga badan!", "Jangan gemuk."], 82, hl=(RED, [1]))
-INTRO = boxlines(["Mungkin ni macam body shaming,", "tapi kalau anda gemuk:"], 54)
+TITLE = boxlines(["Tolong jaga badan!", "Jangan gemuk."], 76, hl=(RED, [1]))
+INTRO = boxlines(["Mungkin ni macam body shaming,", "tapi kalau anda gemuk:"], 48)
 ITEMS = ["1. Nafas sesak", "2. Kolesterol tinggi", "3. Pakai barang mahal pun nampak murah", "4. Senang berpeluh",
          "5. Susah cari saiz baju", "6. Nampak lebih tua dari usia", "7. Senang rasa insecure"]
 f = F(PF, 46); d = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
@@ -53,20 +53,19 @@ dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=d
 raw = subprocess.run(["ffmpeg", "-v", "error", "-i", IN, "-vf", "hqdn3d=1.2:1.2:3:3,unsharp=5:5:0.6,eq=contrast=1.05:saturation=1.08,scale=1080:1920", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True).stdout
 FR = np.frombuffer(raw, np.uint8).reshape(-1, H, W, 3); N = len(FR); TOTAL = N * 2 / FPS
 T2 = N / FPS   # mula ulangan kedua
-IT = [T2 + 0.3 + k * 0.85 for k in range(7)]; TC = TOTAL - 2.6
+IT = [1.0 + k * 0.9 for k in range(7)]; TC = TOTAL - 2.6
 enc = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
     "-stream_loop", "1", "-i", IN, "-map", "0:v", "-map", "1:a", "-af", f"atrim=0:{TOTAL},afade=t=out:st={TOTAL-0.4}:d=0.4", "-c:v", "libx264", "-crf", "18", "-preset", "medium",
     "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-movflags", "+faststart", "-shortest", OUT], stdin=subprocess.PIPE)
 for fi in range(N * 2):
     t = fi / FPS; img = Image.fromarray(FR[fi % N]).convert("RGBA")
-    # tajuk atas kepala (frame 0 penuh) -> CTA di hujung
-    if t < TC: paste(img, TITLE, CX, 470, a=1 - ease((t - TC + 0.3) / 0.3) if t > TC - 0.3 else 1)
+    # tajuk + intro body shaming bersambung atas kepala (frame 0 penuh) -> CTA di hujung
+    if t < TC:
+        a = 1 - ease((t - TC + 0.3) / 0.3) if t > TC - 0.3 else 1
+        paste(img, TITLE, CX, 400, a=a); paste(img, INTRO, CX, 551, a=a)
     else: paste(img, CTA, CX, 470, sc=back((t - TC) / 0.4))
-    # bawah dagu: intro (ulangan 1) -> senarai (ulangan 2)
-    if t < T2:
-        paste(img, INTRO, CX, 1230, sc=back((t - 0.6) / 0.4) if t >= 0.6 else 0, a=1 - ease((t - T2 + 0.3) / 0.3) if t > T2 - 0.3 else 1)
-    else:
-        for k in range(7):
-            if t >= IT[k]: paste(img, LI[k], CX, 1145 + k * 64, sc=back((t - IT[k]) / 0.3))
+    # senarai bawah dagu
+    for k in range(7):
+        if t >= IT[k]: paste(img, LI[k], CX, 1145 + k * 64, sc=back((t - IT[k]) / 0.3))
     enc.stdin.write(img.convert("RGB").tobytes())
 enc.stdin.close(); enc.wait(); print("done", OUT, TOTAL)
