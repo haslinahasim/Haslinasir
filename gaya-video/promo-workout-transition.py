@@ -1,4 +1,4 @@
-"""Promo ladies private workout (Gombak) — 3 klip pendek ±14s untuk ads, potong ikut bar muzik 128 BPM, transition punch-zoom + flash + kabur gerak, tajuk besar frame 0 di ruang dinding atas kepala, pil lokasi, CTA "Berminat? DM saya", kad penutup kabur, muzik rancak dijana sendiri (bebas lesen), bunyi asal dibuang."""
+"""Promo ladies private workout (Gombak) — 3 klip pendek ±14s untuk ads, potong ikut bar muzik 128 BPM, transition punch-zoom + flash + kabur gerak, tajuk besar frame 0 di ruang dinding atas kepala, pil lokasi, CTA "Berminat? DM saya", kad penutup kabur, muzik rancak dijana sendiri (bebas lesen), bunyi asal dibuang. Gred: kulit licin (bilateral), terang (gamma 1.1), saturasi 1.3, tona hangat (klien: "colour saturation, muka cantikkan, terangkan sikit")."""
 import math, subprocess, numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 W, H, FPS, OUT = 1080, 1920, 30, "reel-ladies-private-workout-gombak.mp4"
@@ -38,7 +38,7 @@ END1 = stext("LADIES", F(BLK, 150), HOT, 6); END2 = stext("PRIVATE WORKOUT", F(B
 B = 60 / 128; SEG = 8 * B   # 2 bar setiap klip
 CLIPS = [("c1.mov", 0.2), ("c3.mov", 8.6), ("c2.mov", 4.4)]
 T_END = 3 * SEG; TOTAL = 14.0
-VF = "fps=30,scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,hqdn3d=1.2:1.2:3:3,unsharp=5:5:0.6,eq=contrast=1.06:saturation=1.12:brightness=0.02"
+VF = "fps=30,scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,bilateral=sigmaS=5:sigmaR=0.06,eq=contrast=1.04:saturation=1.3:brightness=0.05:gamma=1.1,colorbalance=rs=0.03:rm=0.04:bm=-0.02,unsharp=5:5:0.4"
 def frames(path, ss, dur):
     p = subprocess.Popen(["ffmpeg", "-v", "error", "-ss", str(ss), "-i", path, "-t", f"{dur:.3f}", "-vf", VF, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
     last = None

@@ -120,6 +120,7 @@ Video siap disimpan dalam `video-siap/`. Gambar AI dalam `gaya-video/gambar-*/`.
 
 ### Penambahbaikan video
 `hqdn3d=1.2:1.2:3:3,unsharp=5:5:0.7,eq=contrast=1.06:saturation=1.12:brightness=0.02`
+- **Versi "muka cantik & terang"** (klien minta: "colour saturation, muka cantikkan sedikit, terangkan sikit"): `bilateral=sigmaS=5:sigmaR=0.06,eq=contrast=1.04:saturation=1.3:brightness=0.05:gamma=1.1,colorbalance=rs=0.03:rm=0.04:bm=-0.02,unsharp=5:5:0.4`
 
 ### Travel vlog (banyak klip)
 - Setiap klip → segmen 1080×1920 (`scale…increase,crop`), gambar → `zoompan` (prescale 2160×3840 supaya licin).
