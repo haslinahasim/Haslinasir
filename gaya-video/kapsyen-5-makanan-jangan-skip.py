@@ -1,8 +1,8 @@
-"""Talking head 5 makanan JANGAN SKIP bila mula diet (protein putih, sayur batang hijau, lemak baik, kafein, meal replacement) — gambar sebenar (library Herbalife untuk Omega 3, Tea Mix, F1), hook cover besar bawah dagu frame 0 + 5 gambar bulat atas kepala, kapsyen BM (transkrip dibetulkan + BI diterjemah) bawah dagu, kad makanan #1–#5 ikut sebutan, pil SAVE & SHARE / DM CANTIK, kad CTA akhir, bunyi asal."""
+"""[v2 profesional: kapsyen bersih + gambar setiap makanan yang disebut] Talking head 5 makanan JANGAN SKIP bila mula diet (protein putih, sayur batang hijau, lemak baik, kafein, meal replacement) — gambar sebenar (library Herbalife untuk Omega 3, Tea Mix, F1), hook cover besar bawah dagu frame 0 + 5 gambar bulat atas kepala, kapsyen BM (transkrip dibetulkan + BI diterjemah) bawah dagu, kad makanan #1–#5 ikut sebutan, pil SAVE & SHARE / DM CANTIK, kad CTA akhir, bunyi asal."""
 import json, math, subprocess, sys, numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 W, H, FPS = 1080, 1920, 30
-IN, OUT = (sys.argv[1], sys.argv[2]) if len(sys.argv) > 2 else ("in.mp4", "reel-5-makanan-jangan-skip-diet.mp4")
+IN, OUT = (sys.argv[1], sys.argv[2]) if len(sys.argv) > 2 else ("in.mp4", "reel-5-makanan-jangan-skip-diet-v2.mp4")
 PF = "/root/.fonts/Playfair_Display_wght_800_.woff2"; PFI = "/root/.fonts/Playfair_Display_ital_wght_1_700_.woff2"
 BLK = "/usr/share/fonts/opentype/inter/InterDisplay-Black.otf"; XB = "/usr/share/fonts/opentype/inter/InterDisplay-ExtraBold.otf"
 F = lambda p, s: ImageFont.truetype(p, s); CX = (W - 60) / 2
@@ -57,15 +57,27 @@ for line in open("cap.txt", encoding="utf-8"):
         CAPS.append([st, c])
 for k in range(len(CAPS)): CAPS[k].append(CAPS[k + 1][0] if k + 1 < len(CAPS) else 188.6)
 KEY = {"kalori", "kalori.", "kalori,", "kalori", "serat", "craving.", "Herbalife.", "Tea", "Mix.", "nasi.", "nasi", "bertenaga.", "defisit"}
-def cap_img(t):
-    words = t.split(" "); f = fit(t, XB, 54, 860); d = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
-    tw = d.textlength(t, font=f); im = Image.new("RGBA", (int(tw) + 100, 130), (0, 0, 0, 0)); sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
-    ImageDraw.Draw(sh).rounded_rectangle([10, 18, tw + 90, 118], 34, fill=(0, 0, 0, 120)); im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(8)))
-    d = ImageDraw.Draw(im); d.rounded_rectangle([10, 12, tw + 90, 112], 34, fill=(20, 14, 10, 225)); x = 50
-    for w in words:
-        hl = w in KEY or w.isupper() and len(w) > 2 or any(ch.isdigit() for ch in w)
-        d.text((x, 62), w, font=f, fill=GOLD if hl else (255, 255, 255), anchor="lm"); x += d.textlength(w + " ", font=f)
+def cap_img(t):   # kapsyen profesional: putih bersih, bayang lembut, kata kunci dalam sorotan emas
+    words = t.split(" "); f = fit(t, XB, 56, 880); d = ImageDraw.Draw(Image.new("RGBA", (1, 1))); sp = d.textlength(" ", font=f)
+    tw = d.textlength(t, font=f) + 28 * len(words); im = Image.new("RGBA", (int(tw) + 80, 120), (0, 0, 0, 0)); sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ds = ImageDraw.Draw(sh); d = ImageDraw.Draw(im)
+    HL = [w.strip(",.!?:") in KEYW or (w.isupper() and len(w) > 2) or any(ch.isdigit() for ch in w) for w in words]
+    def xs():
+        x = 40; out = []
+        for w, h in zip(words, HL):
+            if h: x += 12
+            out.append(x); x += d.textlength(w, font=f) + (12 if h else 0) + sp
+        return out, x
+    X, xend = xs()
+    for w, x in zip(words, X): ds.text((x, 63), w, font=f, fill=(0, 0, 0, 230), anchor="lm", stroke_width=5)
+    im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(6)))
+    for w, x, h in zip(words, X, HL):
+        ww = d.textlength(w, font=f)
+        if h: d.rounded_rectangle([x - 10, 30, x + ww + 10, 96], 14, fill=GOLD); d.text((x, 63), w, font=f, fill=ESP, anchor="lm")
+        else: d.text((x, 63), w, font=f, fill=(255, 255, 255), anchor="lm", stroke_width=2, stroke_fill=(0, 0, 0))
+    im = im.crop((0, 0, int(xend) + 40, im.height))
     return im
+KEYW = {"kalori", "serat", "craving", "Herbalife", "Tea", "Mix", "nasi", "bertenaga", "defisit", "kenyang", "protein", "karbohidrat", "lemak", "kafein"}
 CAPI = {}
 
 # ---------- hook / kad ----------
@@ -73,14 +85,44 @@ NAMES = ["PROTEIN PUTIH", "SAYUR BATANG HIJAU", "LEMAK BAIK", "KAFEIN", "MEAL RE
 CIR_S = [circ(f"img/{i + 1}.png", 120) for i in range(5)]; CIR_M = [circ(f"img/{i + 1}.png", 150, ring=GOLD) for i in range(5)]
 H1 = stext("Mula diet esok?", F(PF, 96), (255, 255, 255)); H2 = stext("JANGAN SKIP", F(BLK, 124), GOLD)
 H3 = stext("5 MAKANAN NI!", F(BLK, 112), (255, 255, 255)); H4 = pill("masukkan dalam senarai groceries", F(PFI, 42), ESP, CREAM, padx=34)
-def food_card(k):
-    nm = NAMES[k]; f = fit(nm, BLK, 60, 560); d = ImageDraw.Draw(Image.new("RGBA", (1, 1))); tw = d.textlength(nm, font=f)
-    w = int(tw) + 300; im = Image.new("RGBA", (w + 40, 230), (0, 0, 0, 0)); sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
-    ImageDraw.Draw(sh).rounded_rectangle([110, 64, w + 20, 184], 60, fill=(0, 0, 0, 130)); im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(8)))
-    d = ImageDraw.Draw(im); d.rounded_rectangle([110, 56, w + 20, 176], 60, fill=CREAM)
-    d.rounded_rectangle([200, 70, 290, 162], 30, fill=GREEN); d.text((245, 116), f"#{k + 1}", font=F(BLK, 48), fill=(255, 255, 255), anchor="mm")
-    d.text((310, 116), nm, font=f, fill=ESP, anchor="lm")
-    im.alpha_composite(CIR_M[k], (0, 20)); return im
+def food_card(k):   # pengepala babak gaya lower-third
+    nm = NAMES[k]; f = F(BLK, 46); d = ImageDraw.Draw(Image.new("RGBA", (1, 1))); tw = d.textlength(nm, font=f)
+    w = int(tw) + 170; im = Image.new("RGBA", (w + 30, 130), (0, 0, 0, 0)); sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle([15, 22, w + 15, 112], 45, fill=(0, 0, 0, 140)); im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(8)))
+    d = ImageDraw.Draw(im); d.rounded_rectangle([15, 14, w + 15, 104], 45, fill=(22, 16, 12, 235), outline=GOLD, width=3)
+    d.ellipse([27, 24, 97, 94], fill=GOLD); d.text((62, 59), f"{k + 1:02d}", font=F(BLK, 34), fill=ESP, anchor="mm")
+    d.text((120, 59), nm, font=f, fill=(255, 255, 255), anchor="lm"); return im
+def tile(name, label, mark=None, sz=176):
+    p = Image.open(f"gen/{name}.png").convert("RGB"); s0 = min(p.size)
+    p = p.crop(((p.width - s0) // 2, (p.height - s0) // 2, (p.width + s0) // 2, (p.height + s0) // 2)).resize((sz, sz), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2, 60, 2))
+    m = Image.new("L", (sz, sz), 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, sz - 1, sz - 1], 28, fill=255)
+    W2 = sz + 60; im = Image.new("RGBA", (W2, sz + 100), (0, 0, 0, 0)); sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle([24, 30, 24 + sz + 12, 30 + sz + 12], 34, fill=(0, 0, 0, 150)); im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(9)))
+    d = ImageDraw.Draw(im); d.rounded_rectangle([24, 18, 24 + sz + 12, 18 + sz + 12], 34, fill=(255, 255, 255)); im.paste(p, (30, 24), m)
+    f = fit(label, XB, 30, W2 - 6); d.text((W2 / 2, sz + 62), label, font=f, fill=(255, 255, 255), anchor="mm", stroke_width=4, stroke_fill=(0, 0, 0))
+    if mark:
+        col, sym = ((46, 160, 90), "✓") if mark == "ok" else (((205, 45, 55), "✕") if mark == "no" else ((235, 140, 30), "!"))
+        d.ellipse([W2 - 62, 2, W2 - 8, 56], fill=col, outline=(255, 255, 255), width=4)
+        d.text((W2 - 35, 29), sym, font=F("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 32), fill=(255, 255, 255), anchor="mm")
+    return im
+# kumpulan gambar: (mula, tamat, [(masa muncul, fail, label, tanda)])
+GROUPS = [
+    (31.6, 36.3, [(31.84, "Ayam", "Ayam", "ok"), (33.28, "Ikan", "Ikan", "ok"), (33.66, "Tauhu", "Tauhu", "ok"), (34.08, "Tempe", "Tempe", "ok")]),
+    (36.4, 50.8, [(36.48, "Daging", "Daging merah", "no")]),
+    (51.7, 64.9, [(51.82, "Sawi", "Sawi", "ok"), (53.76, "Brokoli", "Brokoli", "ok")]),
+    (65.0, 78.8, [(65.08, "Keledek", "Keledek", "warn"), (67.4, "Nasi", "Nasi", None), (69.9, "Labu", "Labu", "warn")]),
+    (83.8, 118.6, [(83.94, "Omega", "Omega 3", "ok"), (86.66, "MCT", "MCT oil", "ok"), (107.74, "Chia", "Chia seed", "ok")]),
+    (123.3, 144.5, [(123.5, "Kopi", "Kopi", "ok"), (124.36, "TeaMix", "Tea Mix", "ok")]),
+    (144.6, 151.4, [(146.18, "Stevia", "Stevia", "ok"), (146.82, "Badam", "Susu badam", "ok")]),
+    (152.7, 174.7, [(152.8, "F1", "Meal replacement", "ok"), (157.98, "Nasi", "Nasi biasa", "ok")]),
+]
+TILES = {}
+CHIPS = [(36.9, 50.8, pill("KURANGKAN SEKEJAP", F(BLK, 34), (255, 255, 255), (205, 45, 55), 30)),
+         (74.2, 78.8, pill("SAMA LEVEL DENGAN NASI!", F(BLK, 34), ESP, (245, 170, 60), 30)),
+         (55.0, 64.9, pill("TINGGI SERAT", F(BLK, 34), (255, 255, 255), (46, 140, 80), 30)),
+         (103.2, 107.6, pill("TINGGI KALORI — SEDERHANA JE", F(BLK, 32), ESP, (245, 170, 60), 30)),
+         (132.4, 144.5, pill("KEKAL BERTENAGA", F(BLK, 34), (255, 255, 255), (46, 140, 80), 30)),
+         (163.6, 174.7, pill("GANTI 1–2 MEAL SEHARI", F(BLK, 34), ESP, GOLD, 30))]
 CARDS = [food_card(k) for k in range(5)]
 T_F = [27.0, 50.96, 78.9, 118.76, 151.54, 174.8]
 SAVE = pill("SAVE & SHARE video ni!", F(BLK, 46), ESP, GOLD, padx=40)
@@ -122,16 +164,25 @@ for fi in range(NT):
         for k in range(5): paste(img, CIR_S[k], CX + (k - 2) * 160, 300 + 8 * math.sin(t * 2.5 + k), o)
         paste(img, H1, CX, 1175, o); paste(img, H2, CX, 1300, o, 1 + 0.02 * math.sin(t * 4)); paste(img, H3, CX, 1415, o); paste(img, H4, CX, 1520, o)
     else:
-        for k in range(5):   # kad makanan aktif
+        for k in range(5):   # pengepala babak
             if T_F[k] <= t < T_F[k + 1] + 0.3:
-                q = (t - T_F[k]) / 0.45; a = ease(q) * (1 - ease((t - T_F[k + 1]) / 0.3)); paste(img, CARDS[k], CX, 1175, a, back(q))
+                q = (t - T_F[k]) / 0.45; a = ease(q) * (1 - ease((t - T_F[k + 1]) / 0.3)); paste(img, CARDS[k], CX, 965, a, back(q))
+        for g0, g1, items in GROUPS:   # gambar makanan ikut sebutan
+            if g0 <= t < g1 + 0.3:
+                n = len(items); gap = 214; go = 1 - ease((t - g1) / 0.3)
+                for i, (ti, nm, lb, mk) in enumerate(items):
+                    if t >= ti:
+                        TILES.setdefault((nm, lb, mk), tile(nm, lb, mk)); q = (t - ti) / 0.4
+                        paste(img, TILES[(nm, lb, mk)], CX + (i - (n - 1) / 2) * gap, 1125, ease(q) * go, back(q))
+        for c0, c1, im in CHIPS:
+            if c0 <= t < c1 + 0.25: q = (t - c0) / 0.35; paste(img, im, CX, 1298 if any(g0 <= t < g1 + 0.3 for g0, g1, _ in GROUPS) else 1150, ease(q) * (1 - ease((t - c1) / 0.25)), back(q))
         if T_IN <= t < T_OUT + 0.3: q = (t - T_IN) / 0.4; paste(img, INFO, CX, 300, ease(q) * (1 - ease((t - T_OUT) / 0.3)), back(q))
         if 21.2 <= t < 26.6: q = (t - 21.2) / 0.4; paste(img, SAVE, CX, 1180, ease(q) * (1 - ease((t - 26.3) / 0.3)), back(q))
         if 9.2 <= t < 10.9: q = (t - 9.2) / 0.4; paste(img, DMC, CX, 1180, ease(q) * (1 - ease((t - 10.6) / 0.3)), back(q))
         if t < 188.6:
             for st, c, en in CAPS:
                 if st <= t < en:
-                    CAPI.setdefault(c, cap_img(c)); paste(img, CAPI[c], CX, 1330, ease((t - st) / 0.12)); break
+                    CAPI.setdefault(c, cap_img(c)); paste(img, CAPI[c], CX, 1392, ease((t - st) / 0.12)); break
         else:
             q = (t - 188.6) / 0.45; paste(img, CTA, CX, 1300, ease(q), back(q))
     enc.stdin.write(img.convert("RGB").tobytes())
