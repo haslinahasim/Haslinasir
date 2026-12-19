@@ -1,4 +1,4 @@
-"""Lip-sync lagu "jangan tambah-tambah" — fun: ayat klien besar warna-warni (pink/kuning/mint + emoji) bawah dagu ikut babak lagu, kapsyen lirik kecil, cop TAK ADA!, zoom ikut lenggok (push perlahan, punch-zoom pada 'tambah-tambah' & 'terperanjat', goyang pada 'benda tak ada jadi ada', zoom out penutup), bunyi asal, tiada CTA."""
+"""Lip-sync lagu "jangan tambah-tambah" — fun: ayat klien besar warna-warni (pink/kuning/mint + emoji) bawah dagu ikut babak lagu, kapsyen lirik kecil, cop TAK ADA!, zoom ikut lenggok (push perlahan, punch-zoom pada 'tambah-tambah' & 'terperanjat', goyang pada 'benda tak ada jadi ada', zoom out penutup), bunyi asal, CTA kecil atas "Sape nak kurus dengan coaching + Herbalife? DM CH laju-laju!" sepanjang video (klien)."""
 import json, math, subprocess, sys, numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 W, H, FPS = 1080, 1920, 30
@@ -50,6 +50,14 @@ B1 = line([("Cucuk", WHITE), ("ubat", WHITE), ("kurus?", PINK), ("@", "💉")], 
 B2 = stamp("TAK ADA!", RED, 100)
 C1 = line([("Saya", WHITE), ("makan", WHITE)], 70); C2 = line([("HERBALIFE", MINT)], 116); C3 = line([("20", YEL), ("TAHUN!", YEL), ("@", "😬")], 96)
 D1 = line([("JANGAN", PINK)], 104); D2 = line([("TAMBAH-TAMBAH", YEL)], 104); D3 = line([("ya!", WHITE), ("@", "😬"), ("@", "✌️")], 80)
+def topcta():   # CTA kecil atas (klien)
+    l1 = "Sape nak kurus dengan coaching + Herbalife?"; f1 = F(XB, 36); f2 = F(BLK, 40)
+    d = ImageDraw.Draw(Image.new("RGBA", (1, 1))); w = int(max(d.textlength(l1, font=f1), d.textlength("DM CH laju-laju!", font=f2))) + 70
+    im = Image.new("RGBA", (w + 30, 150), (0, 0, 0, 0)); sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle([15, 18, w + 15, 140], 32, fill=(0, 0, 0, 120)); im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(8)))
+    d = ImageDraw.Draw(im); d.rounded_rectangle([15, 10, w + 15, 132], 32, fill=(20, 12, 24, 225), outline=PINK, width=3)
+    d.text((15 + w / 2, 48), l1, font=f1, fill=WHITE, anchor="mm"); d.text((15 + w / 2, 96), "DM CH laju-laju!", font=f2, fill=YEL, anchor="mm"); return im
+TOPC = topcta()
 LYR = [(0.0, "Kalau nak burukkan aku,"), (1.40, "nak cerita buruk pasal aku"), (2.52, "dekat belakang,"), (3.16, "pastikan tak ada tambah-tambah"),
        (4.78, "Ni aku dengar cerita,"), (6.24, "aku pun terperanjat ya"), (7.84, "Benda tak ada, jadi ada"),
        (9.36, "Nak cerita buruk tak ada masalah,"), (11.16, "ceritakan, pastikan tak ada tambah-tambah"), (13.1, "")]
@@ -113,6 +121,7 @@ while True:
     else:
         for im, y, ts in [(D1, 1230, 13.1), (D2, 1335, 13.35), (D3, 1440, 13.7)]:
             q = (t - ts) / 0.3; paste(img, im, CX, y, ease(q), back(q) * wob)
+    paste(img, TOPC, CX, 245, 1, 1 + 0.015 * math.sin(t * 4))
     for i, (ts, txt) in enumerate(LYR):   # lirik kecil
         if txt and ts <= t < LYR[i + 1][0]: paste(img, LYI[i], CX, 1528, ease((t - ts) / 0.12)); break
     enc.stdin.write(img.convert("RGB").tobytes()); n += 1
