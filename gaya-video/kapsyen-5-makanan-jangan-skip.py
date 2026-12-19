@@ -92,7 +92,7 @@ def food_card(k):   # pengepala babak gaya lower-third
     d = ImageDraw.Draw(im); d.rounded_rectangle([15, 14, w + 15, 104], 45, fill=(22, 16, 12, 235), outline=GOLD, width=3)
     d.ellipse([27, 24, 97, 94], fill=GOLD); d.text((62, 59), f"{k + 1:02d}", font=F(BLK, 34), fill=ESP, anchor="mm")
     d.text((120, 59), nm, font=f, fill=(255, 255, 255), anchor="lm"); return im
-def tile(name, label, mark=None, sz=176):
+def tile(name, label, mark=None, sz=150):
     p = Image.open(f"gen/{name}.png").convert("RGB"); s0 = min(p.size)
     p = p.crop(((p.width - s0) // 2, (p.height - s0) // 2, (p.width + s0) // 2, (p.height + s0) // 2)).resize((sz, sz), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2, 60, 2))
     m = Image.new("L", (sz, sz), 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, sz - 1, sz - 1], 28, fill=255)
@@ -166,23 +166,23 @@ for fi in range(NT):
     else:
         for k in range(5):   # pengepala babak
             if T_F[k] <= t < T_F[k + 1] + 0.3:
-                q = (t - T_F[k]) / 0.45; a = ease(q) * (1 - ease((t - T_F[k + 1]) / 0.3)); paste(img, CARDS[k], CX, 965, a, back(q))
+                q = (t - T_F[k]) / 0.45; a = ease(q) * (1 - ease((t - T_F[k + 1]) / 0.3)); paste(img, CARDS[k], CX, 1055, a, back(q))
         for g0, g1, items in GROUPS:   # gambar makanan ikut sebutan
             if g0 <= t < g1 + 0.3:
-                n = len(items); gap = 214; go = 1 - ease((t - g1) / 0.3)
+                n = len(items); gap = 192; go = 1 - ease((t - g1) / 0.3)
                 for i, (ti, nm, lb, mk) in enumerate(items):
                     if t >= ti:
                         TILES.setdefault((nm, lb, mk), tile(nm, lb, mk)); q = (t - ti) / 0.4
-                        paste(img, TILES[(nm, lb, mk)], CX + (i - (n - 1) / 2) * gap, 1125, ease(q) * go, back(q))
+                        paste(img, TILES[(nm, lb, mk)], CX + (i - (n - 1) / 2) * gap, 1200, ease(q) * go, back(q))
         for c0, c1, im in CHIPS:
-            if c0 <= t < c1 + 0.25: q = (t - c0) / 0.35; paste(img, im, CX, 1298 if any(g0 <= t < g1 + 0.3 for g0, g1, _ in GROUPS) else 1150, ease(q) * (1 - ease((t - c1) / 0.25)), back(q))
+            if c0 <= t < c1 + 0.25: q = (t - c0) / 0.35; paste(img, im, CX, 1347 if any(g0 <= t < g1 + 0.3 for g0, g1, _ in GROUPS) else 1200, ease(q) * (1 - ease((t - c1) / 0.25)), back(q))
         if T_IN <= t < T_OUT + 0.3: q = (t - T_IN) / 0.4; paste(img, INFO, CX, 300, ease(q) * (1 - ease((t - T_OUT) / 0.3)), back(q))
         if 21.2 <= t < 26.6: q = (t - 21.2) / 0.4; paste(img, SAVE, CX, 1180, ease(q) * (1 - ease((t - 26.3) / 0.3)), back(q))
         if 9.2 <= t < 10.9: q = (t - 9.2) / 0.4; paste(img, DMC, CX, 1180, ease(q) * (1 - ease((t - 10.6) / 0.3)), back(q))
         if t < 188.6:
             for st, c, en in CAPS:
                 if st <= t < en:
-                    CAPI.setdefault(c, cap_img(c)); paste(img, CAPI[c], CX, 1392, ease((t - st) / 0.12)); break
+                    CAPI.setdefault(c, cap_img(c)); paste(img, CAPI[c], CX, 1432, ease((t - st) / 0.12)); break
         else:
             q = (t - 188.6) / 0.45; paste(img, CTA, CX, 1300, ease(q), back(q))
     enc.stdin.write(img.convert("RGB").tobytes())
