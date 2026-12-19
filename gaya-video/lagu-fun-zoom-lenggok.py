@@ -58,16 +58,20 @@ def topcta():   # CTA kecil atas (klien)
     d = ImageDraw.Draw(im); d.rounded_rectangle([15, 10, w + 15, 132], 32, fill=(20, 12, 24, 225), outline=PINK, width=3)
     d.text((15 + w / 2, 48), l1, font=f1, fill=WHITE, anchor="mm"); d.text((15 + w / 2, 96), "DM CH laju-laju!", font=f2, fill=YEL, anchor="mm"); return im
 TOPC = topcta()
-LYR = [(0.0, "Kalau nak burukkan aku,"), (1.40, "nak cerita buruk pasal aku"), (2.52, "dekat belakang,"), (3.16, "pastikan tak ada tambah-tambah"),
-       (4.78, "Ni aku dengar cerita,"), (6.24, "aku pun terperanjat ya"), (7.84, "Benda tak ada, jadi ada"),
-       (9.36, "Nak cerita buruk tak ada masalah,"), (11.16, "ceritakan, pastikan tak ada tambah-tambah"), (13.1, "")]
-def lyr_img(t):
-    f = F(XB, 42); d = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
-    while d.textlength(t, font=f) > 840: f = F(XB, f.size - 2)
-    tw = d.textlength(t, font=f); im = Image.new("RGBA", (int(tw) + 70, 96), (0, 0, 0, 0))
-    ImageDraw.Draw(im).rounded_rectangle([0, 8, tw + 70, 88], 40, fill=(20, 12, 24, 215)); ImageDraw.Draw(im).text((35, 48), "🎵 " if False else "", font=f)
-    ImageDraw.Draw(im).text((35 + tw / 2, 48), t, font=f, fill=WHITE, anchor="mm"); return im
-LYI = [lyr_img(t) if t else None for _, t in LYR]
+WL = "Kalau@0.00 nak@0.52 burukkan@0.72 aku,@1.14 | nak@1.40 cerita@1.52 buruk@1.84 pasal@2.06 aku@2.32 | dekat@2.52 belakang,@2.78 | pastikan@3.16 tak@3.74 ada@3.90 tambah-tambah@4.06 | Ni@4.78 aku@5.14 dengar@5.36 cerita,@5.62 | aku@6.24 pun@6.32 terperanjat@6.50 ya@7.38 | Benda@7.84 tak@8.28 ada,@8.46 jadi@8.62 ada@8.94 | Nak@9.36 cerita@9.68 buruk@10.04 | tak@10.28 ada@10.40 masalah,@10.54 | ceritakan,@11.16 pastikan@11.48 | tak@12.08 ada@12.26 tambah-tambah@12.42"
+PHR = [[(w.split("@")[0], float(w.split("@")[1])) for w in g.split()] for g in WL.split("|")]
+ENDS = [PHR[i + 1][0][1] if i + 1 < len(PHR) else 13.6 for i in range(len(PHR))]
+def kara(words, k):
+    f = F(BLK, 50); d = ImageDraw.Draw(Image.new("RGBA", (1, 1))); full = " ".join(w for w, _ in words)
+    while d.textlength(full, font=f) > 860: f = F(BLK, f.size - 2)
+    tw = d.textlength(full, font=f); im = Image.new("RGBA", (int(tw) + 80, 104), (0, 0, 0, 0))
+    dd = ImageDraw.Draw(im); dd.rounded_rectangle([0, 8, tw + 80, 96], 44, fill=(20, 12, 24, 220)); x = 40
+    for i, (w, _) in enumerate(words):
+        col = YEL if i == k else (WHITE if i < k else (255, 255, 255, 0))
+        if i <= k: dd.text((x, 52), w, font=f, fill=col, anchor="lm")
+        x += d.textlength(w + " ", font=f)
+    return im
+KC = {}
 
 # ---------- zoom ikut lenggok ----------
 def zoom(t):
@@ -113,16 +117,18 @@ while True:
         o = 1 - ease((t - 4.5) / 0.28); paste(img, A1, CX, 1255, o, wob * (back((t - 4.06) / 0.3) if t >= 4.06 else 1)); paste(img, A2, CX, 1385, o)
     elif t < 9.36:
         q = (t - 4.78) / 0.35; o = 1 - ease((t - 9.1) / 0.26); paste(img, B1, CX, 1255, o * ease(q), back(q))
-        if t >= 7.84: q2 = (t - 7.84) / 0.3; paste(img, B2, CX + 10, 1395, o * ease(q2), back(q2) * (1 + 0.04 * math.sin(t * 9)))
-    elif t < 13.1:
-        o = 1 - ease((t - 12.85) / 0.25)
+        if t >= 8.28: q2 = (t - 8.28) / 0.25; paste(img, B2, CX + 10, 1395, o * ease(q2), back(q2) * (1 + 0.04 * math.sin(t * 9)))
+    elif t < 12.08:
+        o = 1 - ease((t - 11.9) / 0.18)
         for k, (im, y, ts) in enumerate([(C1, 1215, 9.36), (C2, 1318, 9.9), (C3, 1428, 10.8)]):
             q = (t - ts) / 0.35; paste(img, im, CX, y, o * ease(q), back(q) * (wob if k == 1 else 1))
     else:
-        for im, y, ts in [(D1, 1230, 13.1), (D2, 1335, 13.35), (D3, 1440, 13.7)]:
-            q = (t - ts) / 0.3; paste(img, im, CX, y, ease(q), back(q) * wob)
+        for im, y, ts in [(D1, 1230, 12.08), (D2, 1335, 12.42), (D3, 1440, 13.1)]:
+            q = (t - ts) / 0.2; paste(img, im, CX, y, ease(q), back(q) * wob)
     paste(img, TOPC, CX, 245, 1, 1 + 0.015 * math.sin(t * 4))
-    for i, (ts, txt) in enumerate(LYR):   # lirik kecil
-        if txt and ts <= t < LYR[i + 1][0]: paste(img, LYI[i], CX, 1528, ease((t - ts) / 0.12)); break
+    for gi, g in enumerate(PHR):   # lirik karaoke ikut gerak mulut
+        if g[0][1] - 0.04 <= t < ENDS[gi]:
+            k = max(i for i, (_, ws) in enumerate(g) if ws - 0.04 <= t or i == 0)
+            KC.setdefault((gi, k), kara(g, k)); paste(img, KC[(gi, k)], CX, 1528); break
     enc.stdin.write(img.convert("RGB").tobytes()); n += 1
 enc.stdin.close(); enc.wait(); print("done", OUT, n / FPS)
