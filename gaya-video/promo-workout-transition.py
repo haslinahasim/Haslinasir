@@ -1,4 +1,4 @@
-"""Promo ladies private workout (Gombak) — 3 klip pendek ±14s untuk ads, potong ikut bar muzik 128 BPM, transition punch-zoom + flash + kabur gerak, tajuk besar frame 0 di ruang dinding atas kepala, pil lokasi, CTA "Berminat? DM saya", kad penutup kabur, muzik rancak dijana sendiri (bebas lesen), bunyi asal dibuang. Gred: kulit licin (bilateral), terang (gamma 1.1), saturasi 1.3, tona hangat (klien: "colour saturation, muka cantikkan, terangkan sikit")."""
+"""Promo ladies private workout (Gombak) — versi panjang ±29s (klien: "panjang sikit"): hook "5 KEBAIKAN SENAMAN selain kurus" frame 0, KEBAIKAN #1–#5 satu babak setiap 2 bar, ayat klien "Sebab kurus ni kena jaga PEMAKANAN, senaman adalah BONUS!", 7 segmen dari 3 klip, potong ikut bar muzik 128 BPM, transition punch-zoom + flash + kabur gerak, tajuk besar frame 0 di ruang dinding atas kepala, pil lokasi, CTA "Berminat? DM saya", kad penutup kabur, muzik rancak dijana sendiri (bebas lesen), bunyi asal dibuang. Gred: kulit licin (bilateral), terang (gamma 1.1), saturasi 1.3, tona hangat (klien: "colour saturation, muka cantikkan, terangkan sikit")."""
 import math, subprocess, numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 W, H, FPS, OUT = 1080, 1920, 30, "reel-ladies-private-workout-gombak.mp4"
@@ -33,11 +33,25 @@ def pill(t, font, fg, bg, padx=40, icon=None):
 T1 = stext("LADIES", F(BLK, 170), HOT, 6); T2 = stext("PRIVATE WORKOUT", F(BLK, 96), WHITE, 5)
 LOC = pill("Area Gombak", F(BLK, 50), DARK, WHITE, icon="📍")
 CTA = pill("Berminat? DM saya!", F(BLK, 56), WHITE, HOT, padx=50)
+def etext(t, font, col, st, e=None):
+    im = stext(t, font, col, st)
+    if not e: return im
+    ic = emoji(e, int(font.size * 0.95)); out = Image.new("RGBA", (im.width + ic.width - 10, max(im.height, ic.height)), (0, 0, 0, 0))
+    out.alpha_composite(im, (0, (out.height - im.height) // 2)); out.alpha_composite(ic, (im.width - 20, (out.height - ic.height) // 2)); return out
+H1 = stext("5 KEBAIKAN", F(BLK, 128), HOT, 6); H2 = stext("SENAMAN", F(BLK, 112), WHITE, 6); H3 = etext("selain kurus", F(PFI, 84), YEL, 3, "😉")
+TAG = pill("Ladies Private Workout · Gombak", F(BLK, 38), DARK, WHITE, icon="📍")
+HDR = pill("5 KEBAIKAN SENAMAN", F(BLK, 40), WHITE, HOT)
+BEN = [("Badan lebih", "BERTENAGA", "⚡", YEL), ("Tidur", "LEBIH LENA", "😴", (130, 200, 255)), ("Mood lebih baik,", "KURANG STRES", "😊", (90, 230, 170)),
+       ("Badan lebih", "KUAT & TEGAP", "💪", HOT), ("Lebih", "YAKIN DIRI", "✨", YEL)]
+BIM = [(pill(f"KEBAIKAN #{i + 1}", F(BLK, 44), DARK, YEL), stext(a, F(BLK, 74), WHITE, 4), etext(b, F(BLK, 112), c, 6, e)) for i, (a, b, e, c) in enumerate(BEN)]
+BIM = [(p, a, b if b.width < 900 else b.resize((900, int(b.height * 900 / b.width)), Image.LANCZOS)) for p, a, b in BIM]
+S1 = stext("Sebab kurus ni", F(BLK, 74), WHITE, 4); S2 = etext("kena jaga PEMAKANAN", F(BLK, 80), YEL, 5, "🥗"); S3 = etext("Senaman adalah BONUS!", F(BLK, 80), HOT, 5, "🎁")
+S2, S3 = [x if x.width < 920 else x.resize((920, int(x.height * 920 / x.width)), Image.LANCZOS) for x in (S2, S3)]
 END1 = stext("LADIES", F(BLK, 150), HOT, 6); END2 = stext("PRIVATE WORKOUT", F(BLK, 90), WHITE, 5)
 
 B = 60 / 128; SEG = 8 * B   # 2 bar setiap klip
-CLIPS = [("c1.mov", 0.2), ("c3.mov", 8.6), ("c2.mov", 4.4)]
-T_END = 3 * SEG; TOTAL = 14.0
+CLIPS = [("c1.mov", 0.2), ("c3.mov", 0.2), ("c2.mov", 0.2), ("c3.mov", 4.4), ("c2.mov", 4.4), ("c3.mov", 8.6), ("c3.mov", 12.8)]
+NC = len(CLIPS); T_END = NC * SEG; TOTAL = T_END + 2.75
 VF = "fps=30,scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,bilateral=sigmaS=5:sigmaR=0.06,eq=contrast=1.04:saturation=1.3:brightness=0.05:gamma=1.1,colorbalance=rs=0.03:rm=0.04:bm=-0.02,unsharp=5:5:0.4"
 def frames(path, ss, dur):
     p = subprocess.Popen(["ffmpeg", "-v", "error", "-ss", str(ss), "-i", path, "-t", f"{dur:.3f}", "-vf", VF, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
@@ -63,21 +77,26 @@ for ci, (path, ss) in enumerate(CLIPS):
         # beat zoom halus + transition masuk (punch-zoom, kabur, flash)
         beat = (t % B) / B; z = 1.04 + 0.025 * (1 - ease(beat / 0.35))
         if ci > 0 and lt < 0.35:
-            q = lt / 0.35; z += 0.22 * (1 - ease(q)); img = zoom(img, z, dx=(1 - ease(q)) * 60 * (1 if ci == 1 else -1))
+            q = lt / 0.35; z += 0.22 * (1 - ease(q)); img = zoom(img, z, dx=(1 - ease(q)) * 60 * (1 if ci % 2 else -1))
             img = img.filter(ImageFilter.GaussianBlur(8 * (1 - ease(q))))
         else: img = zoom(img, z)
-        if ci < 2 and lt > SEG - 0.2:   # zoom keluar sebelum potong
+        if ci < NC - 1 and lt > SEG - 0.2:   # zoom keluar sebelum potong
             q = (lt - (SEG - 0.2)) / 0.2; img = zoom(img, 1 + 0.12 * q).filter(ImageFilter.GaussianBlur(6 * q))
         img = img.convert("RGBA")
         if ci > 0 and lt < 0.12: img.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(200 * (1 - lt / 0.12)))))
         lastimg = img.copy()
         # tulisan
         pulse = 1 + 0.03 * (1 - ease(beat / 0.4))
-        if t < SEG:   # tajuk penuh frame 0
-            o = 1 - ease((t - SEG + 0.25) / 0.25); paste(img, T1, CX, 420, o, pulse); paste(img, T2, CX, 560, o); paste(img, LOC, CX, 690, o)
+        if ci == 0:   # hook penuh frame 0
+            o = 1 - ease((lt - SEG + 0.25) / 0.25); paste(img, H1, CX, 390, o, pulse); paste(img, H2, CX, 530, o); paste(img, H3, CX, 650, o); paste(img, TAG, CX, 770, o)
+        elif ci <= 5:
+            p, a, b = BIM[ci - 1]; o = 1 - ease((lt - SEG + 0.2) / 0.2); paste(img, HDR, CX, 330, 1)
+            q = (lt - 0.1) / 0.35; paste(img, p, CX, 450, o * ease(q), back(q)); q = (lt - 0.25) / 0.35; paste(img, a, CX, 560, o * ease(q), back(q))
+            q = (lt - 0.45) / 0.35; paste(img, b, CX, 680, o * ease(q), back(q) * pulse)
         else:
-            q = (t - SEG) / 0.35; paste(img, LOC, CX, 380, ease(q), back(q))
-            if t >= 2 * SEG: q2 = (t - 2 * SEG) / 0.35; paste(img, CTA, CX, 1430, ease(q2), back(q2) * pulse)
+            for k, (im, y) in enumerate([(S1, 420), (S2, 545), (S3, 680)]):
+                q = (lt - 0.1 - 0.5 * k) / 0.35; paste(img, im, CX, y, ease(q), back(q) * (pulse if k == 2 else 1))
+            q2 = (lt - 1.8) / 0.35; paste(img, CTA, CX, 1430, ease(q2), back(q2) * pulse)
         emit(img)
 # kad penutup — kaburkan frame terakhir
 base = lastimg.filter(ImageFilter.GaussianBlur(18)); base.alpha_composite(Image.new("RGBA", (W, H), (20, 8, 16, 110)))
