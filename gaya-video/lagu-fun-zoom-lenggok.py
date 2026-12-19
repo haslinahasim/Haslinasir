@@ -1,4 +1,4 @@
-"""Lip-sync lagu "jangan tambah-tambah" — fun: ayat klien besar warna-warni (pink/kuning/mint + emoji) bawah dagu ikut babak lagu, kapsyen lirik kecil, cop TAK ADA!, zoom ikut lenggok (push perlahan, punch-zoom pada 'tambah-tambah' & 'terperanjat', goyang pada 'benda tak ada jadi ada', zoom out penutup), bunyi asal, CTA kecil atas "Sape nak kurus dengan coaching + Herbalife? DM CH laju-laju!" sepanjang video (klien)."""
+"""Lip-sync lagu "jangan tambah-tambah" — fun: ayat klien besar warna-warni (pink/kuning/mint + emoji) bawah dagu ikut babak lagu, kapsyen lirik kecil, cop TAK ADA!, zoom ikut lenggok (push perlahan, punch-zoom pada 'tambah-tambah' & 'terperanjat', goyang pada 'benda tak ada jadi ada', zoom out penutup), tajuk "POV: bila orang FITNAH" atas kepala sepanjang video (klien), bunyi asal, CTA kecil atas "Sape nak kurus dengan coaching + Herbalife? DM CH laju-laju!" sepanjang video (klien)."""
 import json, math, subprocess, sys, numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 W, H, FPS = 1080, 1920, 30
@@ -58,6 +58,7 @@ def topcta():   # CTA kecil atas (klien)
     d = ImageDraw.Draw(im); d.rounded_rectangle([15, 10, w + 15, 132], 32, fill=(20, 12, 24, 225), outline=PINK, width=3)
     d.text((15 + w / 2, 48), l1, font=f1, fill=WHITE, anchor="mm"); d.text((15 + w / 2, 96), "DM CH laju-laju!", font=f2, fill=YEL, anchor="mm"); return im
 TOPC = topcta()
+POV = line([("POV:", YEL), ("bila", WHITE), ("orang", WHITE), ("FITNAH", PINK), ("@", "🙄")], 76)   # hook klien, sepanjang video
 WL = "Kalau@0.00 nak@0.52 burukkan@0.72 aku,@1.14 | nak@1.40 cerita@1.52 buruk@1.84 pasal@2.06 aku@2.32 | dekat@2.52 belakang,@2.78 | pastikan@3.16 tak@3.74 ada@3.90 tambah-tambah@4.06 | Ni@4.78 aku@5.14 dengar@5.36 cerita,@5.62 | aku@6.24 pun@6.32 terperanjat@6.50 ya@7.38 | Benda@7.84 tak@8.28 ada,@8.46 jadi@8.62 ada@8.94 | Nak@9.36 cerita@9.68 buruk@10.04 | tak@10.28 ada@10.40 masalah,@10.54 | ceritakan,@11.16 pastikan@11.48 | tak@12.08 ada@12.26 tambah-tambah@12.42"
 PHR = [[(w.split("@")[0], float(w.split("@")[1])) for w in g.split()] for g in WL.split("|")]
 ENDS = [PHR[i + 1][0][1] if i + 1 < len(PHR) else 13.6 for i in range(len(PHR))]
@@ -126,6 +127,7 @@ while True:
         for im, y, ts in [(D1, 1230, 12.08), (D2, 1335, 12.42), (D3, 1440, 13.1)]:
             q = (t - ts) / 0.2; paste(img, im, CX, y, ease(q), back(q) * wob)
     paste(img, TOPC, CX, 245, 1, 1 + 0.015 * math.sin(t * 4))
+    paste(img, POV, CX, 405, 1, 1 + 0.02 * math.sin(t * 3))
     for gi, g in enumerate(PHR):   # lirik karaoke ikut gerak mulut
         if g[0][1] - 0.04 <= t < ENDS[gi]:
             k = max(i for i, (_, ws) in enumerate(g) if ws - 0.04 <= t or i == 0)
