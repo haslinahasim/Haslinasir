@@ -108,6 +108,7 @@ TOTAL = 15.0 + 8.0 + 3.0; T_BEN = 3.6; BL = 3.4   # babak kebaikan 3.6–20.6
 enc = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", "music_rancak.wav",
     "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-crf", "20", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", OUT], stdin=subprocess.PIPE)
 n = 0; last = None; lastcard = None
+CH_MAX = max(c.height for c in [CARD0, CARDE] + BCARD)
 def overlay(img, t, hx, hy):
     global lastcard
     wob = math.sin(t * 2.2)
@@ -143,6 +144,7 @@ for ci, (path, ss, dur, off, key) in enumerate(CLIPS):
         hx, hy = hips(key, off, lt); 
         if key == "b": hy -= 120 * ease((lt - 4.9) / 0.6)   # klien: babak akhir naikkan sikit ke atas punggung
         hx = CX + (hx - W / 2) * 1.03; hy = H / 2 + (hy - H / 2) * 1.03
+        hy = min(hy, 1555 - CH_MAX / 2)   # klien: babak zoom (klip dekat) naikkan, jangan tercover kapsyen TikTok bawah
         last = (img.copy(), hx, hy); overlay(img, t, hx, hy); enc.stdin.write(img.convert("RGB").tobytes()); n += 1
 # penutup: kabur frame terakhir + kad CTA
 base = last[0].filter(ImageFilter.GaussianBlur(18)); base.alpha_composite(Image.new("RGBA", (W, H), (30, 20, 25, 90)))
