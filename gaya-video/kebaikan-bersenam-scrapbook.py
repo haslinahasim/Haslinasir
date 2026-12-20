@@ -140,7 +140,9 @@ for ci, (path, ss, dur, off, key) in enumerate(CLIPS):
         else: img = zoom(img, z)
         img = img.convert("RGBA")
         if ci == 1 and lt < 0.12: img.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(200 * (1 - lt / 0.12)))))
-        hx, hy = hips(key, off, lt); hx = CX + (hx - W / 2) * 1.03; hy = H / 2 + (hy - H / 2) * 1.03
+        hx, hy = hips(key, off, lt); 
+        if key == "b": hy -= 120 * ease((lt - 4.9) / 0.6)   # klien: babak akhir naikkan sikit ke atas punggung
+        hx = CX + (hx - W / 2) * 1.03; hy = H / 2 + (hy - H / 2) * 1.03
         last = (img.copy(), hx, hy); overlay(img, t, hx, hy); enc.stdin.write(img.convert("RGB").tobytes()); n += 1
 # penutup: kabur frame terakhir + kad CTA
 base = last[0].filter(ImageFilter.GaussianBlur(18)); base.alpha_composite(Image.new("RGBA", (W, H), (30, 20, 25, 90)))
