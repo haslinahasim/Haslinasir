@@ -1,8 +1,8 @@
-"""Day 1 Osaka (Herbalife Paid Vacation) — vlog: 12 klip + 4 gambar, tajuk penuh frame 0, label pil emas ikut babak (emoji), kapsyen BM untuk klip bercakap
+"""Part 1 Osaka (Herbalife Paid Vacation) — vlog: 12 klip + 4 gambar, tajuk penuh frame 0, label pil emas ikut babak (emoji), kapsyen BM untuk klip bercakap
 (suara asal husband CH dalam van), muzik lembut di-duck bila ada suara, kad penutup kabur + hashtag."""
 import json, subprocess, numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
-W, H, FPS, SRC, OUT = 1080, 1920, 30, "base.mov", "reel-day1-osaka.mp4"
+W, H, FPS, SRC, OUT = 1080, 1920, 30, "base.mov", "reel-part1-osaka.mp4"
 PF = "/root/.fonts/Playfair_Display_wght_800_.woff2"; PFI = "/root/.fonts/Playfair_Display_ital_wght_1_700_.woff2"; GV = "/root/.fonts/Great_Vibes_.woff2"
 XB = "/usr/share/fonts/opentype/inter/InterDisplay-ExtraBold.otf"; EMO = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
 F = lambda p, s: ImageFont.truetype(p, s)
@@ -43,9 +43,9 @@ def cap(t, hl=()):
 def tag():
     im = Image.new("RGBA", (460, 80), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     d.rounded_rectangle([10, 8, 450, 72], 32, fill=(25, 15, 22, 200), outline=GOLD + (170,), width=2)
-    d.text((230, 40), "DAY 1  •  OSAKA", font=F(XB, 32), fill=GOLD, anchor="mm"); return im
+    d.text((230, 40), "PART 1  •  OSAKA", font=F(XB, 32), fill=GOLD, anchor="mm"); return im
 
-TITLE = [(txt("Day 1", F(GV, 200), GOLD, True), 600), (txt("OSAKA", F(PF, 170), WHITE), 790), (txt("J A P A N", F(XB, 50), GOLD), 915),
+TITLE = [(txt("Part 1", F(GV, 200), GOLD, True), 600), (txt("OSAKA", F(PF, 170), WHITE), 790), (txt("J A P A N", F(XB, 50), GOLD), 915),
          (txt("Herbalife Paid Vacation", F(PFI, 58), (255, 240, 230)), 1015)]
 LABELS = [(3.6, 7.2, label("Tiba di Kobe Airport", "✈️"), 1400), (7.2, 14.6, label("Driver dah tunggu kami", "🙌"), 1400),
           (14.6, 29.3, label("Private car transfer", "🚐"), 1290), (29.3, 33.7, label("Sampai di bandar Osaka", "🌆"), 1400),
@@ -68,8 +68,8 @@ def paste(base, im, cx, cy, a=1.0, sc=1.0):
     if r > l and b > t: base.alpha_composite(im.crop((l, t, r, b)), (x + l, y + t))
 
 # audio: suara asal (klip van) + muzik lembut di-duck
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", SRC, "-i", "music_soft.wav", "-filter_complex",
-    f"[0:a]apad=whole_dur={TOTAL},asplit[v][vs];[1:a]atrim=0:{TOTAL},volume=2.6,afade=t=in:d=0.5,afade=t=out:st={TOTAL-2}:d=2[m];[m][vs]sidechaincompress=threshold=0.02:ratio=8:attack=20:release=500[md];[v][md]amix=inputs=2:duration=first:normalize=0,atrim=0:{TOTAL}",
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", SRC, "-i", "music_travel.wav", "-filter_complex",
+    f"[0:a]apad=whole_dur={TOTAL},asplit[v][vs];[1:a]atrim=0:{TOTAL},loudnorm=I=-19:TP=-2,afade=t=out:st={TOTAL-2}:d=2[m];[m][vs]sidechaincompress=threshold=0.02:ratio=10:attack=15:release=450[md];[v][md]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.9,atrim=0:{TOTAL}",
     "-ar", "48000", "mix.wav"], check=True)
 dec = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-i", SRC, "-vf", f"tpad=stop_mode=clone:stop_duration={HOLD}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
 enc = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", "mix.wav",
