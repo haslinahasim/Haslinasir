@@ -98,8 +98,10 @@ for i, (im, name, lab, why, when) in enumerate(PROD):
 frame(TOTAL, DECOR[2]() + f'''
 <div class="lined" style="left:110px;top:230px;width:840px;height:860px;transform:rotate(2deg);{torn(99)}"></div>
 <div class="hand" style="position:absolute;left:90px;top:120px;font-size:48px;transform:rotate(-3deg);background:#EFE6D2;padding:10px 26px;{torn(98,14,4)}">Remember this:</div>
-<div class="cut" style="position:absolute;left:150px;top:290px;width:820px;font-size:128px">{cutword('Puasa pun', 0, 91)}<br>{cutword('boleh', 0, 92)}<br>{cutword('K*RUS', 0, 93)}</div>
+<div class="cut" style="position:absolute;left:150px;top:280px;width:820px;font-size:120px">{cutword('Puasa pun', 0, 91)}<br>{cutword('boleh', 0, 92)}<br>{cutword('K*RUS', 0, 93)}</div>
 <div class="note" style="left:160px;top:900px;width:760px;transform:rotate(-1.5deg);text-align:center;font-size:30px">Nak set ni ikut bajet anda?<br><span class="hand" style="font-size:54px;color:#8B4A1E">DM "CANTIK"</span><br>Coach bantu susun ikut keperluan anda.</div>
+<div style="position:absolute;left:600px;top:450px;width:350px;height:430px;background:#fff;padding:14px 14px 50px;transform:rotate(5deg);box-shadow:0 14px 26px rgba(40,20,5,.35)"><img src="img/coach.jpg" style="width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block"><div class="hand" style="position:absolute;left:0;right:0;bottom:8px;text-align:center;font-size:28px;color:#3A2418">Coach Haslina</div></div>
+{tape(700, 430, -8, 170)}
 {tape(450, 880, -3, 180)}
 <div class="pg">{TOTAL}/{TOTAL}</div>''')
 print(TOTAL, 'slides')
