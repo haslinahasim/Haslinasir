@@ -7,7 +7,7 @@ TIERS = [('🥉', 'TAHAP 1', 50, 'Kotak Tablet', 'Pill box Herbalife — mudah b
 cards = ''
 for medal, lvl, vp, name, desc, im, best in TIERS:
     cards += f'''<div class="card{' best' if best else ''}">
- <div class="pic"><img src="img/{im}-1.png"></div>
+ <div class="pic"><img class="i-{im}" src="img/{im}-1.png"></div>
  <div class="info"><div class="lvl">{medal} {lvl}</div>
   <div class="vp">{vp}<small>VP{'++' if best else ''}</small></div>
   <div class="nm">{name}</div><div class="ds">{desc}</div></div>
@@ -38,11 +38,15 @@ CSS = '''
 .ds{font-size:22px;color:#6B4A4E;line-height:1.35;margin-top:4px}
 .best{background:linear-gradient(120deg,#FFF3C8,#FFD15C 70%,#F2B21B);border:4px solid #fff}
 .best .pic{background:rgba(255,255,255,.7)}
+.pic:has(.i-pillbox){height:220px}
+.pic:has(.i-botol),.pic:has(.i-blender){height:330px}
+.pic img.i-pillbox{max-width:230px;max-height:190px}
+.pic img.i-botol,.pic img.i-blender{max-width:none;max-height:none;height:315px}
 .best .vp small,.best .lvl{color:#8A0A1C}
 .rib{position:absolute;top:-16px;right:26px;background:#1C0407;color:#FFD15C;font-weight:900;font-size:20px;letter-spacing:2px;padding:6px 18px;border-radius:14px}
-.close{margin:30px 60px 0;text-align:center;color:#fff;font-size:30px;line-height:1.45;font-weight:600}
+.close{margin:26px 60px 0;text-align:center;color:#fff;font-size:30px;line-height:1.45;font-weight:600}
 .close .r{color:#FFD15C;font-weight:900;font-size:34px;margin-bottom:6px}
-.foot{position:absolute;bottom:30px;left:0;right:0;text-align:center;color:#F5D9DC;font-size:22px;letter-spacing:2px}
+.foot{position:absolute;bottom:26px;left:0;right:0;text-align:center;color:#F5D9DC;font-size:22px;letter-spacing:2px}
 '''
 html = f'''<!DOCTYPE html><html><head><meta charset="utf-8">{FONTS}<style>{CSS}</style></head><body><div class="poster">
 <img class="logo" src="img/logo.png">
