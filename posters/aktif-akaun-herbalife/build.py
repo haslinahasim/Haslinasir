@@ -27,14 +27,30 @@ def head(t, kick='AKAUN HERBALIFE MALAYSIA'):
             f'<div class="t" style="font-size:80px;margin-top:8px">{t}</div></div>')
 
 # 1 Siapa suka diskaun
-page(1, '''
-<div style="position:absolute;left:120px;top:150px;width:780px;height:780px;border-radius:50%;background:radial-gradient(circle,rgba(245,194,66,.35) 0%,rgba(245,194,66,0) 65%)"></div>
-<img src="img/envelope.png" style="position:absolute;left:170px;top:190px;width:700px;filter:drop-shadow(0 30px 40px rgba(0,0,0,.55));transform:rotate(-4deg)">
-<div style="position:absolute;left:1000px;top:230px;width:860px">
+def tag(x, y, r, txt, bg, fg='#fff', fs=58):
+    return (f'<div style="position:absolute;left:{x}px;top:{y}px;transform:rotate({r}deg);background:{bg};color:{fg};font-family:Anton;font-size:{fs}px;'
+            f'padding:10px 26px 10px 44px;border-radius:14px 40px 40px 14px;box-shadow:0 14px 26px rgba(0,0,0,.45);z-index:3">'
+            f'<span style="position:absolute;left:14px;top:50%;width:16px;height:16px;margin-top:-8px;border-radius:50%;background:rgba(0,0,0,.35)"></span>{txt}</div>')
+spark = ''.join(f'<div style="position:absolute;left:{x}px;top:{y}px;color:#F5C242;font-size:{z}px;opacity:.9">✦</div>'
+                for x, y, z in [(110, 160, 40), (860, 140, 30), (930, 520, 46), (90, 760, 34), (520, 90, 26), (760, 880, 30)])
+conf = ''.join(f'<div style="position:absolute;left:{x}px;top:{y}px;width:{w}px;height:{h}px;background:{c};border-radius:4px;transform:rotate({r}deg);opacity:.9"></div>'
+               for x, y, w, h, c, r in [(240, 130, 14, 34, '#2EA3F2', 25), (700, 110, 14, 30, '#E8352E', -30), (980, 330, 12, 30, '#7BC043', 40),
+                                        (60, 480, 12, 30, '#F5C242', -20), (420, 900, 14, 32, '#2EA3F2', 60), (880, 720, 12, 28, '#E8352E', 15),
+                                        (330, 60, 12, 26, '#7BC043', -50), (40, 280, 12, 28, '#E8352E', 70)])
+page(1, f'''
+<div style="position:absolute;left:100px;top:130px;width:820px;height:820px;border-radius:50%;background:radial-gradient(circle,rgba(245,194,66,.45) 0%,rgba(245,194,66,0) 65%)"></div>
+{spark}{conf}
+<img src="img/envelope.png" style="position:absolute;left:190px;top:220px;width:640px;filter:drop-shadow(0 30px 40px rgba(0,0,0,.55));transform:rotate(-4deg);z-index:2">
+{tag(90, 230, -14, '25%', '#E8352E')}{tag(690, 180, 12, '35%', '#2EA3F2')}{tag(720, 700, -8, '42%', '#7BC043')}{tag(110, 760, 10, '50%', '#F5C242', '#2a1300', 70)}
+<div style="position:absolute;left:1000px;top:150px;width:880px">
  <div style="display:inline-block;background:#F5C242;color:#2a1300;font-weight:900;font-size:28px;letter-spacing:6px;padding:10px 26px;border-radius:40px">SOALAN CEPU EMAS</div>
  <div class="t" style="font-size:150px;margin-top:22px">Siapa suka</div>
  <div class="t" style="font-size:176px;color:#F5C242;white-space:nowrap">diskaun %?</div>
- <div style="font-size:34px;font-weight:600;margin-top:18px;color:#eee">Angkat tangan kalau anda salah seorang! 🙋</div>
+ <div style="display:flex;gap:20px;margin-top:30px">
+  <div style="background:#fff;color:#C8161D;font-weight:900;font-size:40px;padding:18px 34px;border-radius:20px;box-shadow:0 10px 0 #9c1016">🙋 SAYA!</div>
+  <div style="background:#C8161D;color:#fff;font-weight:900;font-size:40px;padding:18px 34px;border-radius:20px;box-shadow:0 10px 0 #6e0a0e;border:3px solid #F5C242">🙋‍♀️ SAYA JUGA!</div>
+ </div>
+ <div style="font-size:30px;font-weight:600;margin-top:34px;color:#eee;line-height:1.4">Taip <b style="color:#F5C242">"SAYA"</b> di chat Zoom sekarang! 👇</div>
 </div>''')
 
 # 2 Detail diperlukan
