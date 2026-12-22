@@ -23,7 +23,7 @@ for medal, lvl, vp, name, desc, im, best in ns['TIERS']:
 <div class="for">✨ Khas untuk <b>Senior Terpilih</b> ✨</div>
 <div class="date">TEMPOH: <b>22 – 31 DISEMBER 2026</b></div>
 <div class="hero"><div class="glow"></div><img src="img/{im}-1.png"><div class="medal">{medal} {lvl}</div></div>
-<div class="big"><div class="t">CAPAI</div><div class="v">{vp}<small>VP</small></div><div class="n">🎁 {name}</div></div>
+<div class="big"><div class="t">CAPAI</div><div class="v">{vp}<small>VP{'++' if best else ''}</small></div><div class="n">🎁 {name}</div></div>
 <div class="close"><div class="r">Rebut sepanjang tempoh promosi sahaja!</div>❤️ Usaha anda, kami hargai!</div>
 <div class="foot">Tertakluk kepada terma &amp; syarat</div>
 </div></body></html>'''

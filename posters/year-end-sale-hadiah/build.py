@@ -9,7 +9,7 @@ for medal, lvl, vp, name, desc, im, best in TIERS:
     cards += f'''<div class="card{' best' if best else ''}">
  <div class="pic"><img src="img/{im}-1.png"></div>
  <div class="info"><div class="lvl">{medal} {lvl}</div>
-  <div class="vp">{vp}<small>VP</small></div>
+  <div class="vp">{vp}<small>VP{'++' if best else ''}</small></div>
   <div class="nm">{name}</div><div class="ds">{desc}</div></div>
  {'<div class="rib">HADIAH UTAMA</div>' if best else ''}</div>'''
 CSS = '''
