@@ -7,7 +7,7 @@ TIERS = [('🥉', 'TAHAP 1', 50, 'Kotak Tablet', 'Pill box Herbalife — mudah b
 cards = ''
 for medal, lvl, vp, name, desc, im, best in TIERS:
     cards += f'''<div class="card{' best' if best else ''}">
- <div class="pic"><img src="img/{im}.png"></div>
+ <div class="pic"><img src="img/{im}-1.png"></div>
  <div class="info"><div class="lvl">{medal} {lvl}</div>
   <div class="vp">{vp}<small>VP</small></div>
   <div class="nm">{name}</div><div class="ds">{desc}</div></div>
@@ -28,8 +28,8 @@ CSS = '''
 .date b{color:#FFD15C;font-weight:900}
 .cards{margin:30px 60px 0;display:flex;flex-direction:column;gap:22px}
 .card{position:relative;display:flex;align-items:center;gap:24px;background:#fff;border-radius:28px;padding:20px 26px;box-shadow:0 14px 34px rgba(0,0,0,.35)}
-.pic{flex:0 0 330px;height:270px;display:flex;align-items:center;justify-content:center;background:#FBEFF0;border-radius:20px}
-.pic img{max-width:300px;max-height:250px;object-fit:contain;filter:drop-shadow(0 10px 12px rgba(0,0,0,.2))}
+.pic{flex:0 0 330px;height:280px;display:flex;align-items:center;justify-content:center;background:#FBEFF0;border-radius:20px}
+.pic img{max-width:310px;max-height:265px;object-fit:contain;filter:drop-shadow(0 10px 12px rgba(0,0,0,.2))}
 .info{flex:1}
 .lvl{font-weight:800;font-size:24px;letter-spacing:2px;color:#C8102E}
 .vp{font-family:'Archivo Black';font-size:92px;line-height:1;color:#1C0407}
@@ -40,7 +40,7 @@ CSS = '''
 .best .pic{background:rgba(255,255,255,.7)}
 .best .vp small,.best .lvl{color:#8A0A1C}
 .rib{position:absolute;top:-16px;right:26px;background:#1C0407;color:#FFD15C;font-weight:900;font-size:20px;letter-spacing:2px;padding:6px 18px;border-radius:14px}
-.close{margin:40px 60px 0;text-align:center;color:#fff;font-size:30px;line-height:1.45;font-weight:600}
+.close{margin:30px 60px 0;text-align:center;color:#fff;font-size:30px;line-height:1.45;font-weight:600}
 .close .r{color:#FFD15C;font-weight:900;font-size:34px;margin-bottom:6px}
 .foot{position:absolute;bottom:30px;left:0;right:0;text-align:center;color:#F5D9DC;font-size:22px;letter-spacing:2px}
 '''
@@ -52,7 +52,7 @@ html = f'''<!DOCTYPE html><html><head><meta charset="utf-8">{FONTS}<style>{CSS}<
 <div class="date">TEMPOH: <b>22 – 31 DISEMBER 2026</b></div>
 <div class="cards">{cards}</div>
 <div class="close"><div class="r">🎁 Rebut sepanjang tempoh promosi sahaja!</div>
-Tutup tahun 2026 dengan pencapaian yang membanggakan.<br>❤️ Usaha anda, kami hargai!</div>
+❤️ Usaha anda, kami hargai!</div>
 <div class="foot">Tertakluk kepada terma &amp; syarat</div>
 </div></body></html>'''
 open(os.path.join(OUT, 'p-01.html'), 'w').write(html)
