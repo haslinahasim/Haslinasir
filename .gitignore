@@ -1,0 +1,4 @@
+# Data peribadi klien: jangan commit
+data-klien/
+data-klien*.xlsx
+__pycache__/
