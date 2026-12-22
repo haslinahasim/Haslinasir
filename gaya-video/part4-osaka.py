@@ -9,7 +9,7 @@ F = lambda p, s: ImageFont.truetype(p, s)
 WHITE, GOLD, PINK = (255, 255, 255), (255, 214, 120), (255, 170, 200)
 ease = lambda v: 1 - (1 - min(max(v, 0), 1)) ** 3
 CX = (W - 60) / 2
-DUR = 35.967; HOLD = 3.1; TOTAL = DUR + HOLD
+DUR = 48.367; HOLD = 3.1; TOTAL = DUR + HOLD
 
 def emoji(ch, size):
     im = Image.new("RGBA", (160, 160), (0, 0, 0, 0)); ImageDraw.Draw(im).text((0, 0), ch, font=F(EMO, 109), embedded_color=True)
@@ -47,11 +47,12 @@ def tag():
 
 TITLE = [(txt("Part 4", F(GV, 200), GOLD, True), 600), (txt("OSAKA", F(PF, 170), WHITE), 790), (txt("J A P A N", F(XB, 50), GOLD), 915),
          (txt("Herbalife Paid Vacation", F(PFI, 58), (255, 240, 230)), 1015)]
-CUTS = [3.1, 4.967, 8.067, 12.2, 15.3, 18.4, 20.467, 22.533, 25.633, 28.733, 32.867]
+CUTS = [3.1, 4.967, 8.067, 12.2, 14.267, 17.367, 20.467, 22.533, 24.6, 26.667, 29.767, 32.867, 35.967, 40.1, 42.167, 45.267]
 LABELS = [(3.1, 8.067, label("Jom masuk aquarium!", "🐠"), 470), (8.067, 12.2, label("Seronoknya!", "🤩"), 470),
-          (12.2, 18.4, label("Macam-macam ikan", "🐟"), 470), (18.4, 22.533, label("Bergambar dulu", "📸"), 470),
-          (22.533, 28.733, label("Osaka Castle", "🏯"), 1450), (28.733, 32.867, label("Jom gerak!", "🚐"), 470),
-          (32.867, 35.967, label("Shopping dulu", "💄"), 470)]
+          (12.2, 14.267, label("Jerung paus!", "🦈"), 1450), (14.267, 20.467, label("Macam-macam ikan", "🐟"), 470),
+          (20.467, 22.533, label("Comelnya penguin!", "🐧"), 470), (22.533, 26.667, label("Bergambar dulu", "📸"), 470),
+          (26.667, 35.967, label("Osaka Castle", "🏯"), 1450), (35.967, 40.1, label("Jom gerak!", "🚐"), 470),
+          (40.1, 45.267, label("Shopping dulu", "🛍️"), 470), (45.267, 48.367, label("Jalan-jalan Osaka", "🏮"), 1450)]
 CAPS = []
 END = [(txt("Kenangan indah", F(PFI, 64), WHITE), 600, 0.0), (txt("Osaka", F(GV, 180), PINK, True), 745, 0.35),
        (txt("#haslinasirtakesosaka2026", F(XB, 44), GOLD), 900, 0.8)]

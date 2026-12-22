@@ -7,11 +7,16 @@ v c7588.mov 0.3 1.5 s01.mp4
 v c7618.mov 0.0 0.9 s02.mp4
 v c7631.mov 3.0 1.5 s03.mp4
 v c7638.mp4 0.0 2 s04.mp4
-v c7667.mov 0.5 1.5 s05.mp4
-v c7669.mov 0.0 1.5 s06.mp4
-p p7709.jpg 1 s07.mp4
-p p7710.jpg 1 s08.mp4
-p p7726.jpg 1.5 s09.mp4
-p p7731.jpg 1.5 s10.mp4
-v c7765.mov 0.0 2 s11.mp4
-p p7769.jpg 1.5 s12.mp4
+p p7662.jpg 1 s05.mp4
+v c7667.mov 0.5 1.5 s06.mp4
+v c7669.mov 0.0 1.5 s07.mp4
+p p7693.jpg 1 s08.mp4
+p p7709.jpg 1 s09.mp4
+p p7710.jpg 1 s10.mp4
+p p7726.jpg 1.5 s11.mp4
+p p7731.jpg 1.5 s12.mp4
+p p7749.jpg 1.5 s13.mp4
+v c7765.mov 0.0 2 s14.mp4
+p p7767.jpg 1 s15.mp4
+p p7769.jpg 1.5 s16.mp4
+p p8753.jpg 1.5 s17.mp4
