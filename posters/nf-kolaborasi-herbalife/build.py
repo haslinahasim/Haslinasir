@@ -34,7 +34,12 @@ page(1, '''
  <div class="t" style="font-size:80px">Kenapa WDT<br>berkolaborasi dengan<br><em>Herbalife?</em></div>
 </div>
 <div class="card" style="position:absolute;right:120px;top:170px;width:700px;height:700px;border-radius:50%;display:flex;align-items:center;justify-content:center;border:10px solid #F5C242">
- <img src="img/wmp.jpg" style="width:1180px;max-width:none;clip-path:circle(330px at 50% 52%);margin-top:0">
+ <div style="text-align:center;color:#1F6B34;font-weight:900;line-height:.95">
+  <div style="font-size:30px;letter-spacing:10px;color:#4E9A3A;font-weight:800">HERBALIFE</div>
+  <div style="font-size:112px;letter-spacing:-2px;margin-top:22px">WEIGHT</div>
+  <div style="font-size:74px;letter-spacing:-1px;margin-top:6px">MANAGEMENT</div>
+  <div style="display:inline-block;background:#1F6B34;color:#fff;font-size:42px;font-weight:700;letter-spacing:6px;padding:12px 40px;border-radius:14px;margin-top:22px">PROGRAM</div>
+ </div>
 </div>''')
 
 # 2 Herbalife #1
@@ -101,12 +106,12 @@ page(5, head('Atlet di <em>Olimpik Paris 2024</em>', 'MEMBANTU ATLET MENANG DI S
 
 # 6 Anugerah
 page(6, '''
-<div style="position:absolute;inset:0;background:url(img/anugerah.jpg) center/cover;filter:saturate(.8)"></div>
-<div style="position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(20,4,6,.72) 0%,rgba(8,2,3,.9) 70%)"></div>
-<div class="dark" style="position:absolute;left:460px;top:150px;width:1000px;height:720px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center">
+<div style="position:absolute;inset:0;background:url(img/anugerah.jpg) center/cover"></div>
+<div style="position:absolute;left:0;right:0;bottom:0;height:170px;background:linear-gradient(rgba(0,0,0,0),rgba(0,0,0,.85))"></div>
+<div class="dark" style="background:rgba(70,10,12,.86);backdrop-filter:blur(2px);position:absolute;left:510px;top:170px;width:900px;height:680px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center">
  <div class="kick">PENGIKTIRAFAN</div>
- <div class="t" style="font-size:300px;color:#F5C242;line-height:1">174</div>
- <div class="t" style="font-size:84px">Anugerah kecemerlangan</div>
+ <div class="t" style="font-size:280px;color:#F5C242;line-height:1">174</div>
+ <div class="t" style="font-size:78px">Anugerah kecemerlangan</div>
  <div style="font-size:40px;font-weight:700;margin-top:14px">di Asia Pasifik (2015 – 2024)*</div>
  <div style="font-size:20px;color:#d8c8c8;margin-top:22px">*Setakat April 2024</div>
 </div>''')
