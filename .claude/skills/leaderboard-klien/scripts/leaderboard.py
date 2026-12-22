@@ -219,13 +219,11 @@ class Poster:
         z = min(38, int(tinggi * .36))
         self.teks(130, m, str(d["no"]), "Poppins-SemiBold", min(z, 34), GELAP, "mm")
         putih = d["no"] == 1
-        self.teks(190, m, nama, "Poppins-SemiBold", z, "#FFFFFF" if putih else GELAP, "lm", 490)
+        self.teks(190, m, nama, "Poppins-SemiBold", z, "#FFFFFF" if putih else GELAP, "lm", 570)
+        # Satu ukuran sahaja: % bersama kg membolehkan berat sebenar dikira balik.
         kg = f"{d['kg']:.2f}"
-        a, b = f"{d['pct']:.2f}%", (kg[:-1] if kg.endswith("0") else kg) + " kg"
-        if ikut == "kg":
-            a, b = b, a
-        self.teks(845, m, a, "Poppins-SemiBold", z + 2, "#FFFFFF" if putih else COKLAT, "rm")
-        self.teks(980, m, b, "Poppins-Regular", int(z * .78), LEMBUT if putih else COKLAT, "rm")
+        nilai = f"{d['pct']:.2f}%" if ikut == "pct" else (kg[:-1] if kg.endswith("0") else kg) + " kg"
+        self.teks(970, m, nilai, "Poppins-SemiBold", z + 2, "#FFFFFF" if putih else COKLAT, "rm")
 
     def simpan(self, fail):
         self.img.save(fail)

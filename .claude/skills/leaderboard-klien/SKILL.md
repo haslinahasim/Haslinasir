@@ -49,7 +49,7 @@ Selepas Hari 30, mulakan kitaran baru: berat Hari 30 menjadi Hari 1 baru.
 
 Berat badan ialah data peribadi, dan repo ini public.
 
-- Poster hanya papar % dan kg turun, bukan berat sebenar. Excel untuk coach sahaja.
+- Poster papar % turun sahaja (atau kg sahaja dengan `--ikut kg`). Jangan papar kedua-duanya kerana berat sebenar boleh dikira balik. Excel untuk coach sahaja.
 - Simpan semua data dan poster dalam `data-klien/` (sudah di-gitignore). Jangan commit atau terbitkan ke link awam.
 - Untuk posting di media sosial, guna `--nama-pendek` (contoh "Siti A.") dan ingatkan coach dapatkan izin klien.
 
