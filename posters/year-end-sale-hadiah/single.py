@@ -6,8 +6,8 @@ exec(compile(src.replace("open(os.path.join(OUT, 'p-01.html'), 'w').write(html)"
 CSS, FONTS = ns['CSS'], ns['FONTS']
 CSS += '''
 .hero{position:relative;margin:24px auto 0;width:960px;height:740px;display:flex;align-items:center;justify-content:center}
-.glow{position:absolute;width:720px;height:720px;border-radius:50%;background:radial-gradient(circle,#FFF6D8 0%,#FFD15C 45%,rgba(255,209,92,0) 72%)}
-.hero img{position:relative;max-width:880px;max-height:640px;object-fit:contain;filter:drop-shadow(0 24px 28px rgba(0,0,0,.4))}
+.glow{position:absolute;width:800px;height:800px;border-radius:50%;background:radial-gradient(circle,#FFF6D8 0%,#FFD15C 45%,rgba(255,209,92,0) 72%)}
+.hero img{position:relative;width:auto;height:auto;max-width:780px;max-height:720px;min-height:560px;object-fit:contain;filter:drop-shadow(0 24px 28px rgba(0,0,0,.4))}
 .medal{position:absolute;top:10px;left:40px;background:#1C0407;color:#FFD15C;font-weight:900;font-size:30px;letter-spacing:3px;padding:12px 26px;border-radius:18px;border:3px solid #FFD15C}
 .big{margin:0 60px;background:#fff;border-radius:30px;padding:24px 30px;text-align:center;box-shadow:0 14px 34px rgba(0,0,0,.35)}
 .big .t{font-weight:800;font-size:28px;letter-spacing:3px;color:#C8102E}
@@ -22,7 +22,7 @@ for medal, lvl, vp, name, desc, im, best in ns['TIERS']:
 <div class="pill">LIMITED EDITION REWARDS</div>
 <div class="for">✨ Khas untuk <b>Senior Terpilih</b> ✨</div>
 <div class="date">TEMPOH: <b>22 – 31 DISEMBER 2026</b></div>
-<div class="hero"><div class="glow"></div><img src="img/{im}.png"><div class="medal">{medal} {lvl}</div></div>
+<div class="hero"><div class="glow"></div><img src="img/{im}-1.png"><div class="medal">{medal} {lvl}</div></div>
 <div class="big"><div class="t">CAPAI</div><div class="v">{vp}<small>VP</small></div><div class="n">🎁 {name}</div></div>
 <div class="close"><div class="r">Rebut sepanjang tempoh promosi sahaja!</div>❤️ Usaha anda, kami hargai!</div>
 <div class="foot">Tertakluk kepada terma &amp; syarat</div>
