@@ -23,7 +23,7 @@ def emoji(ch, size):
 def stext(t, font, col):
     d = ImageDraw.Draw(Image.new("RGBA", (1, 1))); l, tp, r, b = d.textbbox((0, 0), t, font=font); pad = 34
     im = Image.new("RGBA", (r - l + pad * 2, b - tp + pad * 2), (0, 0, 0, 0)); sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
-    ImageDraw.Draw(sh).text((pad - l, pad - tp + 5), t, font=font, fill=(0, 0, 0, 210), stroke_width=5); im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(10)))
+    ImageDraw.Draw(sh).text((pad - l, pad - tp + 5), t, font=font, fill=(0, 0, 0, 235), stroke_width=7); im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(11)))
     ImageDraw.Draw(im).text((pad - l, pad - tp), t, font=font, fill=col); return im
 def card(n, pre, key, post, emo):
     f1, f2 = F(XB, 46), F(BLK, 50); d = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
@@ -36,11 +36,33 @@ def card(n, pre, key, post, emo):
     for t, f, c in parts:
         if t: dr.text((x, 70), t, font=f, fill=c, anchor="lm"); x += d.textlength(t, font=f)
     e = emoji(emo, 56); im.alpha_composite(e, (int(x + 18), 68 - e.height // 2)); return im
-T1 = stext("Makin berusia,", F(PFI, 84), (255, 255, 255)); T2 = stext("kena ada 3 HOBI", F(BLK, 104), GOLD)
-CARDS = [(2.4, card(1, "Untuk ", "SIHATKAN", " kita", "💪"), 1250),
-         (5.6, card(2, "Untuk ", "TENANGKAN", " jiwa", "🌿"), 1365),
-         (8.8, card(3, "Untuk ", "PERSIAPAN", " persaraan", "💰"), 1480)]
-END = stext("Anda dah ada ketiga-tiga?", F(PFI, 52), (255, 255, 255))
+GV = "/root/.fonts/Great_Vibes_.woff2"; PFR = "/root/.fonts/Playfair_Display_wght_800_.woff2"
+WHITE = (255, 255, 255); SOFT = (236, 228, 218)
+def spaced(t, font, col, sp):
+    d = ImageDraw.Draw(Image.new("RGBA", (1, 1))); w = sum(d.textlength(c, font=font) for c in t) + sp * (len(t) - 1)
+    l, tp, r, bb = d.textbbox((0, 0), "HG", font=font); pad = 30
+    im = Image.new("RGBA", (int(w) + pad * 2, bb - tp + pad * 2), (0, 0, 0, 0)); sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    for L, fill, off in ((sh, (0, 0, 0, 190), 4), (im, None, 0)):
+        x = pad; dd = ImageDraw.Draw(L)
+        for c in t:
+            dd.text((x, pad - tp + off), c, font=font, fill=fill or col); x += d.textlength(c, font=font) + sp
+        if L is sh: im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(8)))
+    return im
+T1 = stext("Makin berusia,", F(GV, 132), WHITE)
+T2 = spaced("KENA ADA", F(PF, 40), SOFT, 14)
+T3 = stext("3 Hobi", F(PFI, 120), WHITE)
+def line(w): 
+    im = Image.new("RGBA", (w + 20, 12), (0, 0, 0, 0)); ImageDraw.Draw(im).line([10, 6, w + 10, 6], fill=(255, 255, 255, 230), width=2); return im
+LN = line(90)
+def item(n, pre, key):
+    num = stext(n, F(GV, 110), WHITE); a = spaced(pre, F(PF, 28), SOFT, 9); k = stext(key, F(PFI, 66), WHITE)
+    w = num.width - 40 + max(a.width, k.width); h = max(num.height, a.height + k.height - 40)
+    im = Image.new("RGBA", (w + 10, h), (0, 0, 0, 0)); im.alpha_composite(num, (0, (h - num.height) // 2 + 4))
+    x = num.width - 40; im.alpha_composite(a, (x + 6, h // 2 - a.height + 22)); im.alpha_composite(k, (x, min(h // 2 - 26, h - k.height))); return im
+CARDS = [(2.4, item("1", "UNTUK", "sihatkan kita"), 1195),
+         (5.6, item("2", "UNTUK", "tenangkan jiwa"), 1318),
+         (8.8, item("3", "UNTUK", "persediaan persaraan"), 1441)]
+END = stext("anda dah ada ketiga-tiga?", F(GV, 62), WHITE)
 END_T = 11.8
 yy = np.arange(H, dtype=np.float32)
 al = np.clip(1 - np.abs(yy - 430) / 260, 0, 1) * 0.42 + np.clip((yy - 1150) / 200, 0, 1) * np.clip((1800 - yy) / 120, 0, 1) * 0.35
@@ -60,9 +82,9 @@ for fi in range(NT):
     if len(b) == W * H * 3: last = b
     img = Image.frombytes("RGB", (W, H), last).convert("RGBA"); img.alpha_composite(SCRIM)
     pul = 1 + 0.015 * np.sin(t * 3)
-    paste(img, T1, CX, 320); paste(img, T2, CX, 425, 1, pul)
+    paste(img, T1, CX, 330); paste(img, T2, CX, 440); paste(img, LN, CX - 190, 442); paste(img, LN, CX + 190, 442); paste(img, T3, CX, 525, 1, pul)
     for t0, im, y in CARDS:
-        if t >= t0: q = (t - t0) / 0.45; paste(img, im, CX + 60 * (1 - ease(q)), y, ease(q), back(q))
-    if t >= END_T: q = (t - END_T) / 0.5; paste(img, END, CX, 1590, ease(q))
+        if t >= t0: q = (t - t0) / 0.45; paste(img, im, CX, y + 30 * (1 - ease(q)), ease(q))
+    if t >= END_T: q = (t - END_T) / 0.5; paste(img, END, CX, 1548, ease(q))
     enc.stdin.write(img.convert("RGB").tobytes())
 enc.stdin.close(); enc.wait(); dec.kill(); print("done", TOTAL)
