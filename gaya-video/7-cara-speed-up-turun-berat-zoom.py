@@ -60,9 +60,9 @@ POINTS = [("KURANGKAN", "karbo ringkas", "sebanyak mungkin"),
           ("SKIP", "air manis", "order air kosong je"),
           ("BRISK WALK", "30 minit", "setiap hari, jangan miss!"),
           ("MEAL", "replacement", "defisit kalori tanpa berlapar"),
-          ("MINUM", "teh hijau", "bertenaga, tak craving · kafein rendah · antioksidan"),
+          ("MINUM", "Tea Mix Herbalife", "bertenaga, tak craving · kafein tak tinggi · antioksidan"),
           ("DIET", "yang mudah", "senang buat hari-hari, diet susah memang tak boleh"),
-          ("MINUM AIR", "3 liter", "setiap hari")]
+          ("MAKAN", "sayur hijau", "berbatang hijau & tinggi serat · makan sebanyak mana nak!")]
 PT = []
 for i, (a, b, c) in enumerate(POINTS):
     PT.append([(stext(f"CARA {i + 1}", F(XB, 40), GOLD), 1110), (fit(a, BLK, 104, WHITE), 1195),
