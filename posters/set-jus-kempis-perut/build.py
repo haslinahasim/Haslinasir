@@ -5,7 +5,7 @@ P=[('1X', 'Herbal Aloe', 'Sokong penghadaman yang selesa', '', '', 'pc-0006.png'
 ('1X', 'Collagen Plus', 'Sokong kulit sihat &amp; cantik', '', '', 'pc-0056.png'),
 ('1X', 'ImmuLift', 'Sokong sistem imun badan', '', '', 'pc-145K.png'),
 ('1X', 'Niteworks', 'Sokong badan sihat &amp; antioksidan', '', '', 'pc-3150.png')]
-SZ={'pc-0006.png':'height:96%','pc-0106.png':'height:70%','pc-2864.png':'height:52%','pc-0056.png':'height:54%','pc-145K.png':'height:92%','pc-3150.png':'height:62%'}
+SZ={'pc-0006.png':'height:96%','pc-0106.png':'height:60%','pc-2864.png':'height:74%','pc-0056.png':'height:78%','pc-145K.png':'height:92%','pc-3150.png':'height:62%'}
 cards="\n".join(f'<div class="card"><div class="ph"><img src="../vip-35/img/{i}" alt="{n}" style="{SZ.get(i,'height:80%')}"></div><div class="q">{q}</div><div class="vpc1">{VP[i]} VP</div><div class="b"><h3>{n}</h3><div class="s">{s}</div><hr><div class="u">{u}</div><div class="t">{t}</div></div></div>' for q,n,s,u,t,i in P)
 pk='''<div class="pk"><h4>SET JUS KEMPIS PERUT · 6 PRODUK</h4><div class="tg">Jus harian, perut rasa selesa</div><ul>
 <li>Aloe &amp; Fibre sokong penghadaman yang selesa</li><li>Teamix bantu tenaga &amp; rasa segar</li><li>Collagen untuk kulit cantik</li><li>ImmuLift &amp; Niteworks sokong badan sihat</li></ul></div>'''
