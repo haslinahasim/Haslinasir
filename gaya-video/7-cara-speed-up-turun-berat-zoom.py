@@ -23,14 +23,21 @@ cx, top, bot = g1d(cx, 8), g1d(top, 8), g1d(bot, 8)
 Z = g1d(np.clip(1250 / np.maximum(bot - top, 1), 1.18, 1.7), 10)
 HEAD_Y = 650
 # ---------- masa
-PTS = [1.98, 5.0, 7.72, 11.18, 14.88, 19.49, 22.88]; CTA_T = 26.2
-TOT = 29.0; NT = int(TOT * FPS); TT = PTS[0]
+PTS = [1.98, 5.0, 7.72, 11.18, 14.88, 20.83, 24.22]; CTA_T = 27.54
+TOT = 30.4; NT = int(TOT * FPS); TT = PTS[0]
 RATE = 1.5  # 0.75x laju sebenar (slow.mp4 = 0.5x)
 P1 = (N - 1) / FPS / RATE  # pusingan 1: seluruh klip
-P2S = (N - 1) / FPS - (TOT - P1) * RATE  # pusingan 2 mula di sini, tamat pada lambai
-def vframe(t): return min(int((t * RATE if t < P1 else P2S + (t - P1) * RATE) * FPS), N - 1)
+SK0, SKL = 19.9, 2.4  # langkau muka masam (masa slow.mp4)
+P2S = (N - 1) / FPS - (TOT - P1) * RATE - SKL  # pusingan 2 mula di sini, tamat pada lambai
+T_SKIP = P1 + (SK0 - P2S) / RATE
+def vframe(t):
+    if t < P1: s = t * RATE
+    else:
+        s = P2S + (t - P1) * RATE
+        if s >= SK0: s += SKL
+    return min(int(s * FPS), N - 1)
 def pulse(t):  # zoom in laju setiap ayat keluar, kemudian zoom out perlahan
-    ev = [0.0] + PTS + [CTA_T]; p = 0
+    ev = [0.0] + PTS + [CTA_T, T_SKIP]; p = 0
     for e in ev:
         u = t - e
         if 0 <= u < 3.0: p = max(p, (1 - np.exp(-u * 9)) * np.exp(-u * 0.9))
@@ -64,7 +71,7 @@ POINTS = [("KURANGKAN", "karbo ringkas", "sebanyak mungkin"),
           ("SKIP", "air manis", "order air kosong je"),
           ("BRISK WALK", "30 minit", "setiap hari, jangan miss!"),
           ("MEAL", "replacement", "defisit kalori tanpa berlapar"),
-          ("MINUM", "Tea Mix Herbalife", "bertenaga, tak craving · kafein tak tinggi · antioksidan"),
+          ("MINUM", "Tea Mix Herbalife", "sedikit kafein dari teh · 6 kalori je, jimat kalori!"),
           ("DIET", "yang mudah", "senang buat hari-hari, diet susah memang tak boleh"),
           ("MAKAN", "sayur hijau", "berbatang hijau & tinggi serat · makan sebanyak mana nak!")]
 PT = []
@@ -75,7 +82,7 @@ DISC = [stext(t, F(MED, 25), (235, 235, 235), 3, 5) for t in ("Produk ini tidak 
 CTA = [(stext("Nak saya bantu", F(PFI, 64), WHITE), 1030), (stext("kurus, cantik & sihat?", F(PFI, 64), WHITE), 1115),
        (pill("DM  \"CANTIK\"", F(BLK, 72), (40, 24, 10), (240, 200, 125, 255), WHITE), 1250)]
 yy = np.arange(H, dtype=np.float32)
-al = np.maximum(np.clip((yy - 860) / 160, 0, 1) * np.clip((1550 - yy) / 160, 0, 1) * 0.5, np.clip(1 - np.abs(yy - 450) / 260, 0, 1) * 0.5)
+al = np.maximum(np.clip((yy - 860) / 160, 0, 1) * np.clip((1550 - yy) / 160, 0, 1) * 0.28, np.clip(1 - np.abs(yy - 450) / 260, 0, 1) * 0.3)
 SCRIM = Image.fromarray(np.dstack([np.zeros((H, W, 3), np.uint8), np.repeat((al * 255).astype(np.uint8)[:, None], W, 1)]), "RGBA")
 def group(img, items, t0, t, out_t=None):
     for j, (im, y) in enumerate(items):
@@ -84,10 +91,10 @@ def group(img, items, t0, t, out_t=None):
         a = ease(q)
         if out_t is not None and t > out_t - 0.25: a *= max(0, (out_t - t) / 0.25)
         paste(img, im, CX, y + 40 * (1 - ease(q)), a, back(q) if j in (1, 2) else 1)
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", "narasi.mp3", "-af", f"highpass=f=110,lowpass=f=11000,afftdn=nr=14:nf=-32:tn=1,deesser=i=0.4,acompressor=threshold=-20dB:ratio=3,loudnorm=I=-15:TP=-1.5,apad=whole_dur={TOT}", "-ar", "48000", "-ac", "2", "mix.wav"], check=True)
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", "narasi2.wav", "-af", f"highpass=f=110,lowpass=f=11000,afftdn=nr=14:nf=-32:tn=1,deesser=i=0.4,acompressor=threshold=-20dB:ratio=3,loudnorm=I=-15:TP=-1.5,apad=whole_dur={TOT}", "-ar", "48000", "-ac", "2", "mix.wav"], check=True)
 dec = subprocess.Popen(["ffmpeg", "-v", "error", "-i", SRC, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
 enc = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", "mix.wav",
-    "-map", "0:v", "-map", "1:a", "-shortest", "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "reel-7-cara-speed-up-turun-berat.mp4"], stdin=subprocess.PIPE)
+    "-map", "0:v", "-map", "1:a", "-shortest", "-vf", "eq=saturation=1.38:contrast=1.08:brightness=0.03:gamma=1.04,colorbalance=rs=0.04:gs=0.01:bs=-0.03:rm=0.03:bm=-0.02,unsharp=5:5:0.4", "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "reel-7-cara-speed-up-turun-berat.mp4"], stdin=subprocess.PIPE)
 cur, buf = -1, None
 for fi in range(NT):
     t = fi / FPS; vi = vframe(t)
