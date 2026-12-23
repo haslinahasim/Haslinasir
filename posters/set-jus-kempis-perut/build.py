@@ -1,10 +1,10 @@
 VP={'f1-group.png': '23.95', 'pc-0242.png': '17.95', 'pc-0106.png': '34.95', 'pc-0006.png': '24.95', 'pc-2864.png': '22.95', 'pc-0056.png': '43.55', 'pc-145K.png': '9.50', 'pc-218K.png': '22.30', 'pc-3115.png': '19.95', 'pc-0104.png': '20.50', 'pc-0065.png': '25.75', 'pc-3150.png': '48.75'}
-P=[('1X', 'Herbal Aloe', 'Sokong penghadaman yang selesa', '', '', 'pc-0006.png'),
-('1X', 'Teamix 100g', 'Bantu tenaga &amp; segar sepanjang hari', '', '', 'pc-0106.png'),
-('1X', 'Mixed Fibre', 'Tambah serat, sokong usus sihat', '', '', 'pc-2864.png'),
-('1X', 'Collagen Plus', 'Sokong kulit sihat &amp; cantik', '', '', 'pc-0056.png'),
-('1X', 'ImmuLift', 'Sokong sistem imun badan', '', '', 'pc-145K.png'),
-('1X', 'Niteworks', 'Sokong badan sihat &amp; antioksidan', '', '', 'pc-3150.png')]
+P=[('1X', 'Herbal Aloe', 'Sokong penghadaman yang selesa', 'Retail RM228.15', '25%: <b>RM175.98</b>', 'pc-0006.png'),
+('1X', 'Teamix 100g', 'Bantu tenaga &amp; segar sepanjang hari', 'Retail RM307.14', '25%: <b>RM236.91</b>', 'pc-0106.png'),
+('1X', 'Mixed Fibre', 'Tambah serat, sokong usus sihat', 'Retail RM203.00', '25%: <b>RM156.58</b>', 'pc-2864.png'),
+('1X', 'Collagen Plus', 'Sokong kulit sihat &amp; cantik', 'Retail RM372.04', '25%: <b>RM286.97</b>', 'pc-0056.png'),
+('1X', 'ImmuLift', 'Sokong sistem imun badan', 'Retail RM82.64', '25%: <b>RM63.74</b>', 'pc-145K.png'),
+('1X', 'Niteworks', 'Sokong badan sihat &amp; antioksidan', 'Retail RM421.62', '25%: <b>RM325.22</b>', 'pc-3150.png')]
 SZ={'pc-0006.png':'height:96%','pc-0106.png':'height:60%','pc-2864.png':'height:74%','pc-0056.png':'height:78%','pc-145K.png':'height:92%','pc-3150.png':'height:62%'}
 cards="\n".join(f'<div class="card"><div class="ph"><img src="../vip-35/img/{i}" alt="{n}" style="{SZ.get(i,'height:80%')}"></div><div class="q">{q}</div><div class="vpc1">{VP[i]} VP</div><div class="b"><h3>{n}</h3><div class="s">{s}</div><hr><div class="u">{u}</div><div class="t">{t}</div></div></div>' for q,n,s,u,t,i in P)
 pk='''<div class="pk"><h4>SET JUS KEMPIS PERUT · 6 PRODUK</h4><div class="tg">Jus harian, perut rasa selesa</div><ul>
@@ -129,8 +129,9 @@ css+='''
 .port .pk .tg,.sq .pk .tg{align-self:start}
 .port .row,.sq .row{grid-template-columns:1.1fr 1fr!important}.port .pk,.sq .pk,.port .pk ul,.sq .pk ul{display:block!important}
 .port .ph{height:168px!important}.sq .ph{height:140px!important}.sq .b .s{display:none}.sq .pk .tg{display:none}.sq .pk li{font-size:13px!important}
-.land .ph{height:auto!important;flex:1}.port .ph{height:300px!important}.sq .ph{height:240px!important}.land .vpc1,.port .vpc1,.sq .vpc1{font-size:17px!important;padding:3px 9px!important}.land .q,.port .q,.sq .q{font-size:20px!important}.sq .b .s{display:block!important}.land .ph img,.port .ph img,.sq .ph img{max-height:92%}
-.b h3{font-size:30px!important}.b .s{font-size:18px!important}'''
+.land .ph{height:auto!important;flex:1}.port .ph{height:236px!important}.sq .ph{height:214px!important}.land .vpc1,.port .vpc1,.sq .vpc1{font-size:17px!important;padding:3px 9px!important}.land .q,.port .q,.sq .q{font-size:20px!important}.sq .b .s{display:block!important}.land .ph img,.port .ph img,.sq .ph img{max-height:92%}
+.price s{text-decoration:none!important}.b h3{font-size:30px!important}
+.b hr,.b .u,.b .t{display:block!important}.b .u{color:#e6e6e8}.b .t b{font-weight:900}.land .b .u,.port .b .u{font-size:19px!important}.land .b .t,.port .b .t{font-size:30px!important}.sq .b .u{font-size:15px!important}.sq .b .t{font-size:23px!important}.sq .b .s{display:none!important}.b .s{font-size:18px!important}'''
 def page(title,extra,body):
   return f'''<!DOCTYPE html><html lang="ms"><head><meta charset="utf-8"><title>{title}</title>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
