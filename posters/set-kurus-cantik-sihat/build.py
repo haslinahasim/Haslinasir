@@ -15,7 +15,8 @@ SZ={'pc-218K.png':'height:94%','pc-0104.png':'height:94%','f1-group.png':'width:
 cards="\n".join(f'<div class="card"><div class="ph"><img src="../vip-35/img/{i}" alt="{n}" style="{SZ.get(i,'height:80%')}"></div><div class="q">{q}</div><div class="vpc1">{VP[i]} VP</div><div class="b"><h3>{n}</h3><div class="s">{s}</div><hr><div class="u">{u}</div><div class="t">{t}</div></div></div>' for q,n,s,u,t,i in P)
 pk='''<div class="pk"><h4>SET KURUS CANTIK SIHAT · 12 PRODUK</h4><div class="tg">Nutrisi lengkap dari dalam</div><ul>
 <li>Shake, F3 &amp; Fibre bantu kawal berat badan</li><li>Teamix &amp; Aloe untuk tenaga &amp; penghadaman</li><li>Collagen untuk kulit cantik</li><li>ImmuLift, Multivitamin, Celactivo, Omega 3, TurmeriX &amp; Niteworks untuk badan sihat</li></ul></div>'''
-price=''
+price='''<div class="price"><div class="r1"><span>HARGA RETAIL</span><s>RM2,718.31</s></div><div class="r2"><span>Harga 25%</span><b>RM2,098.40</b></div>
+<div class="jimat">JIMAT RM619.91</div><div class="su">+ Aktivasi akaun member <b>RM64.80</b> <span style="white-space:nowrap">*jika belum sign up</span></div></div>'''
 free=''
 fine='<div class="vpline">Jumlah VP: <b>315.05 VP</b> · 12 produk · 1 unit setiap satu</div><div class="fine tn">TOTAL NUTRITION<small>VP ikut senarai Herbalife 19 Mei 2026</small></div>'
 css='''*{box-sizing:border-box;margin:0;padding:0}
@@ -131,7 +132,9 @@ css+='''
 .port .row,.sq .row{grid-template-columns:1fr!important}
 .port .pk ul,.sq .pk ul{display:grid;grid-template-columns:1fr 1fr;column-gap:22px}
 .port .pk,.sq .pk{display:grid;grid-template-columns:auto 1fr;column-gap:24px;align-items:center}.port .pk h4,.sq .pk h4{grid-column:1/-1}
-.port .pk .tg,.sq .pk .tg{align-self:start}'''
+.port .pk .tg,.sq .pk .tg{align-self:start}
+.port .row,.sq .row{grid-template-columns:1.1fr 1fr!important}.port .pk,.sq .pk,.port .pk ul,.sq .pk ul{display:block!important}
+.port .ph{height:168px!important}.sq .ph{height:140px!important}.sq .b .s{display:none}.sq .pk .tg{display:none}.sq .pk li{font-size:13px!important}'''
 def page(title,extra,body):
   return f'''<!DOCTYPE html><html lang="ms"><head><meta charset="utf-8"><title>{title}</title>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
