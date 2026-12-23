@@ -1,4 +1,4 @@
-VP={'f1-group.png': '143.70', 'pc-0242.png': '35.90', 'pc-0106.png': '34.95', 'pc-0006.png': '49.90', 'pc-0077.png': '32.95', 'pc-0065.png': '51.50', 'pc-3150.png': '48.75', 'pc-2864.png': '22.95', 'pc-0056.png': '43.55', 'pc-145K.png': '9.50', 'pc-3115.png': '19.95', 'pc-0104.png': '20.50'}
+VP={'f1-group.png': '143.70', 'pc-0242.png': '35.90', 'pc-0106.png': '34.95', 'pc-0006.png': '49.90', 'pc-0077.png': '32.95', 'pc-0065.png': '51.50', 'pc-3150.png': '48.75', 'pc-2864.png': '22.95', 'pc-0056.png': '43.55', 'pc-145K.png': '19.00', 'pc-3115.png': '19.95', 'pc-0104.png': '20.50'}
 P=[("6X","Formula 1","Nutritional Shake","144.16","864.96","f1-group.png"),
 ("2X","Formula 3","Soy &amp; Whey Protein","120.89","241.78","pc-0242.png"),
 ("1X","Teamix 100g","Lemon &amp; Hibiscus","208.82","208.82","pc-0106.png"),
@@ -8,15 +8,15 @@ P=[("6X","Formula 1","Nutritional Shake","144.16","864.96","f1-group.png"),
 ("1X","Niteworks","Powder Mix","286.66","286.66","pc-3150.png"),
 ("1X","Mixed Fibre","with Inulin","138.02","138.02","pc-2864.png"),
 ("1X","Collagen Plus","Powder","252.95","252.95","pc-0056.png"),
-("1X","ImmuLift","Elderberry Drink","56.19","56.19","pc-145K.png"),
+("2X","ImmuLift","Elderberry Drink","56.19","112.38","pc-145K.png"),
 ("1X","Multivitamin","&amp; Minerals","98.45","98.45","pc-3115.png"),
 ("1X","Celactivo","Kapsul","113.06","113.06","pc-0104.png")]
 SZ={'pc-0056.png':'height:60%','pc-145K.png':'height:84%','pc-3115.png':'height:80%','pc-0104.png':'height:80%','f1-group.png':'max-width:92%;max-height:80%','pc-0242.png':'height:58%','pc-2864.png':'height:58%','pc-3150.png':'height:64%','pc-0006.png':'height:90%'}
 cards="\n".join(f'<div class="card"><div class="ph"><img src="../vip-35/img/{i}" alt="{n}" style="{SZ.get(i,'height:80%')}"></div><div class="q">{q}</div><div class="vp">{VP[i]} VP</div><div class="b"><h3>{n}</h3><div class="s">{s}</div><hr><div class="u">RM{u} / unit</div><div class="t">RM{t}</div></div></div>' for q,n,s,u,t,i in P)
 pk='''<div class="pk"><h4>PAKEJ TURBO 4X · AUTO REJOIN PROGRAM 4 BULAN</h4><div class="tg">Untuk target turun 7–15 kg</div><ul>
 <li>Dapat 35% seumur hidup di Herbalife</li><li>Tak perlu membeli tiap bulan</li><li>Boleh buat Turbo 4X cycle untuk fokus target 5–15 kg</li><li>Reshape badan dengan Total Nutrition</li></ul></div>'''
-price='''<div class="price"><div class="r0"><span>JUMLAH VP</span><b>514.10 VP</b></div><div class="r1"><span>HARGA RETAIL</span><s>RM4,465.17</s></div><div class="r2"><span>Harga VIP 35%</span><b>RM3,040.46</b></div>
-<div class="jimat">JIMAT RM1,424.71</div><div class="su">+ Sign up aktivasi member <b>RM64.80</b> (jika belum sign up)</div></div>'''
+price='''<div class="price"><div class="r0"><span>JUMLAH VP</span><b>523.60 VP</b></div><div class="r1"><span>HARGA RETAIL</span><s>RM4,547.81</s></div><div class="r2"><span>Harga VIP 35%</span><b>RM3,096.65</b></div>
+<div class="jimat">JIMAT RM1,451.16</div><div class="su">+ Sign up aktivasi member <b>RM64.80</b> (jika belum sign up)</div></div>'''
 free='<div class="free">FREE dalam group 4 bulan &amp; all access semua program di TPFM</div>'
 fine='<div class="fine">Harga ikut senarai Herbalife 19 Mei 2026</div>'
 css='''*{box-sizing:border-box;margin:0;padding:0}
