@@ -1,0 +1,61 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@import url('https://fonts.googleapis.com/css2?family=Bowlby+One&family=Permanent+Marker&family=Poppins:wght@600;700&display=block');
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;font-family:'Poppins',sans-serif}
+body{background:#CDB08C;position:relative}
+.noise{position:absolute;inset:0;opacity:.35;mix-blend-mode:multiply}
+.abs{position:absolute}
+.torn{filter:drop-shadow(0 6px 8px rgba(60,40,25,.35))}
+.paper-k{background:#E9DBC5}
+.lined{background:#FBF8F1 repeating-linear-gradient(transparent 0 46px,#B9C7D8 46px 48px);}
+.tape{position:absolute;width:190px;height:58px;background:rgba(245,238,222,.82);box-shadow:0 2px 4px rgba(0,0,0,.12)}
+.stripe{background:repeating-linear-gradient(-45deg,#4A3426 0 26px,#B5713F 26px 52px)}
+.hand{font-family:'Permanent Marker',cursive;color:#2E1F15}
+.big{font-family:'Bowlby One',sans-serif;color:#2E1F15;line-height:.9;paint-order:stroke fill;-webkit-text-stroke:18px #FFFBF5;text-shadow:0 8px 0 rgba(60,40,25,.25)}
+.photo{overflow:hidden;background:#FFFBF5;padding:14px}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.badge{border-radius:50%;background:#B5713F;color:#FFF8F0;display:flex;align-items:center;justify-content:center;text-align:center;font-family:'Bowlby One';border:6px dashed #FFF3E3;outline:8px solid #B5713F}
+</style></head><body>
+<svg class="noise" width="1080" height="1920"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3"/><feColorMatrix values="0 0 0 0 .3 0 0 0 0 .22 0 0 0 0 .15 0 0 0 .9 0"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg>
+
+<!-- background scraps -->
+<div class="abs torn"><div class="abs paper-k" data-torn style="left:-30px;top:40px;width:700px;height:190px;transform:rotate(-3deg)"></div></div>
+<div class="abs torn"><div class="abs stripe" data-torn style="left:700px;top:60px;width:420px;height:230px;transform:rotate(6deg)"></div></div>
+<div class="abs torn"><div class="abs" data-torn style="left:-40px;top:1640px;width:1160px;height:320px;background:#4A3426;transform:rotate(-2deg)"></div></div>
+
+<div class="abs hand" style="left:70px;top:105px;font-size:58px;transform:rotate(-4deg)">Khas untuk wanita:</div>
+
+<!-- lined paper title -->
+<div class="abs torn"><div class="abs lined" data-torn style="left:70px;top:230px;width:940px;height:380px;transform:rotate(1.5deg)"></div></div>
+<div class="tape" style="left:110px;top:212px;transform:rotate(-12deg)"></div>
+<div class="tape" style="left:800px;top:218px;transform:rotate(10deg)"></div>
+<div class="abs big" style="left:95px;top:250px;font-size:150px;transform:rotate(-3deg)">LADIES</div>
+<div class="abs big" style="left:300px;top:385px;font-size:96px;transform:rotate(-3deg);color:#B5713F">PRIVATE</div>
+<div class="abs big" style="left:140px;top:480px;font-size:118px;transform:rotate(-3deg)">WORKOUT</div>
+
+<!-- photos -->
+<div class="abs torn" style="left:40px;top:660px;width:1000px;height:520px;transform:rotate(-2.5deg)"><div class="photo" style="width:100%;height:100%"><img src="group1.jpg" style="object-position:center 60%"></div></div>
+<div class="tape" style="left:430px;top:640px;transform:rotate(-4deg)"></div>
+<div class="abs torn" style="left:50px;top:1180px;width:980px;height:520px;transform:rotate(2deg)"><div class="photo" style="width:100%;height:100%"><img src="group2.jpg" style="object-position:center 80%"></div></div>
+<div class="tape" style="left:40px;top:1180px;transform:rotate(-35deg)"></div>
+<div class="tape" style="left:860px;top:1660px;transform:rotate(-30deg)"></div>
+
+<!-- stickers -->
+<div class="abs badge" style="left:830px;top:575px;width:200px;height:200px;font-size:34px;line-height:1.05;transform:rotate(12deg)">100%<br>WANITA<br>💪</div>
+<div class="abs" style="left:40px;top:1100px;font-size:110px;transform:rotate(-18deg);filter:drop-shadow(0 6px 6px rgba(0,0,0,.3))">🏋️‍♀️</div>
+
+<!-- CTA -->
+<div class="abs hand" style="left:0;right:0;top:1735px;text-align:center;color:#FFF3E3;font-size:44px;transform:rotate(-2deg)">Selesa · Seronok · Sihat bersama!</div>
+<div class="abs torn"><div class="abs" data-torn style="left:170px;top:1800px;width:740px;height:96px;background:#FBF8F1;transform:rotate(-1.5deg)"></div></div>
+<div class="abs" style="left:170px;top:1814px;width:740px;text-align:center;font-family:'Bowlby One';font-size:44px;color:#2E1F15;transform:rotate(-1.5deg)">NAK JOIN? KOMEN <span style="color:#B5713F">“CANTIK”</span></div>
+
+<script>
+let s=7;const r=()=>{s=(s*9301+49297)%233280;return s/233280};
+document.querySelectorAll('[data-torn]').forEach(el=>{const p=[],n=34,j=1.6;
+for(let i=0;i<=n;i++)p.push(`${i/n*100}% ${r()*j}%`);
+for(let i=0;i<=n;i++)p.push(`${100-r()*j*0.6}% ${i/n*100}%`);
+for(let i=n;i>=0;i--)p.push(`${i/n*100}% ${100-r()*j}%`);
+for(let i=n;i>=0;i--)p.push(`${r()*j*0.6}% ${i/n*100}%`);
+el.style.clipPath=`polygon(${p.join(',')})`;});
+</script>
+</body></html>
