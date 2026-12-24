@@ -72,7 +72,7 @@ frame(1, DECOR[0]() + f'''
 <div class="hand" style="position:absolute;left:70px;top:110px;font-size:46px;transform:rotate(-3deg);background:#EFE6D2;padding:10px 26px;{torn(12,14,4)};z-index:3">Ikut langkah ni:</div>
 <div class="cut" style="position:absolute;left:100px;top:260px;width:760px;font-size:150px;z-index:2">{cutword('Bina', 1)}<br>{cutword('SET', 2)}<br>{cutword('anda', 3)}</div>
 <div class="hand" style="position:absolute;left:90px;top:760px;font-size:46px;color:#8B4A1E;transform:rotate(-2deg);z-index:3">satu demi satu →</div>
-''' + COACH.format(pos='right:-20px;bottom:0;height:860px') + tape(700, 470, 18, 160) + strip(0) + '<div class="pg">swipe →</div>')
+''' + COACH.format(pos='right:-20px;bottom:0;height:860px') + strip(0) + '<div class="pg">swipe →</div>')
 
 STEPS = [
  ('Kalau anda ambil:', 'Shake F1', 'f1-group.png', 'width:400px', ['Gantikan 2 hidangan sehari', 'Hidangan seimbang, kalori terkawal']),
@@ -104,7 +104,7 @@ frame(8, DECOR[2]() + f'''
 <div class="hand" style="position:absolute;left:60px;top:100px;font-size:46px;transform:rotate(-3deg);background:#EFE6D2;padding:10px 26px;{torn(98,14,4)};z-index:3">Remember this:</div>
 <div class="cut" style="position:absolute;left:100px;top:250px;width:900px;font-size:128px;z-index:2">{cutword('Tahniah!', 91)}</div>
 <div class="note" style="left:100px;top:440px;width:600px;transform:rotate(-1deg);font-size:32px;z-index:3">Anda dah dapat <b style="color:#8B4A1E">satu set lengkap</b> untuk perjalanan pengurusan berat badan anda.</div>
-''' + COACH.format(pos='right:-10px;top:330px;height:760px') + f'''
+''' + COACH.format(pos='right:-10px;top:370px;height:820px') + f'''
 <div class="note" style="left:60px;top:830px;width:540px;transform:rotate(-2deg);text-align:center;font-size:28px;z-index:6">Nak join program saya?<br><span class="hand" style="font-size:52px;color:#8B4A1E;font-weight:400">DM "CANTIK"</span><br>untuk saya bantu anda.</div>
 {tape(220, 810, -4, 170)}{strip(6)}<div class="pg">lengkap!</div>''')
 print('ok')
