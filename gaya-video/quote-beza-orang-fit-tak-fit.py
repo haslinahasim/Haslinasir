@@ -10,7 +10,7 @@ BLK, XB, BD, MED = ID + "InterDisplay-Black.otf", ID + "InterDisplay-ExtraBold.o
 EMO = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
 F = lambda p, s: ImageFont.truetype(p, s); CX = (W - 60) / 2
 WHITE, GOLD, ROSE = (255, 255, 255), (250, 210, 120), (255, 150, 150)
-SRC_D = 20.45; HOLD = 2.2; TOT = SRC_D + HOLD; NT = int(TOT * FPS)
+SRC_D = 19.5; HOLD = 2.5; TOT = SRC_D + HOLD; NT = int(TOT * FPS)
 ease = lambda v: 1 - (1 - min(max(v, 0), 1)) ** 3
 def back(v):
     v = min(max(v, 0), 1); c = 1.6; return 1 + (c + 1) * (v - 1) ** 3 + c * (v - 1) ** 2
@@ -71,7 +71,7 @@ enc = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", 
 last = None
 for fi in range(NT):
     t = fi / FPS; b = dec.stdout.read(W * H * 3)
-    if len(b) == W * H * 3: last = b
+    if len(b) == W * H * 3 and t < SRC_D: last = b
     img = Image.frombytes("RGB", (W, H), last).convert("RGBA")
     img.alpha_composite(SCRIM)
     for im, y in TITLE: paste(img, im, CX, y)
