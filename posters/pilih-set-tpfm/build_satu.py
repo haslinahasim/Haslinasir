@@ -2,16 +2,17 @@
 import os, importlib.util
 spec = importlib.util.spec_from_file_location('b', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'build.py'))
 b = importlib.util.module_from_spec(spec); spec.loader.exec_module(b)
+# Benefit lines translated from herbalife-library.web.app data/products.json features
 BEN = {
- 'f1': ('Formula 1 Shake', ['Gantikan hidangan dengan shake seimbang', 'Ada protein, vitamin &amp; mineral', 'Mudah, bancuh dalam shaker sahaja']),
- 'tea': ('Tea Mix', ['Hanya 6 kalori sehidangan', 'Mudahkan anda minum air', 'Boleh minum panas atau sejuk']),
- 'aloe': ('Herbal Aloe', ['Sokong penghadaman', 'Diperbuat daripada aloe vera', 'Campur dalam air, sedap diminum']),
- 'f3': ('Protein F3', ['Tambah protein dalam diet harian', 'Campur terus dalam shake', 'Rasa neutral, tak ubah rasa shake']),
- 'omega': ('Omega 3 Fish Oil', ['Tambah lemak baik dalam diet', 'Mengandungi EPA &amp; DHA', 'Softgel, mudah diambil']),
- 'fibre': ('Mixed Fibre', ['5 g serat larut &amp; tidak larut', 'Tambah serat dalam pemakanan harian', 'Campur dalam air atau shake']),
+ 'f1': ('Formula 1 Shake', ['221 kalori &amp; 18.5 g protein sehidangan*', '24 vitamin &amp; mineral, 4.5 g serat', 'Sesuai vegetarian &amp; bebas gluten']),
+ 'tea': ('Tea Mix', ['Hanya 6 kalori sehidangan', 'Bantu kekal cergas &amp; aktif', 'Antioksida daripada teh']),
+ 'aloe': ('Herbal Aloe', ['Diperbuat daripada aloe vera', 'Bantu penghadaman', 'Sokong kesihatan penghadaman']),
+ 'f3': ('Protein F3', ['Bantu bina &amp; kekalkan otot tanpa lemak', 'Protein soya: sumber asid amino lengkap', 'Protein whey mudah dihadam &amp; diserap']),
+ 'omega': ('Omega 3 Fish Oil', ['Mengandungi asid lemak Omega-3 EPA &amp; DHA', 'Bantu kekalkan badan sihat', 'Sebahagian diet seimbang &amp; pelbagai']),
+ 'fibre': ('Mixed Fibre', ['Sumber serat larut &amp; tidak larut', '5 g serat sehidangan (keperluan 20–30 g sehari)', 'Campur dengan air, shake, jus atau teh']),
 }
 CSS = b.CSS + '''
-.card{flex:none}.list{flex:1;display:flex;flex-direction:column;gap:14px;margin-top:20px;min-height:0}
+.card{flex:none}.tier{display:inline-block;white-space:nowrap;background:#E3C46A;color:#0F4A37;font-size:40px;letter-spacing:1px;font-weight:900;padding:4px 18px;border-radius:12px;margin-top:10px;line-height:1.1}.kg{display:block;width:max-content}.list{flex:1;display:flex;flex-direction:column;gap:14px;margin-top:20px;min-height:0}
 .row{flex:1 1 0;overflow:hidden;background:#fff;border-radius:24px;box-shadow:0 10px 24px rgba(0,0,0,.3),0 0 0 3px rgba(227,196,106,.5);display:flex;align-items:center;gap:26px;padding:12px 28px 12px 16px;min-height:0}
 .ph{flex:none;width:var(--w);height:100%;background:radial-gradient(ellipse at 50% 50%,#fff 0,#EEF2EC 100%);border-radius:18px;display:flex;align-items:center;justify-content:center;padding:4px}
 .ph img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 10px 10px rgba(0,0,0,.2))}
@@ -29,7 +30,7 @@ def poster(fn, s):
     rows = ''.join(f'''<div class="row"><div class="ph"><img src="img/{k}.png" style="{IMS[k]}"></div><div class="rt"><h3>{BEN[k][0]}</h3>{''.join(f'<div><i>✓</i><span>{x}</span></div>' for x in BEN[k][1])}</div></div>''' for k in s['items'])
     body = f'''<div class="top"><div><div class="pill">PAKEJ TPFM</div><div class="h1">Pilih Set <em>Turun Berat</em><br>Anda</div></div>
 <div class="su"><span>SIGN UP AKAUN</span><b>RM64.80</b></div></div>{hd}<div class="list" style="--w:{w};--h:{h};--t:{t};--g:{g}">{rows}</div>
-<div class="foot">Ikut label produk. Hasil berbeza ikut individu.<br><b>Pilih set anda &amp; WhatsApp saya!</b></div>'''
+<div class="foot">*Dibancuh dengan 240 ml susu rendah lemak. Ikut label produk.<br><b>Pilih set anda &amp; WhatsApp saya!</b></div>'''
     open(os.path.join(b.OUT, fn), 'w').write(f'<!DOCTYPE html><html lang="ms"><head><meta charset="utf-8">{b.FONTS}<style>{CSS}</style></head><body><div class="poster">{body}</div></body></html>')
 for i, s in enumerate(b.A + b.B, 1):
     poster(f'set-{i}.html', s)
