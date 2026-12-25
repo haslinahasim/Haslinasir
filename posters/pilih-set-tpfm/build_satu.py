@@ -13,14 +13,14 @@ BEN = {
 CSS = b.CSS + '''
 .card{flex:none}.list{flex:1;display:flex;flex-direction:column;gap:14px;margin-top:20px;min-height:0}
 .row{flex:1 1 0;overflow:hidden;background:#fff;border-radius:24px;box-shadow:0 10px 24px rgba(0,0,0,.3),0 0 0 3px rgba(227,196,106,.5);display:flex;align-items:center;gap:26px;padding:12px 28px 12px 16px;min-height:0}
-.ph{flex:none;width:var(--w);height:100%;background:radial-gradient(ellipse at 50% 50%,#fff 0,#EEF2EC 100%);border-radius:18px;display:flex;align-items:center;justify-content:center;padding:10px}
+.ph{flex:none;width:var(--w);height:100%;background:radial-gradient(ellipse at 50% 50%,#fff 0,#EEF2EC 100%);border-radius:18px;display:flex;align-items:center;justify-content:center;padding:4px}
 .ph img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 10px 10px rgba(0,0,0,.2))}
 .rt h3{font-weight:900;font-size:var(--h);color:#0F4A37;line-height:1}
 .rt div{display:flex;gap:12px;font-weight:700;font-size:var(--t);line-height:1.2;margin-top:var(--g);color:#13261D}
 .rt i{flex:none;width:1.25em;height:1.25em;border-radius:50%;background:#C9A24A;color:#fff;font-style:normal;font-weight:900;font-size:.8em;display:flex;align-items:center;justify-content:center}
 .num{position:absolute}
 '''
-IMS = {'f1': '', 'aloe': '', 'tea': 'height:58%', 'omega': 'height:64%', 'f3': 'height:auto;width:100%', 'fibre': 'height:auto;width:100%'}
+IMS = {'f1': '', 'aloe': '', 'tea': 'height:58%', 'omega': 'height:64%', 'f3': 'height:auto;width:74%', 'fibre': 'height:auto;width:74%'}
 SZ = {2: ('300px', '52px', '34px', '16px'), 3: ('250px', '46px', '31px', '12px'), 5: ('210px', '38px', '26px', '6px'), 6: ('200px', '34px', '24px', '4px')}
 def poster(fn, s):
     w, h, t, g = SZ[len(s['items'])]
