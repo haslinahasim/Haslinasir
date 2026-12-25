@@ -20,12 +20,13 @@ CSS = b.CSS + '''
 .rt i{flex:none;width:1.25em;height:1.25em;border-radius:50%;background:#C9A24A;color:#fff;font-style:normal;font-weight:900;font-size:.8em;display:flex;align-items:center;justify-content:center}
 .num{position:absolute}
 '''
-SZ = {2: ('300px', '52px', '34px', '16px'), 3: ('250px', '46px', '31px', '12px'), 5: ('180px', '38px', '26px', '6px'), 6: ('160px', '34px', '24px', '4px')}
+IMS = {'f1': '', 'aloe': '', 'tea': 'height:58%', 'omega': 'height:64%', 'f3': 'height:auto;width:100%', 'fibre': 'height:auto;width:100%'}
+SZ = {2: ('300px', '52px', '34px', '16px'), 3: ('250px', '46px', '31px', '12px'), 5: ('210px', '38px', '26px', '6px'), 6: ('200px', '34px', '24px', '4px')}
 def poster(fn, s):
     w, h, t, g = SZ[len(s['items'])]
     hd = b.card(b.ACC, s)
     hd = hd[:hd.index('<div class="prods">')] + '</div>'
-    rows = ''.join(f'''<div class="row"><div class="ph"><img src="img/{k}.png"></div><div class="rt"><h3>{BEN[k][0]}</h3>{''.join(f'<div><i>✓</i><span>{x}</span></div>' for x in BEN[k][1])}</div></div>''' for k in s['items'])
+    rows = ''.join(f'''<div class="row"><div class="ph"><img src="img/{k}.png" style="{IMS[k]}"></div><div class="rt"><h3>{BEN[k][0]}</h3>{''.join(f'<div><i>✓</i><span>{x}</span></div>' for x in BEN[k][1])}</div></div>''' for k in s['items'])
     body = f'''<div class="top"><div><div class="pill">PAKEJ TPFM</div><div class="h1">Pilih Set <em>Turun Berat</em><br>Anda</div></div>
 <div class="su"><span>SIGN UP AKAUN</span><b>RM64.80</b></div></div>{hd}<div class="list" style="--w:{w};--h:{h};--t:{t};--g:{g}">{rows}</div>
 <div class="foot">Ikut label produk. Hasil berbeza ikut individu.<br><b>Pilih set anda &amp; WhatsApp saya!</b></div>'''
