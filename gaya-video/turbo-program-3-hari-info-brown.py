@@ -85,7 +85,7 @@ LOGO_B = logo.resize((300, 300), Image.LANCZOS); LOGO_B = shadowed(LOGO_B)
 f1 = Image.open(G + "gambar-shake-herbalife/pc-4470-my.png").convert("RGBA"); f1 = f1.crop(f1.getbbox()); f1 = f1.resize((int(f1.width * 380 / f1.height), 380), Image.LANCZOS); F1 = shadowed(f1)
 DISC = txt("Produk ini tidak bertujuan untuk mendiagnosis, merawat, menyembuh atau mencegah sebarang penyakit.", F(MED, 22), (110, 85, 65))
 # ---------- aset babak
-H1 = [txt("Lepas TRAVEL & CHEAT MEAL,", F(BD, 54), CAR), txt("BERAT NAIK?", F(BLK, 130), ESP), pill("TURBO PROGRAM · 3 HARI", F(BLK, 44), RED, WHITE, em="⚡")]
+H1 = [pill("TOPIK", F(BLK, 44), ESP, CREAM, 44, 16), txt("LIQUID DIET", F(BLK, 124), RED), txt("OPTIONAL PROGRAM", F(BLK, 66), ESP), pill("DAFTAR SEGERA!", F(BLK, 52), RED, WHITE, 48, 20, em="⚡")]
 SIT = [(circ(None, em="✈️"), "Travel"), (circ(G + "gambar-makanan/Nasi Kandar.png"), "Buffet & kenduri"), (circ(G + "gambar-makanan-almari/Dessert.png"), "Birthday")]
 SIT = [(c, txt(l, F(BD, 38), ESP)) for c, l in SIT]
 def bubble(t, f):
@@ -159,11 +159,11 @@ for fidx in range(NT):
     if t < S["cta"]: paste(img, LOGO, 900, 300)
     if t < S["risau"]:
         o = scene_out(t, S["risau"])
-        paste(img, H1[0], CX, 420, o); paste(img, H1[1], CX, 540, o, 1 + 0.02 * math.sin(t * 3)); paste(img, H1[2], CX, 680, o)
+        paste(img, H1[0], CX, 400, o); paste(img, H1[1], CX, 520, o, 1 + 0.02 * math.sin(t * 3)); paste(img, H1[2], CX, 640, o); paste(img, H1[3], CX, 765, o, 1 + 0.03 * math.sin(t * 5))
         for k, (c, l) in enumerate(SIT):
             x = CX - 300 + 300 * k; q = 1 if t < 0.05 else 1  # penuh frame 0
-            paste(img, c, x, 960, o, 1 + 0.03 * math.sin(t * 2 + k)); paste(img, l, x, 1115, o)
-        if t > S["bubble"]: q = pop(t, S["bubble"]); paste(img, BUB, CX - 30, 1320, o * fi(t, S["bubble"]), q); paste(img, BUBE, CX + 380, 1260, o * fi(t, S["bubble"] + 0.3), pop(t, S["bubble"] + 0.3))
+            paste(img, c, x, 1010, o, 1 + 0.03 * math.sin(t * 2 + k)); paste(img, l, x, 1165, o)
+        if t > S["bubble"]: q = pop(t, S["bubble"]); paste(img, BUB, CX - 30, 1365, o * fi(t, S["bubble"]), q); paste(img, BUBE, CX + 380, 1305, o * fi(t, S["bubble"] + 0.3), pop(t, S["bubble"] + 0.3))
     elif t < S["turbo"]:
         o = scene_out(t, S["turbo"]); paste(img, RS[0], CX, 720, o * fi(t, S["risau"]), pop(t, S["risau"])); paste(img, RS[1], CX, 960, o * fi(t, S["risau"] + 0.8), pop(t, S["risau"] + 0.8))
         paste(img, emoji("😊", 140), CX, 1180, o * fi(t, S["risau"] + 1.4), pop(t, S["risau"] + 1.4))
