@@ -128,6 +128,7 @@ def pack(p, bw, bh):
 PR = {"Shake F1": GP + "shake-herbalife/pc-4468-my.png", "Tea Mix": GP + "tea-mix/pc-0106-my.png", "Herbal Aloe": GP + "herbal-aloe/pc-0006-my.png",
       "Formula 3": GP + "turbo/pc-0242-my.png", "Omega 3": GP + "supplement/pc-0065.png", "Collagen Plus": GP + "supplement/pc-0056.png",
       "Whey Protein": GP + "turbo/pc-0242-my.png", "Fibre Inulin": GP + "turbo/pc-2865-my.png", "Niteworks": GP + "turbo/pc-3150-my.png"}
+REL = {"Herbal Aloe": 1.0, "Shake F1": 1.0, "Tea Mix": 0.62, "Formula 3": 0.5, "Whey Protein": 0.5, "Fibre Inulin": 0.5, "Collagen Plus": 0.5, "Niteworks": 0.5, "Omega 3": 0.45}
 def pkg(name, tag, items, hb, hf):
     w, h, lw = 850, 320, 250; im = Image.new("RGBA", (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     d.rounded_rectangle([0, 0, w - 1, h - 1], 30, fill=WHITE, outline=hb, width=5); d.rounded_rectangle([0, 0, lw, h - 1], 30, fill=hb); d.rectangle([lw - 40, 0, lw, h - 1], fill=hb)
@@ -136,7 +137,7 @@ def pkg(name, tag, items, hb, hf):
     n = len(items); cols = min(4, n); rows = (n + 3) // 4; cw, chh = 145, 145; chh = chh if rows > 1 else 240; gx = lw + (w - lw - cols * cw) / 2; gy = (h - rows * chh) / 2
     for k, it in enumerate(items):
         cx = gx + (k % 4) * cw + cw / 2; cy = gy + (k // 4) * chh
-        p = pack(PR[it], 132, 112 if rows > 1 else 190); im.alpha_composite(p, (int(cx - p.width / 2), int(cy + (114 if rows > 1 else 200) - p.height)))
+        p = pack(PR[it], 132, (112 if rows > 1 else 190) * REL[it]); im.alpha_composite(p, (int(cx - p.width / 2), int(cy + (114 if rows > 1 else 200) - p.height)))
         f = F(BD, 20); tw, th, l, tp = tsize(it, f); d.text((cx - tw / 2 - l, cy + (118 if rows > 1 else 208) - tp), it, font=f, fill=ESP)
     if rows == 1: pass
     return shadowed(im, 14, 80, 8)
