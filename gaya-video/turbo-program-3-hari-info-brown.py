@@ -11,9 +11,9 @@ BLK, XB, BD, MED = ID + "InterDisplay-Black.otf", ID + "InterDisplay-ExtraBold.o
 EMO = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
 F = lambda p, s: ImageFont.truetype(p, s); CX = (W - 60) / 2
 ESP, CAR, GOLD, CREAM, RED, TEAL, WHITE = (58, 36, 26), (170, 110, 60), (214, 160, 70), (252, 246, 236), (196, 58, 48), (40, 120, 110), (255, 255, 255)
-NAR_END = 78.72; TOT = NAR_END + 3.0; NT = int(TOT * FPS)
+NAR_END = 93.03; TOT = NAR_END + 3.0; NT = int(TOT * FPS)
 S = dict(hook=0.0, bubble=6.6, risau=9.8, turbo=16.42, chips=18.16, chain=25.72, chain2=30.3, cop=34.72, hari3=37.08, kg=39.22,
-         air=45.24, hasil=51.72, kajian=57.08, lancar=66.84, percuma=71.74, cukup=73.46, cta=75.82)
+         air=45.24, hasil=51.72, kajian=57.08, lancar=66.84, percuma=71.74, cukup=73.5, pakej=75.8, basic=77.42, adv=79.82, pro=83.58, cta=88.29, tag=91.16)
 ease = lambda v: 1 - (1 - min(max(v, 0), 1)) ** 3
 def back(v):
     v = min(max(v, 0), 1); c = 1.7; return 1 + (c + 1) * (v - 1) ** 3 + c * (v - 1) ** 2
@@ -117,16 +117,38 @@ def kaj_card(head, sub, body, w=860):
     return card(ls, w, border=CAR)
 KJ = [txt("APA KATA KAJIAN?", F(BLK, 84), ESP),
       kaj_card("KKM · CPG Obesiti 2023", "Clinical Practice Guidelines Management of Obesity", "Meal replacement boleh digunakan sebagai kaedah alternatif sekatan kalori, paling berkesan dalam program berstruktur bersama kaunseling pemakanan & perubahan gaya hidup."),
-      kaj_card("Garis panduan AHA/ACC/TOS", "Pengurusan obesiti", "Shake/bar sebagai meal replacement memberi penurunan berat lebih baik di peringkat awal (±6 bulan) berbanding diet biasa, dalam program kawalan kalori."),
-      card([("Bukan untuk semua orang.", F(BLK, 36), RED), ("Ada penyakit, hamil atau menyusu?", F(BD, 32), ESP), ("Rujuk doktor dahulu.", F(BD, 32), ESP)], 700, em="⚠️")]
+      kaj_card("Garis panduan AHA/ACC/TOS", "Pengurusan obesiti", "Shake/bar sebagai meal replacement memberi penurunan berat lebih baik di peringkat awal (±6 bulan) berbanding diet biasa, dalam program kawalan kalori.")]
 LC = [txt("TPFM MELANCARKAN", F(BLK, 64), CAR), txt("3 HARI", F(BLK, 150), RED), txt("Liquid Diet", F(PFI, 104), ESP), pill("untuk SEMUA!", F(BLK, 50), ESP, CREAM, em="🎉"),
       stamp("PERCUMA!", RED, 96, -10), card([("Tak perlu bayar.", F(BLK, 44), ESP), ("Cuma cukupkan groceries", F(BD, 40), CAR), ("& nutrition je", F(BD, 40), CAR)], 560, em="🛒")]
-CT = [txt("Nak join?", F(GV, 140), CAR), txt("DAFTAR NAMA", F(BLK, 100), ESP), txt("sekarang!", F(PFI, 80), RED), txt("DM", F(BLK, 70), ESP), pill("\"CANTIK\"", F(BLK, 96), RED, WHITE, 56, 22)]
+CT = [txt("Pilih yang sesuai dengan", F(PFI, 58), CAR), txt("MATLAMAT ANDA", F(BLK, 96), ESP), txt("DAFTAR NAMA", F(BLK, 100), RED), txt("sekarang!", F(GV, 120), CAR),
+      pill("TURBO HARI INI, TRANSFORMASI ESOK!", F(BLK, 40), RED, WHITE, 40, 22, em="⚡")]
+GP = G + "gambar-"
+def pack(p, bw, bh):
+    im = Image.open(p).convert("RGBA"); im = im.crop(im.getbbox()); sc = min(bw / im.width, bh / im.height); return im.resize((int(im.width * sc), int(im.height * sc)), Image.LANCZOS)
+PR = {"Shake F1": GP + "shake-herbalife/pc-4468-my.png", "Tea Mix": GP + "tea-mix/pc-0106-my.png", "Herbal Aloe": GP + "herbal-aloe/pc-0006-my.png",
+      "Formula 3": GP + "turbo/pc-0242-my.png", "Omega 3": GP + "supplement/pc-0065.png", "Collagen Plus": GP + "supplement/pc-0056.png",
+      "Whey Protein": GP + "turbo/pc-0242-my.png", "Fibre Inulin": GP + "turbo/pc-2865-my.png", "Niteworks": GP + "turbo/pc-3150-my.png"}
+def pkg(name, tag, items, hb, hf):
+    w, h, lw = 850, 320, 250; im = Image.new("RGBA", (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle([0, 0, w - 1, h - 1], 30, fill=WHITE, outline=hb, width=5); d.rounded_rectangle([0, 0, lw, h - 1], 30, fill=hb); d.rectangle([lw - 40, 0, lw, h - 1], fill=hb)
+    for tt, f, c, y in [("TURBO", F(BD, 34), WHITE, 92), (name, F(BLK, 60 if len(name) < 6 else 44), hf, 150), (tag, F(BD, 16), (235, 225, 215), 215)]:
+        tw, th, l, tp = tsize(tt, f); d.text((lw / 2 - tw / 2 - l, y - th / 2 - tp), tt, font=f, fill=c)
+    n = len(items); cols = min(4, n); rows = (n + 3) // 4; cw, chh = 145, 145; chh = chh if rows > 1 else 240; gx = lw + (w - lw - cols * cw) / 2; gy = (h - rows * chh) / 2
+    for k, it in enumerate(items):
+        cx = gx + (k % 4) * cw + cw / 2; cy = gy + (k // 4) * chh
+        p = pack(PR[it], 132, 112 if rows > 1 else 190); im.alpha_composite(p, (int(cx - p.width / 2), int(cy + (114 if rows > 1 else 200) - p.height)))
+        f = F(BD, 20); tw, th, l, tp = tsize(it, f); d.text((cx - tw / 2 - l, cy + (118 if rows > 1 else 208) - tp), it, font=f, fill=ESP)
+    if rows == 1: pass
+    return shadowed(im, 14, 80, 8)
+PK = [pkg("BASIC", "SIMPLE • FOKUS • EFEKTIF", ["Shake F1", "Tea Mix"], (30, 26, 24), WHITE),
+      pkg("ADVANCE", "SEIMBANG • TENAGA", ["Shake F1", "Tea Mix", "Herbal Aloe", "Formula 3", "Omega 3"], RED, WHITE),
+      pkg("PRO", "KOMPREHENSIF • LENGKAP", ["Shake F1", "Tea Mix", "Herbal Aloe", "Collagen Plus", "Whey Protein", "Fibre Inulin", "Niteworks", "Omega 3"], (30, 26, 24), GOLD)]
+PKH = [txt("PILIHAN PAKEJ GROCERIES", F(BLK, 60), ESP), txt("Turbo Transformasi", F(PFI, 54), RED)]
 # ---------- render
 def pop(t, t0, d=0.4): return back((t - t0) / d)
 def fi(t, t0, d=0.35): return ease((t - t0) / d)
 enc = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-    "-i", "narasi.wav", "-i", "music_soft.wav", "-filter_complex",
+    "-i", "narasi2.wav", "-i", "music_soft.wav", "-filter_complex",
     f"[1:a]apad=whole_dur={TOT},asplit[v][vs];[2:a]atrim=0:{TOT},volume=1.0[m];[m][vs]sidechaincompress=threshold=0.03:ratio=6:release=400[md];[v][md]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]",
     "-map", "0:v", "-map", "[a]", "-t", str(TOT), "-c:v", "libx264", "-crf", "19", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k",
     "-movflags", "+faststart", "reel-turbo-program-3-hari.mp4"], stdin=subprocess.PIPE)
@@ -182,18 +204,25 @@ for fidx in range(NT):
     elif t < S["lancar"]:
         o = scene_out(t, S["lancar"]); t0 = S["kajian"]
         paste(img, KJ[0], CX, 410, o, pop(t, t0)); paste(img, KJ[1], CX, 690, o * fi(t, t0 + 0.5)); paste(img, KJ[2], CX, 1085, o * fi(t, t0 + 4.5))
-        paste(img, KJ[3], CX, 1400, o * fi(t, t0 + 6.0))
-    elif t < S["cta"]:
-        o = scene_out(t, S["cta"]); t0 = S["lancar"]
+    elif t < S["pakej"]:
+        o = scene_out(t, S["pakej"]); t0 = S["lancar"]
         paste(img, LC[0], CX, 400, o * fi(t, t0)); paste(img, LC[1], CX, 540, o, pop(t, t0 + 1.0)); paste(img, LC[2], CX, 690, o * fi(t, t0 + 1.6), pop(t, t0 + 1.6))
         paste(img, LC[3], CX, 830, o * fi(t, t0 + 2.6))
         if t > S["percuma"]: paste(img, LC[4], CX + 220, 1010, o * fi(t, S["percuma"], 0.2), pop(t, S["percuma"], 0.3))
         if t > S["cukup"]: paste(img, LC[5], CX - 140, 1260, o * fi(t, S["cukup"])); paste(img, F1, CX + 300, 1250, o * fi(t, S["cukup"] + 0.3), pop(t, S["cukup"] + 0.3))
         if t > S["cukup"]: paste(img, DISC, CX, 1500, o * fi(t, S["cukup"]))
+    elif t < S["cta"]:
+        o = scene_out(t, S["cta"]); t0 = S["pakej"]
+        paste(img, PKH[0], CX, 385, o, pop(t, t0)); paste(img, PKH[1], CX, 458, o * fi(t, t0 + 0.4))
+        for k, key in enumerate(["basic", "adv", "pro"]):
+            tt = S[key] - 0.15; act = 1.035 if (S[key] <= t < (S[["adv", "pro", "cta"][k]])) else 1.0
+            paste(img, PK[k], CX, 680 + 330 * k + 40 * (1 - fi(t, tt)), o * fi(t, tt), pop(t, tt) * act)
+        paste(img, DISC, CX, 1548, o * fi(t, t0))
     else:
         t0 = S["cta"]
-        paste(img, LOGO_B, CX, 560, fi(t, t0), pop(t, t0)); paste(img, CT[0], CX, 820, fi(t, t0 + 0.2)); paste(img, CT[1], CX, 960, 1, pop(t, t0 + 0.6))
-        paste(img, CT[2], CX, 1070, fi(t, t0 + 1.0)); paste(img, CT[3], CX, 1200, fi(t, S["cta"] + 1.9)); paste(img, CT[4], CX, 1310, 1, pop(t, S["cta"] + 2.0) * (1 + 0.02 * math.sin(t * 5)))
-        paste(img, DISC, CX, 1500, fi(t, t0 + 0.5))
+        paste(img, LOGO_B, CX, 540, fi(t, t0), pop(t, t0)); paste(img, CT[0], CX, 760, fi(t, t0 + 0.2)); paste(img, CT[1], CX, 870, 1, pop(t, t0 + 0.6))
+        paste(img, CT[2], CX, 1040, fi(t, 90.0, 0.2), pop(t, 90.0)); paste(img, CT[3], CX, 1160, fi(t, 90.5))
+        paste(img, CT[4], CX, 1320, fi(t, S["tag"], 0.2), pop(t, S["tag"]) * (1 + 0.015 * math.sin(t * 5)))
+        paste(img, DISC, CX, 1548, fi(t, t0 + 0.5))
     enc.stdin.write(img.convert("RGB").tobytes())
 enc.stdin.close(); enc.wait(); print("done", TOT)
