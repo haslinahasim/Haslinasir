@@ -12,7 +12,7 @@ F = lambda p, s: ImageFont.truetype(p, s); CX = (W - 60) / 2
 HOT, WHITE, DARK, YEL, MINT = (255, 70, 150), (255, 255, 255), (30, 12, 24), (255, 214, 10), (90, 230, 190)
 FACES = json.load(open("faces.json"))
 sess = ort.InferenceSession("/root/easy-edit/models/modnet.onnx"); INP = sess.get_inputs()[0].name
-KEEP = {3: lambda cx, cy: cx < 620 and cy < 560, 9: lambda cx, cy: cx < 620 and cy < 560,
+KEEP = {1: lambda cx, cy: cx > 250 and cy < 560, 3: lambda cx, cy: cx < 620 and cy < 560, 9: lambda cx, cy: cx < 620 and cy < 560,
         5: lambda cx, cy: 440 < cx < 640 and 470 < cy < 610, 10: lambda cx, cy: cx > 560}
 ease = lambda v: 1 - (1 - min(max(v, 0), 1)) ** 3
 def back(v):
@@ -73,7 +73,8 @@ def privacy(rgb, si, k, mod):
     for x, y, w, h, sc in boxes:
         cx, cy = x + w / 2, y + h / 2
         if IDS[si] in KEEP and KEEP[IDS[si]](cx, cy): continue
-        if IDS[si] in (6, 8) and cy > 1100: continue  # kesan palsu di kaki
+        if IDS[si] in (6, 8) and cy > 1100: continue
+        if IDS[si] == 1 and cx >= 250: continue  # babak masuk: hanya CH di depan
         s = max(w, h) * 1.9; x0, y0, x1, y1 = int(max(0, cx - s / 2)), int(max(0, cy - s * 0.55)), int(min(W, cx + s / 2)), int(min(H, cy + s / 2))
         if x1 - x0 < 4 or y1 - y0 < 4: continue
         reg = out[y0:y1, x0:x1]; bl = cv2.GaussianBlur(cv2.resize(cv2.resize(reg, (6, 6), interpolation=cv2.INTER_AREA), (x1 - x0, y1 - y0)), (0, 0), s / 10)
