@@ -46,8 +46,8 @@ VF = "fps=30,scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920
 SEGS = [("a3.jpg", 0, 3, "BERKERJAYA", "💼", "Coach Herbalife", 1330),
         ("a5", 9.6, 2, "SPEAKER", "🎤", "kongsi ilmu atas pentas", 1330),
         ("a1", 0.3, 2, "COACH WORKOUT", "💪", "kelas khas wanita", 1330),
-        ("a2", 3.0, 2, "TOK MAMA", "👵", "cucu kesayangan", 1400),
-        ("a4", 2.4, 2, "TRAVEL", "✈️", "bercuti ke Osaka", 1330)]
+        ("a2", 3.0, 2, "TOK MAMA", "👵", "cucu kesayangan", 430),
+        ("a4", 2.4, 2, "TRAVEL", "✈️", "bercuti ke Osaka", 430)]
 HOOK = [stext("Orang tanya", F(PF, 86), WHITE, 3), row([stext("SAYA KERJA APA?", F(BLK, 88), YEL, 5), emoji("🤔", 84)]), None, pill("Ni buktinya", F(BLK, 50), WHITE, HOT, icon="👇")]
 LAB = []
 for i, (_, _, _, big, em, sub, _) in enumerate(SEGS):
@@ -92,6 +92,10 @@ for si, (f, ss, bars, big, em, sub, ty) in enumerate(SEGS):
         if k >= nf: break
         t = n / FPS; lt = t - t0
         if f == "a1": fr = blur_faces(fr, k)
+        if f == "a2":  # sorok teks asal klip ("mashaAllah Tabarakallah cucu tokmama") — label TOK MAMA diletak di situ
+            fr = fr.copy(); reg = fr[280:450, 120:960]; bl = cv2.GaussianBlur(reg, (0, 0), 28)
+            mk = np.zeros(reg.shape[:2], np.float32); cv2.rectangle(mk, (30, 20), (810, 150), 1, -1); mk = cv2.GaussianBlur(mk, (0, 0), 14)[..., None]
+            fr[280:450, 120:960] = (reg * (1 - mk) + bl * mk).astype(np.uint8)
         img = Image.fromarray(np.ascontiguousarray(fr)).convert("RGBA")
         bt = (t % B) / B; z = 1 + 0.02 * math.exp(-bt * 5)
         if si > 0: z += 0.2 * (1 - ease(lt / 0.3))
