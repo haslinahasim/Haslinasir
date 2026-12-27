@@ -53,7 +53,8 @@ LAB = []
 for i, (_, _, _, big, em, sub, _) in enumerate(SEGS):
     LAB.append([pill(f"BUKTI #{i + 1}", F(BLK, 40), DARK, GOLD), row([emoji(em, 104), stext(big, F(BLK, 112 if len(big) < 10 else 96), WHITE, 5)]), stext(sub, F(PF, 64), CREAM, 3)])
 END = [stext("Jadi, kerja saya apa?", F(PF, 80), WHITE, 3), row([stext("SEMUA NI LA!", F(BLK, 120), YEL, 6), emoji("😎", 110)]),
-       pill("Coach Haslina", F(BLK, 46), DARK, WHITE, icon="💛")]
+       pill("Coach Haslina", F(BLK, 46), DARK, WHITE, icon="💛"),
+       stext("Berminat jadi sebahagian TEAM saya?", F(BLK, 52), WHITE, 4), pill("DM saya! Jom bincang GROWTH 2027", F(BLK, 44), WHITE, HOT, icon="🚀")]
 PHOTO = Image.open("a3.jpg").convert("RGB").resize((W, H), Image.LANCZOS)
 def photo_frames(dur):
     for k in range(int(dur * FPS) + 8):
@@ -79,7 +80,7 @@ def zoom(im, z):
     if z <= 1.001: return im
     cw, ch = W / z, H / z; x0 = (W - cw) / 2; y0 = (H - ch) / 2
     return im.transform((W, H), Image.EXTENT, (x0, y0, x0 + cw, y0 + ch), Image.BILINEAR)
-END_D = 2.5 * BAR; TOT = sum(s[2] for s in SEGS) * BAR + END_D
+END_D = 4 * BAR; TOT = sum(s[2] for s in SEGS) * BAR + END_D
 enc = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", "music_rancak.wav",
     "-filter_complex", f"[1:a]atrim=0:{TOT:.3f},afade=t=out:st={TOT - 1.5:.3f}:d=1.5[a]", "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-crf", "19", "-preset", "medium",
     "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", "reel-kerja-apa.mp4"], stdin=subprocess.PIPE)
@@ -113,12 +114,13 @@ bg = montage[-1].filter(ImageFilter.GaussianBlur(24)); bg.alpha_composite(Image.
 thumbs = []
 for i, m in enumerate(montage):
     th = m.convert("RGB").resize((216, 384), Image.LANCZOS); card = Image.new("RGBA", (236, 404), (255, 255, 255, 255)); card.paste(th, (10, 10)); thumbs.append(card)
-POS = [(170, 1290, -8), (350, 1330, 5), (530, 1280, -3), (710, 1335, 7), (890, 1290, -6)]
+POS = [(170, 1370, -8), (350, 1400, 5), (530, 1360, -3), (710, 1405, 7), (890, 1370, -6)]
 for k in range(int(round(TOT * FPS)) - n):
     lt = k / FPS; t = (n + k) / FPS; bt = (t % B) / B; img = bg.copy()
     for i, (x, y, r) in enumerate(POS):
         ta = 0.1 + i * B / 2; paste(img, thumbs[i], x - 30, y, ease((lt - ta) / 0.15), back((lt - ta) / 0.3) * 0.82, rot=r)
     paste(img, END[0], CX, 640, ease(lt / 0.2)); paste(img, END[1], CX, 770, ease((lt - 0.4) / 0.2), back((lt - 0.4) / 0.35) * (1 + 0.03 * math.exp(-bt * 5)))
     paste(img, END[2], CX, 900, ease((lt - 0.8) / 0.2))
+    paste(img, END[3], CX, 1030, ease((lt - 2.0) / 0.2), back((lt - 2.0) / 0.35)); paste(img, END[4], CX, 1135, ease((lt - 2.4) / 0.2), back((lt - 2.4) / 0.35) * (1 + 0.03 * math.exp(-bt * 5)))
     enc.stdin.write(img.convert("RGB").tobytes())
 enc.stdin.close(); enc.wait(); print("done", TOT)
