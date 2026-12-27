@@ -12,8 +12,8 @@ F = lambda p, s: ImageFont.truetype(p, s); CX = (W - 60) / 2
 HOT, WHITE, DARK, YEL, MINT = (255, 70, 150), (255, 255, 255), (30, 12, 24), (255, 214, 10), (90, 230, 190)
 FACES = json.load(open("faces.json"))
 sess = ort.InferenceSession("/root/easy-edit/models/modnet.onnx"); INP = sess.get_inputs()[0].name
-KEEP = {2: lambda cx, cy: cx < 620 and cy < 560, 8: lambda cx, cy: cx < 620 and cy < 560,
-        4: lambda cx, cy: 440 < cx < 640 and 470 < cy < 610, 9: lambda cx, cy: cx > 560}
+KEEP = {3: lambda cx, cy: cx < 620 and cy < 560, 9: lambda cx, cy: cx < 620 and cy < 560,
+        5: lambda cx, cy: 440 < cx < 640 and 470 < cy < 610, 10: lambda cx, cy: cx > 560}
 ease = lambda v: 1 - (1 - min(max(v, 0), 1)) ** 3
 def back(v):
     v = min(max(v, 0), 1); c = 1.8; return 1 + (c + 1) * (v - 1) ** 3 + c * (v - 1) ** 2
@@ -45,16 +45,18 @@ def row(parts):  # gabung [(img),..] mendatar
     return im
 # ---------- aset teks
 TITLE = [stext("PRIVATE", F(BLK, 150), HOT, 6), stext("LADIES WORKOUT", F(BLK, 96), WHITE, 5), pill("INTAKE BARU DIBUKA!", F(BLK, 50), DARK, YEL, icon="🎉")]
+LOC = pill("KLTS Gombak", F(BLK, 46), DARK, WHITE, icon="📍")
 TAG = pill("INTAKE BARU DIBUKA", F(BLK, 34), WHITE, HOT, 30)
-TX = {1: [stext("Ready?", F(BLK, 80), YEL), row([stext("JOM WORKOUT!", F(BLK, 104), WHITE), emoji("🔥", 100)])],
-      2: [stext("KHAS WANITA", F(BLK, 104), WHITE), row([stext("SAHAJA", F(BLK, 120), HOT), emoji("🧕", 110)])],
-      3: [stext("Workout", F(BLK, 80), YEL), row([stext("BERKUMPULAN", F(BLK, 104), WHITE), emoji("👭", 96)]), pill("lagi ramai, lagi seronok!", F(BLK, 40), DARK, MINT)],
-      4: [row([stext("Angkat dumbbell!", F(BLK, 86), WHITE), emoji("🏋️", 86)])],
-      5: [row([stext("Peluh =", F(BLK, 86), WHITE), stext("SERONOK", F(BLK, 104), YEL), emoji("💦", 90)])],
-      6: [stext("Ruang PRIVATE", F(BLK, 96), WHITE), row([stext("& selesa", F(BLK, 96), MINT), emoji("✨", 90)])],
-      7: [stext("Semangat", F(BLK, 86), WHITE), row([stext("SAMPAI HABIS!", F(BLK, 100), HOT), emoji("💪", 96)])],
-      8: [row([stext("Tag kawan workout", F(BLK, 76), WHITE), emoji("👭", 80)]), pill("@kawan_anda", F(BLK, 48), WHITE, HOT, icon="👉")],
-      9: [row([stext("Siapa nak join?", F(BLK, 92), WHITE), emoji("✋", 90)])]}
+TX = {1: [stext("Jom masuk!", F(BLK, 100), WHITE), row([emoji("🚪", 80), stext("terus workout", F(BLK, 70), YEL)])],
+      2: [stext("Mana orang", F(BLK, 90), WHITE), row([stext("GOMBAK?", F(BLK, 130), YEL), emoji("🙋", 110)])],
+      3: [stext("KHAS WANITA", F(BLK, 104), WHITE), row([stext("SAHAJA", F(BLK, 120), HOT), emoji("🧕", 110)])],
+      4: [stext("Workout", F(BLK, 80), YEL), row([stext("BERKUMPULAN", F(BLK, 104), WHITE), emoji("👭", 96)]), pill("lagi ramai, lagi seronok!", F(BLK, 40), DARK, MINT)],
+      5: [row([stext("Angkat dumbbell!", F(BLK, 86), WHITE), emoji("🏋️", 86)])],
+      6: [row([stext("Peluh =", F(BLK, 86), WHITE), stext("SERONOK", F(BLK, 104), YEL), emoji("💦", 90)])],
+      7: [stext("Ruang PRIVATE", F(BLK, 96), WHITE), row([stext("& selesa", F(BLK, 96), MINT), emoji("✨", 90)])],
+      8: [stext("Semangat", F(BLK, 86), WHITE), row([stext("SAMPAI HABIS!", F(BLK, 100), HOT), emoji("💪", 96)])],
+      9: [row([stext("Tag kawan workout", F(BLK, 76), WHITE), emoji("👭", 80)]), pill("@kawan_anda", F(BLK, 48), WHITE, HOT, icon="👉")],
+      10: [row([stext("Siapa nak join?", F(BLK, 92), WHITE), emoji("✋", 90)])]}
 HAND = emoji("🙋", 96)
 END = [stext("INTAKE BARU", F(BLK, 120), WHITE, 6), row([stext("DIBUKA SEKARANG!", F(BLK, 84), YEL), emoji("🎉", 84)]),
        pill("PRIVATE LADIES WORKOUT", F(BLK, 44), DARK, WHITE, icon="🧕"), pill("Berminat? DM saya!", F(BLK, 58), WHITE, HOT, 50)]
@@ -70,8 +72,8 @@ def privacy(rgb, si, k, mod):
     out = out.copy()
     for x, y, w, h, sc in boxes:
         cx, cy = x + w / 2, y + h / 2
-        if si in KEEP and KEEP[si](cx, cy): continue
-        if si in (5, 7) and cy > 1100: continue  # kesan palsu di kaki
+        if IDS[si] in KEEP and KEEP[IDS[si]](cx, cy): continue
+        if IDS[si] in (6, 8) and cy > 1100: continue  # kesan palsu di kaki
         s = max(w, h) * 1.9; x0, y0, x1, y1 = int(max(0, cx - s / 2)), int(max(0, cy - s * 0.55)), int(min(W, cx + s / 2)), int(min(H, cy + s / 2))
         if x1 - x0 < 4 or y1 - y0 < 4: continue
         reg = out[y0:y1, x0:x1]; bl = cv2.GaussianBlur(cv2.resize(cv2.resize(reg, (6, 6), interpolation=cv2.INTER_AREA), (x1 - x0, y1 - y0)), (0, 0), s / 10)
@@ -94,7 +96,7 @@ enc = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", 
     "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", "reel-private-ladies-workout-intake.mp4"], stdin=subprocess.PIPE)
 n = 0; last = None; t0 = 0.0
 for si, (f, ss, bars, kab, mod) in enumerate(SEGS):
-    dur = bars * BAR; nf = int(round((t0 + dur) * FPS)) - n
+    cid = IDS[si]; dur = bars * BAR; nf = int(round((t0 + dur) * FPS)) - n
     for k, fr in enumerate(frames(f, ss, dur + 0.2)):
         if k >= nf: break
         t = n / FPS; lt = t - t0
@@ -106,18 +108,20 @@ for si, (f, ss, bars, kab, mod) in enumerate(SEGS):
         if si > 0 and lt < 0.12: img.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(200 * (1 - lt / 0.12)))))
         last = img.copy()
         if si == 0:
-            paste(img, TITLE[0], CX, 420, 1, 1 + 0.02 * math.sin(t * 6)); paste(img, TITLE[1], CX, 560); paste(img, TITLE[2], CX, 700, 1, 1 + 0.03 * math.exp(-bt * 5))
+            paste(img, TITLE[0], CX, 420, 1, 1 + 0.02 * math.sin(t * 6)); paste(img, TITLE[1], CX, 560); paste(img, TITLE[2], CX, 700, 1, 1 + 0.03 * math.exp(-bt * 5)); paste(img, LOC, CX, 830)
         else:
             paste(img, TAG, CX, 300, 1); d = ImageDraw.Draw(img)
             if int(t * 2) % 2 == 0: d.ellipse([CX - TAG.width / 2 + 22, 288, CX - TAG.width / 2 + 40, 306], fill=WHITE)
-            items = TX[si]; ys = {1: [1290, 1420], 2: [1290, 1420], 3: [1250, 1370, 1490], 4: [1300], 5: [1380], 6: [1300, 1420], 7: [1290, 1420], 8: [1300, 1440], 9: [1300]}[si]
+            if cid == 2: paste(img, LOC, CX, 1550, ease((lt - 1.2) / 0.2), back((lt - 1.2) / 0.3))
+            if cid == 1: paste(img, LOC, CX, 1540, ease((lt - 0.6) / 0.2), back((lt - 0.6) / 0.3))
+            items = TX[cid]; ys = {1: [1300, 1420], 2: [1180, 1310], 3: [1290, 1420], 4: [1250, 1370, 1490], 5: [1300], 6: [1380], 7: [1300, 1420], 8: [1290, 1420], 9: [1300, 1440], 10: [1300]}[cid]
             for j, (im_, y) in enumerate(zip(items, ys)):
                 ta = 0.15 + j * B; paste(img, im_, CX, y + 30 * (1 - ease((lt - ta) / 0.25)), ease((lt - ta) / 0.2), back((lt - ta) / 0.35) * (1 + 0.025 * math.exp(-bt * 5)))
-            if si == 4:  # kaunter rep ikut beat
+            if cid == 5:  # kaunter rep ikut beat
                 cnt = min(8, int(lt / B) + 1); c = Image.new("RGBA", (220, 220), (0, 0, 0, 0)); cd = ImageDraw.Draw(c)
                 cd.ellipse([10, 10, 210, 210], fill=HOT, outline=WHITE, width=8); cd.text((110, 108), str(cnt), font=F(BLK, 120), fill=WHITE, anchor="mm")
                 paste(img, c, CX, 1460, 1, back(bt / 0.4)); paste(img, stext("REP", F(BLK, 40), YEL, 3), CX + 150, 1390)
-            if si == 9:
+            if cid in (10, 2):
                 for j in range(5):
                     ta = 0.6 + j * B; paste(img, HAND, CX - 320 + 160 * j, 1450, ease((lt - ta) / 0.15), back((lt - ta) / 0.3), rot=8 * math.sin(t * 8 + j))
         enc.stdin.write(img.convert("RGB").tobytes()); n += 1
@@ -126,6 +130,6 @@ blur = last.filter(ImageFilter.GaussianBlur(22)); blur.alpha_composite(Image.new
 for k in range(int(round(TOT * FPS)) - n):
     lt = k / FPS; t = (n + k) / FPS; bt = (t % B) / B; img = blur.copy()
     paste(img, END[0], CX, 760, ease(lt / 0.2), back(lt / 0.35)); paste(img, END[1], CX, 890, ease((lt - 0.3) / 0.2), back((lt - 0.3) / 0.35))
-    paste(img, END[2], CX, 1020, ease((lt - 0.7) / 0.2)); paste(img, END[3], CX, 1170, ease((lt - 1.1) / 0.2), back((lt - 1.1) / 0.35) * (1 + 0.03 * math.exp(-bt * 5)))
+    paste(img, END[2], CX, 1010, ease((lt - 0.7) / 0.2)); paste(img, LOC, CX, 1110, ease((lt - 0.9) / 0.2)); paste(img, END[3], CX, 1240, ease((lt - 1.1) / 0.2), back((lt - 1.1) / 0.35) * (1 + 0.03 * math.exp(-bt * 5)))
     enc.stdin.write(img.convert("RGB").tobytes())
 enc.stdin.close(); enc.wait(); print("done", TOT)
