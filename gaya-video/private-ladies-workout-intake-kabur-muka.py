@@ -50,7 +50,7 @@ TAG = pill("INTAKE BARU DIBUKA", F(BLK, 34), WHITE, HOT, 30)
 TX = {1: [stext("Jom masuk!", F(BLK, 100), WHITE), row([emoji("🚪", 80), stext("terus workout", F(BLK, 70), YEL)])],
       2: [stext("Mana orang", F(BLK, 90), WHITE), row([stext("GOMBAK?", F(BLK, 130), YEL), emoji("🙋", 110)])],
       3: [stext("KHAS WANITA", F(BLK, 104), WHITE), row([stext("SAHAJA", F(BLK, 120), HOT), emoji("🧕", 110)])],
-      4: [stext("Workout", F(BLK, 80), YEL), row([stext("BERKUMPULAN", F(BLK, 104), WHITE), emoji("👭", 96)]), pill("lagi ramai, lagi seronok!", F(BLK, 40), DARK, MINT)],
+      4: [pill("LIMITED SLOT", F(BLK, 56), WHITE, HOT, icon="⏳"), row([stext("Tak ramai", F(BLK, 96), WHITE), emoji("👭", 90)]), pill("satu kelas, lebih FOKUS!", F(BLK, 46), DARK, MINT, icon="🎯")],
       5: [row([stext("Angkat dumbbell!", F(BLK, 86), WHITE), emoji("🏋️", 86)])],
       6: [row([stext("Peluh =", F(BLK, 86), WHITE), stext("SERONOK", F(BLK, 104), YEL), emoji("💦", 90)])],
       7: [stext("Ruang PRIVATE", F(BLK, 96), WHITE), row([stext("& selesa", F(BLK, 96), MINT), emoji("✨", 90)])],
