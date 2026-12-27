@@ -1,5 +1,5 @@
 """6 sebab berat tak turun walau dah kontrol makan & bersenam — brown aesthetic, senarai bernombor dengan gambar sebenar + suara AI CH (ElevenLabs v3).
-img/: Kerepek, Dessert (gambar-makanan-almari), Senaman (gambar-senaman/3), NasiKandar (gambar-makanan), Karipap (gambar-kuih), Air (gambar-sayur/Air Kosong); Komuniti & ch = crop gambar event Herbalife klien (tidak di-commit).
+img/: Kerepek, Dessert (gambar-makanan-almari), Senaman (gambar-senaman/3), NasiKandar (gambar-makanan), Karipap (gambar-kuih), Air (gambar-sayur/Air Kosong); Komuniti = crop gambar group komuniti klien (klien: "last tu"), ch = crop gambar event Herbalife klien (tidak di-commit).
 Ayat ikut skrip klien (diringkaskan sedikit). CTA DM CANTIK."""
 import json, os, subprocess, numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
