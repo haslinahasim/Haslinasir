@@ -51,7 +51,7 @@ SEGS = [("a3.jpg", 0, 3, "BERKERJAYA", "💼", "Coach Herbalife", 1330),
 HOOK = [stext("Orang tanya", F(PF, 86), WHITE, 3), row([stext("SAYA KERJA APA?", F(BLK, 88), YEL, 5), emoji("🤔", 84)]), None, pill("Ni buktinya", F(BLK, 50), WHITE, HOT, icon="👇")]
 LAB = []
 for i, (_, _, _, big, em, sub, _) in enumerate(SEGS):
-    LAB.append([pill(f"BUKTI #{i + 1}", F(BLK, 40), DARK, GOLD), row([emoji(em, 104), stext(big, F(BLK, 112 if len(big) < 10 else 96), WHITE, 5)]), stext(sub, F(PF, 64), CREAM, 3)])
+    LAB.append([pill("KERJA " + ["PERTAMA", "KEDUA", "KETIGA", "KEEMPAT", "KELIMA"][i], F(BLK, 40), DARK, GOLD), row([emoji(em, 104), stext(big, F(BLK, 112 if len(big) < 10 else 96), WHITE, 5)]), stext(sub, F(PF, 64), CREAM, 3)])
 END = [stext("Jadi, kerja saya apa?", F(PF, 80), WHITE, 3), row([stext("SEMUA NI LA!", F(BLK, 120), YEL, 6), emoji("😎", 110)]),
        pill("Coach Haslina", F(BLK, 46), DARK, WHITE, icon="💛"),
        stext("Berminat jadi sebahagian TEAM saya?", F(BLK, 52), WHITE, 4), pill("DM saya! Jom bincang GROWTH 2027", F(BLK, 44), WHITE, HOT, icon="🚀")]
@@ -105,7 +105,7 @@ for si, (f, ss, bars, big, em, sub, ty) in enumerate(SEGS):
         if si == 0 and lt < la:  # hook penuh pada frame 0
             out = ease((lt - (la - 0.25)) / 0.25)
             a = 1 - out
-            paste(img, HOOK[0], CX, 360, a); paste(img, HOOK[1], CX, 470, a, 1 + 0.03 * math.exp(-bt * 5));             paste(img, HOOK[3], CX, 1330, a, 1 + 0.04 * math.exp(-bt * 5))
+            paste(img, HOOK[0], CX, 360, a); paste(img, HOOK[1], CX, 470, a, 1 + 0.03 * math.exp(-bt * 5))
         else:
             l = lt - la; L = LAB[si]
             paste(img, L[0], CX, ty - 120, ease(l / 0.15), back(l / 0.3))
