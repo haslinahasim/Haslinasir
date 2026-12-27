@@ -46,9 +46,9 @@ LOC = pill("KLTS Gombak", F(BLK, 46), DARK, WHITE, icon="📍")
 TX = [[stext("PRIVATE", F(BLK, 150), HOT, 6), stext("LADIES WORKOUT", F(BLK, 92), WHITE, 5), LOC],
       [stext("KHAS WANITA", F(BLK, 100), WHITE), row([stext("SAHAJA", F(BLK, 116), HOT), emoji("🧕", 104)])],
       [stext("Workout", F(BLK, 80), YEL), row([stext("SERONOK!", F(BLK, 116), WHITE), emoji("🔥", 104)])],
-      [stext("Boxing", F(BLK, 80), YEL), row([stext("PUN ADA!", F(BLK, 116), WHITE), emoji("🥊", 104)])],
+      [row([stext("Pemalu? Introvert?", F(BLK, 76), WHITE), emoji("🙈", 76)]), stext("Suka senam tapi TAK PANDAI?", F(BLK, 58), YEL), pill("Kelas ni untuk anda!", F(BLK, 50), WHITE, HOT, icon="💕")],
       [stext("Berminat?", F(BLK, 96), WHITE), pill("DM saya!", F(BLK, 64), WHITE, HOT, 60), LOC]]
-YS = [[1250, 1370, 1480], [1300, 1430], [1300, 1430], [1300, 1430], [1250, 1380, 1490]]
+YS = [[1250, 1370, 1480], [1300, 1430], [1300, 1430], [1250, 1360, 1470], [1250, 1380, 1490]]
 def blur_faces(out, k, mode):
     out = out.copy()
     for x, y, w, h, sc in [b for j in range(max(0, k - 6), min(len(FACES), k + 7)) for b in FACES[j]]:
