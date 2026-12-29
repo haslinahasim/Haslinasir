@@ -11,11 +11,10 @@ P = [("3X","Formula 1","Nutritional Shake",130.58,23.95,"f1-group.png","max-widt
 ("1X","Multivitamin","&amp; Minerals",89.18,19.95,"pc-3115.png","height:78%"),
 ("1X","Calcium Plus","Tablet",54.39,10.25,"pc-0020.png","height:78%"),
 ("1X","TC Formula","Tablet",167.48,32.95,"pc-0077.png","height:78%"),
-("1X","TurmeriX","336mg Kapsul",121.32,22.30,"pc-218K.png","height:80%"),
-("1X","Omega 3","Fish Oil",128.83,25.75,"pc-0065.png","height:72%"),
+("2X","Omega 3","Fish Oil",128.83,25.75,"pc-0065.png","height:72%"),
 ("1X","Collagen Plus","Powder",229.13,43.55,"pc-0056.png","height:62%"),
 ("1X","Niteworks","Powder Mix",259.66,48.75,"pc-3150.png","height:64%")]
-RETAIL, TOT, VP = 4594.42, 2837.87, 525.90
+RETAIL, TOT, VP = 4606.62, 2845.38, 529.35
 assert abs(sum(int(q[:-1])*u for q,_,_,u,_,_,_ in P) - TOT) < .01
 assert abs(sum(int(q[:-1])*v for q,_,_,_,v,_,_ in P) - VP) < .01
 f = lambda x: f'{x:,.2f}'
@@ -28,10 +27,10 @@ extra = '''.st{width:1080px;height:1920px;padding:40px 40px 26px}
 .st .card{min-height:0}.st .ph{flex:1;min-height:0}.st .ph img{max-height:92%;max-width:92%}
 .st .b{padding:10px 14px 12px}.st .b h3{font-size:25px}.st .b .s{font-size:15px}.st .b hr{margin:7px 0 6px}.st .b .u{font-size:16px}.st .b .t{font-size:27px}
 .st .q{font-size:22px;left:10px;top:10px}.st .vp{font-size:17px;padding:3px 9px;top:10px;right:10px}
-.st .price{grid-column:2/5;padding:22px 26px;display:flex;flex-direction:column;justify-content:center}
+.st .price{grid-column:1/5;padding:22px 26px;display:flex;flex-direction:column;justify-content:center}
 .st .price .r0{font-size:22px;padding:8px 16px;margin-bottom:12px}.st .price .r0 b{font-size:34px}
 .st .price .r1{font-size:22px;padding-bottom:10px}.st .price .rt{font-size:34px}
-.st .price .r2{font-size:24px;padding:10px 0}.st .price .r2 b{font-size:72px}
+.st .price .r2{font-size:24px;padding:10px 0}.st .price .r2 b{font-size:80px}
 .st .jimat{font-size:32px;padding:10px}.st .su{font-size:17px;margin-top:10px;color:#c9c9cd}
 .st .fine{font-size:14px;text-align:center;margin-top:14px}'''
 body = f'''<div class="poster st"><div class="head"><img class="w" src="../vip-35/img/logo-wdt.png"><div class="team">TEAM POWERFIT MALAYSIA</div><img class="hl" src="../vip-35/img/logo-herbalife.png"></div>
