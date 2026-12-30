@@ -54,19 +54,22 @@ P = {  # key: (name, size, image, label-based lines, how to use)
 ORDER = ['f1', 'f3', 'tea', 'aloe', 'omega']
 
 # 1 cover
-lineup = ''.join(f'<img src="img/{P[k][2]}" style="height:{ {"f1":500,"f3":250,"tea":215,"aloe":500,"omega":175}[k] }px;flex:none;filter:drop-shadow(0 18px 18px rgba(60,35,15,.28))">' for k in ORDER)
-add(f'''<div style="position:absolute;left:0;right:0;top:0;height:1000px;background:radial-gradient(ellipse at 50% 60%,#fff 0,#F1E4D0 70%,#E8D6BC 100%)"></div>
-<img src="img/tpfm.png" style="position:absolute;left:70px;top:60px;height:110px">
-<div style="position:absolute;right:70px;top:80px;background:#8B5A2B;color:#fff;font-weight:700;letter-spacing:3px;font-size:29px;padding:12px 26px;border-radius:30px">PANDUAN PESERTA</div>
-<div style="position:absolute;left:40px;right:40px;top:200px;height:760px;display:flex;gap:14px;align-items:flex-end;justify-content:center">{lineup}</div>
-<div style="position:absolute;left:0;right:0;top:1000px;bottom:0;background:#2E1C14"></div>
-<div style="position:absolute;left:70px;right:70px;top:1060px;color:#F7F0E5">
- <div style="letter-spacing:6px;font-weight:600;font-size:31px;color:#D9B98A">TEAM POWERFIT MALAYSIA</div>
- <div class="pf" style="font-size:140px;line-height:1;margin-top:14px">Turbo Liquid</div>
- <div class="pf" style="font-size:64px;font-style:italic;color:#D9B98A;margin-top:6px">Program</div>
- <div style="font-size:32px;margin-top:22px;line-height:1.45">Panduan lengkap: isi set, kenali produk, sukatan, jadual 5 hidangan sehari &amp; tips.</div>
- <div style="display:flex;gap:16px;margin-top:30px"><span class="badge o">5 <small>hidangan sehari</small></span><span class="badge g">5 <small>produk Herbalife</small></span><span class="badge" style="background:#F7F0E5;color:#2E1C14">100% <small>minuman</small></span></div>
-</div>''', '')
+lineup = ''.join(f'<img src="img/{P[k][2]}" style="height:{ {"f1":600,"f3":300,"tea":258,"aloe":600,"omega":210}[k] }px;flex:none;filter:drop-shadow(0 20px 20px rgba(60,35,15,.3))">' for k in ORDER)
+add(f'''<div style="position:absolute;inset:0;background:radial-gradient(ellipse at 50% 68%,#fff 0,#F1E4D0 55%,#E3CDAE 100%)"></div>
+<div style="position:absolute;left:0;right:0;top:0;height:720px;background:#2E1C14;border-radius:0 0 80px 80px"></div>
+<img src="img/tpfm.png" style="position:absolute;left:70px;top:56px;height:120px;background:#F7F0E5;border-radius:24px;padding:8px">
+<div style="position:absolute;right:70px;top:84px;background:#B07A3A;color:#fff;font-weight:800;letter-spacing:3px;font-size:30px;padding:14px 30px;border-radius:40px">PANDUAN PESERTA</div>
+<div style="position:absolute;left:0;right:0;top:215px;text-align:center;color:#F7F0E5">
+ <div style="letter-spacing:8px;font-weight:700;font-size:32px;color:#D9B98A">TEAM POWERFIT MALAYSIA</div>
+ <div style="font-weight:800;font-size:200px;line-height:.95;margin-top:18px;letter-spacing:4px">TURBO</div>
+ <div style="font-weight:800;font-size:200px;line-height:.95;letter-spacing:4px;color:#E0B36A">LIQUID</div></div>
+<div style="position:absolute;left:50%;top:680px;transform:translateX(-50%);background:#4F7A3D;color:#fff;font-weight:800;font-size:44px;letter-spacing:10px;padding:16px 56px;border-radius:50px;white-space:nowrap;box-shadow:0 10px 24px rgba(0,0,0,.2)">PROGRAM</div>
+<div style="position:absolute;left:30px;right:30px;top:800px;height:640px;display:flex;gap:16px;align-items:flex-end;justify-content:center">{lineup}</div>
+<div style="position:absolute;left:70px;right:70px;top:1480px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center">
+ <div style="background:#B07A3A;color:#fff;border-radius:28px;padding:18px 10px"><div style="font-weight:800;font-size:64px;line-height:1">5</div><div style="font-weight:700;font-size:28px">shake sehari</div></div>
+ <div style="background:#4F7A3D;color:#fff;border-radius:28px;padding:18px 10px"><div style="font-weight:800;font-size:64px;line-height:1">5</div><div style="font-weight:700;font-size:28px">produk Herbalife</div></div>
+ <div style="background:#2E1C14;color:#F7F0E5;border-radius:28px;padding:18px 10px"><div style="font-weight:800;font-size:64px;line-height:1">100%</div><div style="font-weight:700;font-size:28px">minuman</div></div></div>
+''', 'COVER')
 
 # 2 sebelum mula
 add(head('INFO PESERTA', 'Apa Itu Turbo Liquid?', 'Program pemakanan berasaskan minuman — semua hidangan harian diganti dengan shake &amp; minuman Herbalife, dengan bimbingan coach.') + '''
@@ -169,7 +172,7 @@ add('''<div style="position:absolute;inset:0;background:#2E1C14"></div>
  <div style="letter-spacing:8px;font-size:31px;margin-top:120px;color:#D9B98A">LOOK GREAT · FEEL GREAT · BE GREAT</div></div>''', '')
 
 for n, (b, s) in enumerate(pages, 1):
-    top = f'<div class="top"><span>{E(s)}</span><img src="img/tpfm.png"></div>' if s else ''
-    foot = f'<div class="foot" style="{"color:#D9B98A;border-color:#5a4030" if not s else ""}"><span>#TEAMPOWERFITMALAYSIA</span><span>{CODE}</span><span>{n:02d}</span></div>'
+    top = f'<div class="top"><span>{E(s)}</span><img src="img/tpfm.png"></div>' if s and s!='COVER' else ''
+    foot = '' if s=='COVER' else f'<div class="foot" style="{"color:#D9B98A;border-color:#5a4030" if not s else ""}"><span>#TEAMPOWERFITMALAYSIA</span><span>{CODE}</span><span>{n:02d}</span></div>'
     open(os.path.join(OUT, f'p-{n:02d}.html'), 'w').write(f'<!DOCTYPE html><html lang="ms"><head><meta charset="utf-8">{FONTS}<style>{CSS}</style></head><body><div class="poster">{top}{b}{foot}</div></body></html>')
 print(len(pages), 'pages')
