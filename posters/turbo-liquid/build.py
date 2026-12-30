@@ -23,7 +23,7 @@ ul.c li:before{content:'✓';position:absolute;left:0;top:.05em;width:1.1em;heig
 .badge small{font-size:18px;font-weight:500;opacity:.85}.badge.g{background:#4F7A3D}.badge.o{background:#B07A3A}
 .pimg{background:radial-gradient(ellipse at 50% 45%,#fff 0,#F1E7D8 100%);border-radius:22px;display:flex;align-items:center;justify-content:center}
 .pimg img{max-width:84%;max-height:84%;filter:drop-shadow(0 12px 14px rgba(60,35,15,.22))}
-.pimg img[src$="pc-0065.png"]{max-height:58%}.pimg img[src$="pc-0105.png"]{max-height:64%}
+.pimg img[src$="f1.png"],.pimg img[src$="pc-0006.png"]{max-height:88%}.pimg img[src$="pc-0065.png"]{max-height:58%}.pimg img[src$="pc-0105.png"]{max-height:64%}
 .dark{background:#2E1C14;color:#F7F0E5;border-radius:28px}
 .num{display:inline-flex;width:1.5em;height:1.5em;border-radius:50%;background:#B07A3A;color:#fff;font-weight:800;align-items:center;justify-content:center;font-size:.8em;flex:none}
 .fine{font-size:16px;color:#6A4A32;line-height:1.4}
@@ -35,7 +35,7 @@ def head(tag, title, sub=''):
     return f'<div class="h1"><span class="tag">{tag}</span><h1>{title}</h1>{f"<p>{sub}</p>" if sub else ""}</div>'
 
 P = {  # key: (name, size, image, label-based lines, how to use)
- 'f1': ('Formula 1 Shake', '550g · 6 perisa', 'f1-group.png',
+ 'f1': ('Formula 1 Shake', '550g · 6 perisa', 'f1.png',
         ['Shake berkhasiat dengan protein, vitamin &amp; mineral', '24 vitamin &amp; mineral dalam setiap hidangan', 'Sesuai vegetarian &amp; bebas gluten', '6 perisa boleh pilih ikut citarasa'],
         'Asas setiap shake — 5 kali sehari'),
  'f3': ('Formula 3 Protein', 'Blended Soy &amp; Whey · 240g', 'pc-0242.png',
@@ -54,11 +54,11 @@ P = {  # key: (name, size, image, label-based lines, how to use)
 ORDER = ['f1', 'f3', 'tea', 'aloe', 'omega']
 
 # 1 cover
-lineup = ''.join(f'<div style="flex:{1.5 if k=="f1" else 1};height:100%;display:flex;align-items:flex-end;justify-content:center"><img src="img/{P[k][2]}" style="max-width:100%;max-height:{ {"f1":92,"f3":58,"tea":36,"aloe":100,"omega":28}[k] }%;filter:drop-shadow(0 18px 18px rgba(60,35,15,.28))"></div>' for k in ORDER)
+lineup = ''.join(f'<img src="img/{P[k][2]}" style="height:{ {"f1":500,"f3":250,"tea":215,"aloe":500,"omega":175}[k] }px;flex:none;filter:drop-shadow(0 18px 18px rgba(60,35,15,.28))">' for k in ORDER)
 add(f'''<div style="position:absolute;left:0;right:0;top:0;height:1000px;background:radial-gradient(ellipse at 50% 60%,#fff 0,#F1E4D0 70%,#E8D6BC 100%)"></div>
 <img src="img/tpfm.png" style="position:absolute;left:70px;top:60px;height:110px">
 <div style="position:absolute;right:70px;top:80px;background:#8B5A2B;color:#fff;font-weight:700;letter-spacing:3px;font-size:22px;padding:12px 26px;border-radius:30px">PANDUAN PESERTA</div>
-<div style="position:absolute;left:90px;right:90px;top:190px;height:780px;display:flex;gap:22px;align-items:flex-end">{lineup}</div>
+<div style="position:absolute;left:40px;right:40px;top:200px;height:760px;display:flex;gap:14px;align-items:flex-end;justify-content:center">{lineup}</div>
 <div style="position:absolute;left:0;right:0;top:1000px;bottom:0;background:#2E1C14"></div>
 <div style="position:absolute;left:70px;right:70px;top:1060px;color:#F7F0E5">
  <div style="letter-spacing:6px;font-weight:600;font-size:24px;color:#D9B98A">TEAM POWERFIT MALAYSIA</div>
@@ -113,7 +113,7 @@ add(head('KENALI PRODUK', 'Kenali Produk Anda', 'Maklumat ikut label produk Herb
 # 6 sukatan
 meas = [('pc-0006.png', 'Aloe', 'Penutup botol penuh', '"Fullcap" — isi penutup botol Aloe sehingga penuh.'),
         ('pc-0105.png', 'Tea Mix', 'Sudu kecil', 'Hujung kecil sudu Herbalife, sudu rata.'),
-        ('f1-group.png', 'Formula 1', 'Sudu besar', 'Hujung besar sudu Herbalife, sudu rata.'),
+        ('f1.png', 'Formula 1', 'Sudu besar', 'Hujung besar sudu Herbalife, sudu rata.'),
         ('pc-0242.png', 'Formula 3', 'Sudu besar', 'Hujung besar sudu Herbalife, sudu rata.')]
 add(head('SUKATAN', 'Cara Menyukat', 'Sukatan sama setiap hari supaya hasil konsisten.') + f'''
 <div class="ph" style="position:absolute;left:70px;top:400px;width:640px;height:640px"><img src="img/sukatan.png"></div>
@@ -127,12 +127,12 @@ add(head('SUKATAN', 'Cara Menyukat', 'Sukatan sama setiap hari supaya hasil kons
 
 # 7 jadual harian
 SLOT = [('SARAPAN', '7:00 – 9:00 pagi', '#B07A3A', [('pc-0006.png', 'Aloe', '400ml air + 4–5 penutup Aloe'), ('pc-0105.png', 'Tea Mix', '400ml air + 1 sudu kecil Tea Mix'),
-         ('f1-group.png', 'Shake', '400ml air + 4 sudu F1 + 1 sudu F3'), ('pc-0065.png', 'Omega 3', '3 biji')]),
-        ('MINUM PAGI', '10:00 pagi', '#8B5A2B', [('f1-group.png', 'Shake', '400ml air + 5 sudu F1')]),
-        ('TENGAHARI', '1:00 – 3:00 petang', '#4F7A3D', [('f1-group.png', 'Shake', '400ml air + 4 sudu F1 + 1 sudu F3')]),
-        ('MINUM PETANG', '4:00 – 6:00 petang', '#8B5A2B', [('f1-group.png', 'Shake', '400ml air + 5 sudu F1')]),
+         ('f1.png', 'Shake', '400ml air + 4 sudu F1 + 1 sudu F3'), ('pc-0065.png', 'Omega 3', '3 biji')]),
+        ('MINUM PAGI', '10:00 pagi', '#8B5A2B', [('f1.png', 'Shake', '400ml air + 5 sudu F1')]),
+        ('TENGAHARI', '1:00 – 3:00 petang', '#4F7A3D', [('f1.png', 'Shake', '400ml air + 4 sudu F1 + 1 sudu F3')]),
+        ('MINUM PETANG', '4:00 – 6:00 petang', '#8B5A2B', [('f1.png', 'Shake', '400ml air + 5 sudu F1')]),
         ('MALAM', '8:00 – 10:00 malam', '#2E1C14', [('pc-0006.png', 'Aloe', '400ml air + 4–5 penutup Aloe'), ('pc-0105.png', 'Tea Mix', '400ml air + 1 sudu kecil Tea Mix'),
-         ('f1-group.png', 'Shake', '400ml air + 4 sudu F1 + 1 sudu F3'), ('pc-0065.png', 'Omega 3', '3 biji')])]
+         ('f1.png', 'Shake', '400ml air + 4 sudu F1 + 1 sudu F3'), ('pc-0065.png', 'Omega 3', '3 biji')])]
 def slot(t, w, c, items):
     its = ''.join(f'<div style="display:flex;gap:12px;align-items:center;background:#F7F0E5;border-radius:16px;padding:8px 14px 8px 8px"><div class="pimg" style="width:78px;height:78px;flex:none;border-radius:12px"><img src="img/{im}"></div><div style="line-height:1.25"><b style="font-size:24px">{i+1}. {n}</b><div style="font-size:21px">{d}</div></div></div>' for i, (im, n, d) in enumerate(items))
     cols = 2 if len(items) > 1 else 1
@@ -144,7 +144,7 @@ add(head('JADUAL HARIAN', 'Jadual Turbo Liquid', 'Ikut turutan nombor dalam seti
     '<div class="card" style="position:absolute;left:70px;right:70px;bottom:110px;padding:18px 28px;font-size:22px;text-align:center"><b>Pilihan:</b> 1 sudu makan EVCO boleh dicampur dalam shake pagi &amp; malam.</div>', 'JADUAL HARIAN')
 
 # 8 ringkasan + tips
-TOT = [('f1-group.png', '22', 'sudu besar F1'), ('pc-0242.png', '3', 'sudu besar F3'), ('pc-0105.png', '2', 'sudu kecil Tea Mix'),
+TOT = [('f1.png', '22', 'sudu besar F1'), ('pc-0242.png', '3', 'sudu besar F3'), ('pc-0105.png', '2', 'sudu kecil Tea Mix'),
        ('pc-0006.png', '8–10', 'penutup Aloe'), ('pc-0065.png', '6', 'biji Omega 3')]
 TIPS = [('Air kosong', 'Selain minuman program, teruskan minum air kosong sepanjang hari.'),
         ('Shake lebih sedap', 'Guna air sejuk + ais, atau blend supaya lebih pekat &amp; berbuih.'),
