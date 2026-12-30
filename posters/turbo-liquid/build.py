@@ -35,8 +35,8 @@ def head(tag, title, sub=''):
     return f'<div class="h1"><span class="tag">{tag}</span><h1>{title}</h1>{f"<p>{sub}</p>" if sub else ""}</div>'
 
 P = {  # key: (name, size, image, label-based lines, how to use)
- 'f1': ('Formula 1 Shake', '550g · 6 perisa', 'f1.png',
-        ['Shake berkhasiat dengan protein, vitamin &amp; mineral', '24 vitamin &amp; mineral dalam setiap hidangan', 'Sesuai vegetarian &amp; bebas gluten', '6 perisa boleh pilih ikut citarasa'],
+ 'f1': ('Formula 1 Shake', '550g · 7 perisa', 'f1.png',
+        ['Shake berkhasiat dengan protein, vitamin &amp; mineral', '24 vitamin &amp; mineral dalam setiap hidangan', 'Sesuai vegetarian &amp; bebas gluten', '7 perisa boleh pilih ikut citarasa'],
         'Asas setiap shake — 5 kali sehari'),
  'f3': ('Formula 3 Protein', 'Blended Soy &amp; Whey · 240g', 'pc-0242.png',
         ['Campuran protein soya &amp; whey', 'Protein soya: sumber asid amino lengkap', 'Bantu bina &amp; kekalkan otot tanpa lemak', 'Campur terus dalam shake'],
@@ -96,6 +96,16 @@ cards = ''.join(f'''<div class="card" style="padding:22px;display:flex;flex-dire
  <div style="font-size:27px;color:#6A4A32;margin-top:8px">{P[k][1]}</div><div style="font-size:27px;margin-top:10px;color:#4F7A3D;font-weight:700">{P[k][4]}</div></div></div>''' for k in ORDER)
 add(head('ISI SET', 'Apa Dalam Set Anda?', 'Satu set mengandungi 5 produk Herbalife.') +
     f'<div style="position:absolute;left:70px;right:70px;top:390px;display:grid;grid-template-columns:1fr 1fr;gap:20px">{cards}</div>', 'ISI SET')
+
+# 3b perisa shake
+FLV=[('4466','Krim Vanilla','#F3E6C4'),('4468','Smooth Coklat','#E3C9AE'),('4470','Beri Summer','#F4D3DC'),('4462','Krim Banana','#F6EBB0'),
+     ('4465','Cafe Latte','#E8D3BD'),('4467','Cookie Crunch','#E6DCCF'),('1927','Kacang Merah &amp; Barli','#EBCFC6')]
+def fl(sku,n,c): return (f'<div class="card" style="padding:18px;text-align:center"><div style="background:radial-gradient(ellipse at 50% 55%,#fff 0,{c} 100%);border-radius:22px;height:330px;display:flex;align-items:center;justify-content:center">'
+    f'<img src="img/pc-{sku}.png" style="height:88%;filter:drop-shadow(0 12px 12px rgba(60,35,15,.25))"></div><div style="font-weight:800;font-size:31px;margin-top:14px;line-height:1.15">{n}</div></div>')
+add(head('PERISA SHAKE', '7 Perisa Formula 1', 'Pilih perisa kegemaran anda. Boleh tukar-tukar perisa supaya tak jemu.') +
+    f'<div style="position:absolute;left:70px;right:70px;top:460px;display:grid;grid-template-columns:repeat(4,1fr);gap:20px">{"".join(fl(*f) for f in FLV[:4])}</div>'
+    f'<div style="position:absolute;left:210px;right:210px;top:950px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px">{"".join(fl(*f) for f in FLV[4:])}</div>'
+    '<div class="dark" style="position:absolute;left:70px;right:70px;top:1450px;padding:30px 40px;font-size:30px;line-height:1.45;text-align:center"><b style="color:#D9B98A">Semua perisa sukatan sama:</b> 4–5 sudu besar F1 dalam 400ml air. Mengandungi susu &amp; soya.</div>', 'PERISA SHAKE')
 
 # 4-5 kenali produk
 def prow(k):
