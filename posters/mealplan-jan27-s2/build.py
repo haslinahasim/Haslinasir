@@ -10,10 +10,10 @@ E = html.escape
 LUNCH = [
  dict(no=1, days='Hari 1 – 3', img='ayam-masak-merah', name='Ayam Masak Merah Sihat', sub='dengan Nasi Basmathi & Kacang Buncis',
   kcal=530, prot=44, karbo='Nasi basmathi', protein='Dada ayam',
-  bahan=['450g dada ayam – potong kiub besar', '1 cawan (190g) beras basmathi', '½ sk serbuk kunyit + garam pink (perap ayam)',
+  bahan=['3 keping dada ayam – potong kiub besar', '1 cawan beras basmathi', '½ sk serbuk kunyit + garam pink (perap ayam)',
          '#Kuah merah (blend)', '8 tangkai cili kering – rendam air panas', '1 biji bawang besar', '3 ulas bawang putih', '1 inci halia',
          '4 biji tomato + 2 sb tomato paste', '#Lain-lain', '1 sb olive oil', '1 batang kayu manis + 1 kuntum bunga lawang', '1 sk madu',
-         '200g kacang buncis'],
+         '2 genggam kacang buncis'],
   cara=['Perap ayam dengan kunyit & garam. Bakar dalam oven / air fryer 200°C 15 minit (tanpa goreng).',
         'Masak nasi basmathi seperti biasa.',
         'Tumis kayu manis & bunga lawang dengan OO. Masukkan bahan blend, masak api perlahan 15 minit hingga pecah minyak.',
@@ -21,8 +21,8 @@ LUNCH = [
         'Kukus kacang buncis 4 minit. Bahagi nasi, ayam & sayur kepada 3 bekas.']),
  dict(no=2, days='Hari 4 – 6', img='spaghetti-udang', name='Spaghetti Aglio Olio Udang', sub='pasta wholemeal, bawang putih & brokoli',
   kcal=545, prot=48, karbo='Spaghetti wholemeal', protein='Udang',
-  bahan=['225g spaghetti wholemeal', '450g udang besar – buang kulit', '6 ulas bawang putih – hiris nipis', '2 sb olive oil',
-         '1 sk cili flakes atau 4 biji cili padi – hiris', '250g brokoli – potong kuntum', '10 biji tomato ceri – belah dua',
+  bahan=['½ paket spaghetti wholemeal', '±20 ekor udang besar – buang kulit', '6 ulas bawang putih – hiris nipis', '2 sb olive oil',
+         '1 sk cili flakes atau 4 biji cili padi – hiris', '1 kepala brokoli – potong kuntum', '10 biji tomato ceri – belah dua',
          'Segenggam daun pasli – cincang', 'Lada hitam & garam pink', '2 sb keju parut (pilihan)'],
   cara=['Rebus spaghetti ikut arahan paket. Masukkan brokoli 2 minit terakhir. Toskan, simpan ½ cawan air rebusan.',
         'Panaskan OO api perlahan, tumis bawang putih & cili hingga wangi (jangan sampai hangus).',
@@ -31,9 +31,9 @@ LUNCH = [
         'Tabur pasli. Bahagi ke 3 bekas, tabur keju (pilihan) semasa hidang.']),
  dict(no=3, days='Hari 7 – 9', img='wrap-tandoori', name='Wrap Ayam Tandoori Wholemeal', sub='perapan yogurt, sos pudina & salad segar',
   kcal=540, prot=50, karbo='Wholemeal wrap', protein='Dada ayam & yogurt asli',
-  bahan=['450g dada ayam – hiris memanjang', '6 keping wholemeal wrap (2 setiap hidangan)', '#Perapan', '100g yogurt asli (plain)',
+  bahan=['3 keping dada ayam – hiris memanjang', '6 keping wholemeal wrap (2 setiap hidangan)', '#Perapan', '½ cawan yogurt asli (plain)',
          '1 sb serbuk kari / tandoori + 1 sk paprika', '½ sk jintan putih, 2 ulas bawang putih, jus ½ lemon, garam', '1 sb olive oil',
-         '#Sos pudina', '100g yogurt asli + segenggam daun pudina cincang + secubit garam', '#Isi', 'Daun salad, 2 biji tomato, 1 biji timun',
+         '#Sos pudina', '½ cawan yogurt asli + segenggam daun pudina cincang + secubit garam', '#Isi', 'Daun salad, 2 biji tomato, 1 biji timun',
          '½ biji bawang holland – hiris'],
   cara=['Perap ayam dengan bahan perapan sekurang-kurangnya 1 jam (atau semalaman).',
         'Bakar dalam oven / air fryer 200°C 15–18 minit hingga sedikit hangus di tepi.',
@@ -43,8 +43,8 @@ LUNCH = [
  dict(no=4, days='Hari 10 – 12', img='pizza-sihat', name='Pizza Sihat Ayam & Cendawan', sub='base wholemeal wrap, rangup tanpa goreng',
   kcal=570, prot=49, karbo='Wholemeal wrap', protein='Dada ayam & mozzarella',
   bahan=['6 keping wholemeal wrap (2 lapis setiap pizza)', '#Sos pizza', '4 biji tomato + 2 sb tomato paste – blend', '3 ulas bawang putih – cincang',
-         '1 sk mixed herbs / oregano + secubit garam', '#Topping', '400g dada ayam – rebus & carik', '150g cendawan butang – hiris',
-         '1 biji capsicum (campur warna) – dadu', '½ biji bawang holland – hiris', '90g keju mozzarella parut', '1 sk olive oil'],
+         '1 sk mixed herbs / oregano + secubit garam', '#Topping', '3 keping dada ayam – rebus & carik', '10 biji cendawan butang – hiris',
+         '1 biji capsicum (campur warna) – dadu', '½ biji bawang holland – hiris', '¾ cawan keju mozzarella parut', '1 sk olive oil'],
   cara=['Sos: masak tomato blend, tomato paste, bawang putih & herbs 10 minit hingga pekat.',
         'Sapu sedikit OO antara 2 keping wrap (jadikan base lebih tebal & rangup).',
         'Ratakan sos, susun ayam, cendawan, capsicum & bawang holland. Tabur mozzarella.',
@@ -52,7 +52,7 @@ LUNCH = [
         'Potong 6. Simpan 1 pizza setiap bekas, panaskan dalam air fryer 3 minit sebelum makan.']),
  dict(no=5, days='Hari 13 – 15', img='nasi-hainan', name='Nasi Ayam Hainan Sihat', sub='ayam rebus, nasi wangi halia & sos cili homemade',
   kcal=510, prot=42, karbo='Nasi basmathi', protein='Dada ayam',
-  bahan=['450g dada ayam (3 keping)', '1¼ cawan (235g) beras basmathi', '1 liter air', '2 inci halia – ketuk', '4 ulas bawang putih – ketuk',
+  bahan=['3 keping dada ayam (saiz tapak tangan)', '1¼ cawan beras basmathi', '4 cawan air', '2 inci halia – ketuk', '4 ulas bawang putih – ketuk',
          '1 batang daun bawang', '1 sk olive oil', 'Garam pink & lada sulah', '#Sos cili', '3 tangkai cili merah, 2 ulas bawang putih, ½ inci halia',
          'Jus 4 biji limau kasturi + 1 sk madu', '#Hiasan', '1 biji timun & 2 biji tomato – hiris', '1 sb kicap rendah garam'],
   cara=['Rebus ayam bersama halia, bawang putih & daun bawang 20 minit dengan api perlahan. Angkat & rendam dalam air sejuk 5 minit (supaya lembut).',
@@ -72,11 +72,11 @@ SNEK_PAGI = [
 
 SNEK_PETANG = [
  ('sw-ayam', 'Sandwich Ayam Wholemeal', 290,
-  ['2 keping roti wholemeal', '60g dada ayam rebus – carik', '1 sb yogurt asli + lada hitam', 'Salad & hirisan timun']),
+  ['2 keping roti wholemeal', '½ keping dada ayam rebus – carik', '1 sb yogurt asli + lada hitam', 'Salad & hirisan timun']),
  ('kentang-telur', 'Kentang Kukus + Telur Rebus', 220,
-  ['2 biji kentang kecil (±150g) – kukus', '1 biji telur rebus', 'Secubit garam pink & lada hitam', 'Boleh bawa dalam bekas kecil']),
+  ['2 biji kentang kecil – kukus', '1 biji telur rebus', 'Secubit garam pink & lada hitam', 'Boleh bawa dalam bekas kecil']),
  ('tempe-tauhu', 'Tempe & Tauhu Air Fryer', 250,
-  ['100g tauhu keras + 50g tempe – potong kiub', 'Gaul serbuk kunyit, garam pink & sedikit OO', 'Air fryer 180°C, 12–15 minit', 'Cicah sambal sihat / sos cili']),
+  ['½ keping tauhu keras + 3 hiris tempe – potong kiub', 'Gaul serbuk kunyit, garam pink & sedikit OO', 'Air fryer 180°C, 12–15 minit', 'Cicah sambal sihat / sos cili']),
  ('roti-dadar', 'Roti Bakar Telur Dadar Sayur', 260,
   ['2 keping roti wholemeal – bakar', '1 biji telur + bawang, lobak merah & daun bawang', 'Dadar guna sedikit olive oil', 'Sapu sedikit sos cili jika suka']),
  ('lempeng-pisang', 'Lempeng Pisang Oat', 290,
@@ -110,19 +110,19 @@ PES = [
 
 SPEC = [
  ('chia', 'Pudding Chia Shake', [
-   '50ml Vsoy multigrain + 1 sb chia seeds (rendam semalaman)', '#Shake', '2 scoop F1', '100ml air + 50ml Vsoy multigrain', '5 ketul ais'], [
+   '3 sb Vsoy multigrain + 1 sb chia seeds (rendam semalaman)', '#Shake', '2 scoop F1', '½ cawan air + 3 sb Vsoy multigrain', '5 ketul ais'], [
    'Kacau chia seeds dengan Vsoy, simpan dalam peti sejuk semalaman.',
    'Blend bahan shake sehingga pekat.',
    'Tuang shake di atas chia seeds. Hias dengan buah atau kekacang kegemaran.']),
  ('oats', 'Magical Overnight Oats Shake', [
-   '3 sudu shake rolled oat', '150ml Vsoy / almond milk', '1 sk chia seed (rendam air panas)',
-   'Buah naga, kiwi & strawberi – hiris nipis', 'Kekacang sihat', '#Shake', '3 scoop F1 + 300ml air sejuk + ais'], [
+   '3 sudu shake rolled oat', '⅔ cawan Vsoy / almond milk', '1 sk chia seed (rendam air panas)',
+   'Buah naga, kiwi & strawberi – hiris nipis', 'Kekacang sihat', '#Shake', '3 scoop F1 + 1¼ cawan air sejuk + ais'], [
    'Campur oat + susu (tambah sedikit air jika oat tak tenggelam). Masukkan chia seed, kacau.',
    'Simpan dalam peti ais semalaman.',
    'Esoknya tekan hirisan buah di dinding balang supaya cantik.',
    'Blend shake hingga pekat, tuang perlahan-lahan. Tabur kekacang di atas.']),
  ('muffin', 'High Protein Shake Muffin', [
-   '3 sudu F1', '½ biji pisang', '1–2 sudu oat (blend jadi tepung)', '1 sk serbuk penaik', '30–50ml susu almond'], [
+   '3 sudu F1', '½ biji pisang', '1–2 sudu oat (blend jadi tepung)', '1 sk serbuk penaik', '2–3 sb susu almond'], [
    'Blend oat & serbuk penaik. Blend pisang dengan F1 & susu almond.',
    'Gaul kedua-dua adunan.',
    'Sapu sedikit OO / CO dalam acuan muffin. Bakar 200°C 10–15 minit.',
@@ -140,7 +140,7 @@ SPEC = [
    'Pukul semua bahan dengan whisk hingga sebati.', 'Rehatkan adunan 10–15 minit.',
    'Masak dalam waffle pan yang disapu sedikit OO / CO. Enjoy!']),
  ('pudding-f1', 'Pudding Formula 1', [
-   '50ml air panas + 100ml air kosong', '3 sb F1', '1 sb F3', '#Tiada F3?', '20ml air panas + 100ml air kosong + 3 sb F1'], [
+   '3 sb air panas + ½ cawan air kosong', '3 sb F1', '1 sb F3', '#Tiada F3?', '1 sb air panas + ½ cawan air kosong + 3 sb F1'], [
    'Blend semua bahan 1 minit, tuang ke dalam bekas.',
    '2 lapisan: biar lapisan pertama 30 minit, kemudian tuang lapisan kedua (perisa lain).',
    'Masuk chiller tanpa tutup hingga keras sedikit. Hias dengan kekacang & buah.']),
@@ -158,8 +158,8 @@ GROC = [
                 'Ubi keledek', 'Limau kasturi & lemon']),
    ('Buah', ['Jambu batu', 'Oren', 'Anggur', 'Pisang emas & pisang masak'])]),
  ('PROTEIN & TENUSU', 's-telur', [
-   ('Protein', ['Dada ayam – ±2kg', 'Udang besar – 450g', 'Telur – ±12 biji', 'Tauhu keras – 300g', 'Tempe – 150g']),
-   ('Tenusu', ['Yogurt asli (plain) – ±500g', 'Cheese slice', 'Keju mozzarella'])]),
+   ('Protein', ['Dada ayam – ±14 keping', 'Udang besar – ±20 ekor', 'Telur – ±12 biji', 'Tauhu keras – 2 keping', 'Tempe – 1 bungkus kecil']),
+   ('Tenusu', ['Yogurt asli (plain) – 1 bekas besar', 'Cheese slice', 'Keju mozzarella'])]),
 ]
 
 PACK = [('pc-4462', 'F1 Shake'), ('pc-0242', 'F3 Protein'), ('pc-2864', 'Fibre'), ('pc-0006', 'Aloe Concentrate'),
@@ -290,7 +290,7 @@ add(head('GROCERIES LIST', 'Bahan Kering Asas', 'Pilihan yang betul dari awal �
 
 # 6 bahan asas nutrition
 NUT = [('almond-milk', 'Almond Milk', 'Tanpa gula. Untuk shake, overnight oats & puding.'),
- ('vsoy', 'Vsoy Multigrain', 'Ganti susu dalam shake — 100ml + 200–250ml air.'),
+ ('vsoy', 'Vsoy Multigrain', 'Ganti susu dalam shake — ½ cawan Vsoy + 1 cawan air.'),
  ('evco', 'Extra Virgin Coconut Oil', 'Sapu acuan muffin, waffle & pancake.'),
  ('oat-raw', 'Rolled Oats', 'Overnight oats, muffin, pancake & yogurt bowl.'),
  ('kurma', 'Kurma', 'Pemanis semula jadi untuk shake. 1–2 biji sahaja.'),
@@ -336,7 +336,7 @@ add(head('NUTRITION GUIDANCE', 'Penyediaan Nutrition · Juniors', 'Cara bancuh s
  <div class="ph" style="width:480px;border-radius:0"><img src="img/shake.jpg"></div>
  <div style="flex:1;padding:44px 44px;font-size:27px">
   <div class="lbl">F1 NUTRITIONAL SHAKE</div>
-  <ul class="l"><li><b>3 scoop</b> sudu panjang F1 <i>atau</i> <b>2 scoop</b> sudu pendek (ikut kit anda)</li><li><b>250 – 300ml</b> air sejuk kosong</li><li><b>2 – 3 ketul</b> ais</li></ul>
+  <ul class="l"><li><b>3 scoop</b> sudu panjang F1 <i>atau</i> <b>2 scoop</b> sudu pendek (ikut kit anda)</li><li><b>1 – 1¼ cawan</b> air sejuk kosong</li><li><b>2 – 3 ketul</b> ais</li></ul>
   <div style="margin-top:28px;display:flex;gap:14px;flex-wrap:wrap"><span class="badge">Blender <small>30 saat</small></span><span class="badge g">Shaker <small>goncang 20x</small></span></div>
  </div></div>
 <div style="position:absolute;left:70px;right:70px;top:1040px;display:grid;grid-template-columns:1fr 1fr;gap:26px">
@@ -352,7 +352,7 @@ SEN = [
  ('pc-0242', 'F3 Protein', ['1 scoop', '', '', '', '1 scoop']),
  ('pc-2864', 'Fibre', ['1 sudu', '', '', '', '1 sudu']),
  ('pc-0006', 'Aloe Concentrate', ['3 caps', '', '', '', '1 caps']),
- ('pc-0106', 'Teamix', ['1 scoop + 300ml air', '', '', '', '1 scoop + 300ml air']),
+ ('pc-0106', 'Teamix', ['1 scoop + 1¼ cawan air', '', '', '', '1 scoop + 1¼ cawan air']),
  ('pc-0056', 'Collagen', ['1–2 sudu', '', '', '', '']),
  ('pc-145K', 'ImmuLift', ['bersama Collagen', '', '', '', '']),
  ('pc-0065', 'Omega 3', ['1–2 biji', '', '', '', '1–2 biji']),
@@ -361,7 +361,7 @@ SEN = [
  ('pc-0104', 'Celactivo', ['1 biji', '', '', '1 biji', '1 biji']),
  ('pc-218K', 'TurmeriX', ['1 kapsul', '', '', '', '']),
  ('pc-0077', 'TC Formula', ['', '', '1 biji', '', '']),
- ('pc-3150', 'NW Formula', ['', '', '', '', '1 scoop + 300ml air']),
+ ('pc-3150', 'NW Formula', ['', '', '', '', '1 scoop + 1¼ cawan air']),
 ]
 CC = ['#B07A3A', '#8B5A2B', '#4F7A3D', '#8B5A2B', '#2E1C14']
 G = 'display:grid;grid-template-columns:330px repeat(5,1fr);gap:6px'
@@ -383,7 +383,7 @@ for i, L in enumerate(LUNCH):
     cell = lambda t, s, c='#fff': f'<div style="background:{c};border-radius:16px;padding:14px 16px;font-size:23px;line-height:1.25;display:flex;flex-direction:column;justify-content:center"><b>{t}</b><span style="color:#4A3426;font-size:19px;margin-top:4px">{s}</span></div>'
     srows += f'''<div style="display:grid;grid-template-columns:150px 1fr 1fr 1.3fr 1fr 1fr;gap:10px;height:205px">
  <div style="background:#2E1C14;color:#F7F0E5;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center"><span style="font-size:18px;letter-spacing:2px;color:#E0C08F">MEAL PLAN</span><span class="pf" style="font-size:60px;line-height:1">{L["no"]}</span><span style="font-size:17px">{L["days"]}</span></div>
- {cell('F1 Shake', 'Nutrition shake')}{cell(E(spn), f'±{spk} kcal')}{cell(E(L["name"]), f'±{L["kcal"]} kcal · {L["prot"]}g protein', '#EEF2E8')}{cell(E(st[1]), f'±{st[2]} kcal')}{cell('F1 Shake', 'Nutrition shake')}</div>'''
+ {cell('F1 Shake', 'Nutrition shake')}{cell(E(spn), f'±{spk} kcal')}{cell(E(L["name"]), f'±{L["kcal"]} kcal · tinggi protein', '#EEF2E8')}{cell(E(st[1]), f'±{st[2]} kcal')}{cell('F1 Shake', 'Nutrition shake')}</div>'''
 hdr = ''.join(f'<div style="text-align:center;font-weight:700;font-size:19px;letter-spacing:1px;color:#8B5A2B;line-height:1.25">{t}</div>' for t in ['', 'M1 · SARAPAN<br>7:30–8:00', 'M2 · SNEK<br>10:00', 'M3 · LUNCH<br>12:30–2:30', 'M4 · SNEK<br>5:00', 'M5 · MALAM<br>8:00–9:00'])
 add(head('MEAL PREP', 'Ringkasan Meal Plan 15 Hari', 'Setiap meal plan untuk 3 hari — masak sekali, makan 3 kali.') + f'''
 <div style="position:absolute;left:70px;right:70px;top:390px;display:grid;grid-template-columns:150px 1fr 1fr 1.3fr 1fr 1fr;gap:10px">{hdr}</div>
@@ -404,7 +404,7 @@ for i, L in enumerate(LUNCH):
     sti = f'<div style="font-size:.8em;margin-top:.3em;line-height:1.35">{E(" · ".join(st[3]))}</div>'
     rows = (mrow('M1', 'SARAPAN · 7:30 – 8:00', '#B07A3A', 'shake', 'F1 Nutrition Shake', F1SUB) +
             mrow('M2', 'SNEK PAGI · 10:00', '#8B5A2B', sp[0], E(sp[1]), f'±{sp[2]} kcal') +
-            mrow('M3', 'LUNCH · 12:30 – 2:30', '#4F7A3D', L['img'], E(L['name']), f'±{L["kcal"]} kcal · {L["prot"]}g protein · resepi di halaman sebelah →') +
+            mrow('M3', 'LUNCH · 12:30 – 2:30', '#4F7A3D', L['img'], E(L['name']), f'±{L["kcal"]} kcal · tinggi protein · resepi di halaman sebelah →') +
             mrow('M4', 'SNEK PETANG · 5:00', '#8B5A2B', st[0], E(st[1]), f'±{st[2]} kcal', sti) +
             mrow('M5', 'MALAM · 8:00 – 9:00', '#2E1C14', 'shake', 'F1 Nutrition Shake', F1SUB))
     add(head(L['days'].upper(), f'Meal Plan {L["no"]}', 'Menu harian — ulang 3 hari.') +
@@ -414,7 +414,7 @@ for i, L in enumerate(LUNCH):
         f'<div class="card" style="position:absolute;left:70px;right:70px;top:540px;bottom:110px;padding:40px 50px;display:flex;flex-direction:column">'
         f'<div class="pf" style="font-size:62px;line-height:1.05">{E(L["name"])}</div>'
         f'<div style="font-size:26px;color:#3F2A1F;margin-top:6px">{E(L["sub"])}</div>'
-        f'<div style="display:flex;gap:12px;margin-top:18px;flex-wrap:wrap;align-items:center"><span class="badge" style="font-size:28px">±{L["kcal"]} <small>kcal / hidangan</small></span><span class="badge g" style="font-size:28px">{L["prot"]}g <small>protein</small></span>'
+        f'<div style="display:flex;gap:12px;margin-top:18px;flex-wrap:wrap;align-items:center"><span class="badge" style="font-size:28px">±{L["kcal"]} <small>kcal / hidangan</small></span><span class="badge g" style="font-size:28px">Tinggi <small>protein</small></span>'
         f'<span style="font-size:23px;margin-left:10px"><b>Karbo:</b> {E(L["karbo"])} · <b>Protein:</b> {E(L["protein"])}</span></div>'
         f'<div class="fit" data-max="28" style="flex:1;margin-top:24px;display:grid;grid-template-columns:1fr 1.15fr;gap:1.4em">'
         f'<div><div class="lbl">BAHAN (3 HIDANGAN)</div><ul class="l">{lis(L["bahan"])}</ul></div>'
