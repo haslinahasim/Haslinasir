@@ -58,7 +58,7 @@ lineup = ''.join(f'<img src="img/{P[k][2]}" style="height:{ {"f1":600,"f3":300,"
 add(f'''<div style="position:absolute;inset:0;background:radial-gradient(ellipse at 50% 68%,#fff 0,#F1E4D0 55%,#E3CDAE 100%)"></div>
 <div style="position:absolute;left:0;right:0;top:0;height:720px;background:#2E1C14;border-radius:0 0 80px 80px"></div>
 <img src="img/tpfm.png" style="position:absolute;left:70px;top:56px;height:120px;background:#F7F0E5;border-radius:24px;padding:8px">
-<div style="position:absolute;right:70px;top:84px;background:#B07A3A;color:#fff;font-weight:800;letter-spacing:3px;font-size:30px;padding:14px 30px;border-radius:40px">PANDUAN PESERTA</div>
+<div style="position:absolute;right:70px;top:84px;background:#B07A3A;color:#fff;font-weight:800;letter-spacing:3px;font-size:30px;padding:14px 30px;border-radius:40px">PANDUAN PESERTA <span style="color:#FFE3A8">LIQUID</span></div>
 <div style="position:absolute;left:0;right:0;top:215px;text-align:center;color:#F7F0E5">
  <div style="letter-spacing:8px;font-weight:700;font-size:32px;color:#D9B98A">TEAM POWERFIT MALAYSIA</div>
  <div style="font-weight:800;font-size:200px;line-height:.95;margin-top:18px;letter-spacing:4px">TURBO</div>
