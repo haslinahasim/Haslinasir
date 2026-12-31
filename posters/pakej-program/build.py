@@ -11,7 +11,7 @@ ITEMS = [
  ('APLIKASI SENAMAN', 'Nak buat boleh, tak nak buat pun boleh.'),
  ('KELAS SETIAP MALAM', 'Topik diet &amp; kesihatan dalam WhatsApp.'),
  ('HADIAH 3 TERBAIK', 'Untuk 3 peserta turun paling banyak. Ada papan markah.'),
- ('JAMINAN WANG KEMBALI', 'Tak turun langsung walau ikut semua arahan.'),
+ ('BIMBINGAN 1-KE-1', 'Peribadi + bimbingan berkumpulan bersistem.'),
 ]
 SHAKER = '<img src="img/shaker.png" style="height:{h}px">'
 def prod(src, h): return f'<img src="img/{src}" style="height:{h}px">'
@@ -44,7 +44,7 @@ def poster(name, bg, band, card, title, turun, tag, price, sub, products, nutri,
 
 {'<div class="os" style="position:absolute;left:70px;top:454px;background:#FFC21A;color:#111;font-weight:700;font-size:25px;padding:6px 20px;border-radius:30px;box-shadow:0 6px 14px rgba(0,0,0,.4)">🎁 PERCUMA AKTIVASI AHLI</div>' if bonus else ''}
 <div class="band" style="position:absolute;left:0;right:0;top:684px;padding:8px 0"><div class="bb" style="font-size:54px">PESERTA DAPAT PELBAGAI BIMBINGAN PREMIUM</div></div>
-<div class="os" style="position:absolute;left:0;right:0;top:762px;text-align:center;font-size:27px;font-weight:500;color:#eee">+ Bimbingan berkumpulan &amp; bimbingan individu 1-ke-1 <span class="y" style="font-weight:700">PERCUMA</span></div>
+<div class="os" style="position:absolute;left:0;right:0;top:762px;text-align:center;font-size:27px;font-weight:500;color:#eee">Semua bimbingan di bawah <span class="y" style="font-weight:700">PERCUMA</span> bersama pakej</div>
 <div style="position:absolute;left:40px;right:40px;top:812px;display:grid;grid-template-columns:1fr 1fr;gap:16px">{items}</div>
 
 <div style="position:absolute;left:40px;right:40px;top:1262px;height:118px;display:flex;align-items:center;gap:20px;border-top:1px solid rgba(255,255,255,.18);border-bottom:1px solid rgba(255,255,255,.18)">
