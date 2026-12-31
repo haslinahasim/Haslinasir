@@ -9,14 +9,14 @@ ITEMS = [
  ('SET NUTRISI', 'Ganti sarapan &amp; makan malam (ikut pakej).'),
  ('E-BOOK PELAN PEMAKANAN', 'Video masakan. Masih boleh makan nasi &amp; makan luar.'),
  ('APLIKASI SENAMAN', 'Nak buat boleh, tak nak buat pun boleh.'),
- ('KELAS SETIAP MALAM', 'Topik diet &amp; kesihatan secara dalam talian.'),
+ ('KELAS SETIAP MALAM', 'Topik diet &amp; kesihatan dalam WhatsApp.'),
  ('HADIAH 3 TERBAIK', 'Untuk 3 peserta turun paling banyak. Ada papan markah.'),
  ('JAMINAN WANG KEMBALI', 'Jika tak turun langsung walaupun ikut semua arahan.'),
 ]
 SHAKER = '<img src="img/shaker.svg" style="height:{h}px">'
 def prod(src, h): return f'<img src="img/{src}" style="height:{h}px">'
 
-def poster(name, bg, band, card, title, turun, tag, price, sub, products, nutri):
+def poster(name, bg, band, card, title, turun, tag, price, sub, products, nutri, bonus=False):
     css = f'''*{{margin:0;padding:0;box-sizing:border-box}}
 .poster{{width:1080px;height:1620px;position:relative;overflow:hidden;background:{bg};font-family:Poppins,sans-serif;color:#fff}}
 .bb{{font-family:'Bebas Neue',sans-serif;letter-spacing:1px;line-height:.92}}.os{{font-family:Oswald,sans-serif}}.y{{color:{Y}}}
@@ -42,6 +42,7 @@ def poster(name, bg, band, card, title, turun, tag, price, sub, products, nutri)
   <div class="os" style="font-size:28px;font-weight:600;margin-top:12px;letter-spacing:1px">{sub}</div></div>
  <div class="bb" style="margin-left:auto;font-size:160px"><span style="font-size:80px">RM</span> <span class="y">{price}</span></div></div>
 
+{'<div class="os" style="position:absolute;left:70px;top:454px;background:#FFC21A;color:#111;font-weight:700;font-size:25px;padding:6px 20px;border-radius:30px;box-shadow:0 6px 14px rgba(0,0,0,.4)">🎁 PERCUMA AKTIVASI AHLI</div>' if bonus else ''}
 <div class="band" style="position:absolute;left:0;right:0;top:684px;padding:8px 0"><div class="bb" style="font-size:54px">PESERTA DAPAT PELBAGAI BIMBINGAN PREMIUM</div></div>
 <div class="os" style="position:absolute;left:0;right:0;top:762px;text-align:center;font-size:27px;font-weight:500;color:#eee">+ Bimbingan berkumpulan &amp; bimbingan individu 1-ke-1 <span class="y" style="font-weight:700">PERCUMA</span></div>
 <div style="position:absolute;left:40px;right:40px;top:812px;display:grid;grid-template-columns:1fr 1fr;gap:16px">{items}</div>
@@ -71,8 +72,8 @@ poster('pakej-trial-259', 'radial-gradient(ellipse at 50% 25%,#2a2a2a 0,#0a0a0a 
        SHAKER.format(h=86) + prod(F1, 96), '1 item')
 poster('pakej-fatloss-459', 'radial-gradient(ellipse at 50% 25%,#7a1020 0,#3a0610 75%)', '#111111', 'rgba(0,0,0,.30)',
        ('KURUS &amp; SIHAT!', 126), 'FOKUS TURUN <span class="y">3–4 KG</span> SEBULAN', 'PAKEJ TURUN LEMAK', '459', 'PROGRAM LENGKAP 21 HARI',
-       SHAKER.format(h=86) + prod(F1, 96) + prod(F1C, 96), '2 item')
+       SHAKER.format(h=86) + prod(F1, 96) + prod(F1C, 96), '2 item', bonus=True)
 poster('pakej-lengkap-859', 'radial-gradient(ellipse at 50% 25%,#14406a 0,#071a33 75%)', '#C8102E', 'rgba(0,0,0,.28)',
        ('KURUS &amp; SIHAT!', 126), 'TURUN <span class="y">4–5 KG</span> SEBULAN', 'PAKEJ LENGKAP', '859', 'PROGRAM LENGKAP 21 HARI',
-       prod(F1, 92) + prod(F1C, 92) + prod('pc-0006.png', 104) + SHAKER.format(h=84) + prod('pc-0105.png', 60), '4 item')
+       prod(F1, 92) + prod(F1C, 92) + prod('pc-0006.png', 104) + SHAKER.format(h=84) + prod('pc-0105.png', 60), '4 item', bonus=True)
 print('ok')
