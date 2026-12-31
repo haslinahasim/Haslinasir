@@ -32,7 +32,7 @@ def poster(name, bg, band, card, title, turun, tag, price, sub, products, nutri,
 <div style="position:absolute;left:36px;top:30px;width:330px;height:270px;background:#fff;border-radius:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.45)"><img src="img/logo-program.png" style="width:300px"></div>
 <img src="img/logo-wdt.png" style="position:absolute;right:40px;top:36px;height:70px">
 <div style="position:absolute;left:390px;right:36px;top:120px;text-align:center">
- <div class="os" style="font-weight:600;font-size:38px;color:#eee">CARA TERPANTAS UNTUK</div>
+ <div class="os" style="font-weight:600;font-size:38px;color:#eee">{title[2]}</div>
  <div class="bb y" style="font-size:{title[1]}px;margin-top:6px">{title[0]}</div></div>
 <div class="band" style="position:absolute;left:0;right:0;top:330px;padding:8px 0"><div class="bb" style="font-size:66px">{turun}</div></div>
 <div class="os" style="position:absolute;left:0;right:0;top:418px;text-align:center;font-size:27px;font-weight:600;letter-spacing:3px;color:#ddd">— SECARA PURATA —</div>
@@ -68,12 +68,12 @@ def poster(name, bg, band, card, title, turun, tag, price, sub, products, nutri,
 
 F1 = 'pc-4470.png'; F1C = 'pc-4468.png'
 poster('pakej-trial-259', 'radial-gradient(ellipse at 50% 25%,#2a2a2a 0,#0a0a0a 70%)', '#C8102E', 'rgba(255,255,255,.06)',
-       ('TURUN BERAT!', 140), 'TURUN <span class="y">2 KG</span> SEBULAN', 'PAKEJ PERCUBAAN', '259', 'CUBA DULU, RASA SENDIRI',
+       ('PERCUBAAN', 150, 'PROGRAM'), 'TURUN <span class="y">2 KG</span> SEBULAN', 'PAKEJ PERCUBAAN', '259', 'CUBA DULU, RASA SENDIRI',
        SHAKER.format(h=86) + prod(F1, 96), '1 item')
 poster('pakej-fatloss-459', 'radial-gradient(ellipse at 50% 25%,#7a1020 0,#3a0610 75%)', '#111111', 'rgba(0,0,0,.30)',
-       ('KURUS &amp; SIHAT!', 126), 'FOKUS TURUN <span class="y">3–4 KG</span> SEBULAN', 'PAKEJ TURUN LEMAK', '459', 'PROGRAM LENGKAP 21 HARI',
+       ('FAT LOSS', 160, 'PROGRAM'), 'FOKUS TURUN <span class="y">3–4 KG</span> SEBULAN', 'PAKEJ FAT LOSS', '459', 'PROGRAM 21 HARI',
        SHAKER.format(h=86) + prod(F1, 96) + prod(F1C, 96), '2 item', bonus=True)
 poster('pakej-lengkap-859', 'radial-gradient(ellipse at 50% 25%,#14406a 0,#071a33 75%)', '#C8102E', 'rgba(0,0,0,.28)',
-       ('KURUS &amp; SIHAT!', 126), 'TURUN <span class="y">4–5 KG</span> SEBULAN', 'PAKEJ LENGKAP', '859', 'PROGRAM LENGKAP 21 HARI',
+       ('+ RESET HORMON', 108, 'PROGRAM LENGKAP'), 'TURUN <span class="y">4–5 KG</span> SEBULAN', 'PAKEJ LENGKAP', '859', 'PROGRAM LENGKAP 21 HARI',
        prod(F1, 96) + prod(F1C, 96) + prod('pc-0006.png', 108) + '<img src="img/pc-0105.png" style="height:64px;margin-left:-10px">' + SHAKER.format(h=88), '4 item', bonus=True)
 print('ok')
