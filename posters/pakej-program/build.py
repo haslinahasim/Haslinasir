@@ -13,7 +13,7 @@ ITEMS = [
  ('HADIAH 3 TERBAIK', 'Untuk 3 peserta turun paling banyak. Ada papan markah.'),
  ('JAMINAN WANG KEMBALI', 'Tak turun langsung walau ikut semua arahan.'),
 ]
-SHAKER = '<img src="img/shaker.svg" style="height:{h}px">'
+SHAKER = '<img src="img/shaker.png" style="height:{h}px">'
 def prod(src, h): return f'<img src="img/{src}" style="height:{h}px">'
 
 def poster(name, bg, band, card, title, turun, tag, price, sub, products, nutri, bonus=False):
@@ -49,7 +49,7 @@ def poster(name, bg, band, card, title, turun, tag, price, sub, products, nutri,
 
 <div style="position:absolute;left:40px;right:40px;top:1262px;height:118px;display:flex;align-items:center;gap:20px;border-top:1px solid rgba(255,255,255,.18);border-bottom:1px solid rgba(255,255,255,.18)">
  <div class="os" style="font-size:28px;line-height:1.3;font-weight:500;flex:1">TERMASUK SET NUTRISI<br><span class="y" style="font-weight:700">{nutri}</span> · sarapan + makan malam</div>
- <div class="pr" style="display:flex;align-items:flex-end;gap:2px;height:110px">{products}</div></div>
+ <div class="pr" style="display:flex;align-items:flex-end;gap:12px;height:110px">{products}</div></div>
 
 <div class="box" style="position:absolute;left:40px;top:1404px;width:500px;height:150px;padding:12px 20px;text-align:center">
  <div class="bb y" style="font-size:38px">PILIHAN INTAKE</div>
@@ -75,5 +75,5 @@ poster('pakej-fatloss-459', 'radial-gradient(ellipse at 50% 25%,#7a1020 0,#3a061
        SHAKER.format(h=86) + prod(F1, 96) + prod(F1C, 96), '2 item', bonus=True)
 poster('pakej-lengkap-859', 'radial-gradient(ellipse at 50% 25%,#14406a 0,#071a33 75%)', '#C8102E', 'rgba(0,0,0,.28)',
        ('KURUS &amp; SIHAT!', 126), 'TURUN <span class="y">4–5 KG</span> SEBULAN', 'PAKEJ LENGKAP', '859', 'PROGRAM LENGKAP 21 HARI',
-       prod(F1, 96) + prod(F1C, 96) + prod('pc-0006.png', 108) + prod('pc-0105.png', 64) + '<span style="width:14px"></span>' + SHAKER.format(h=88), '4 item', bonus=True)
+       prod(F1, 96) + prod(F1C, 96) + prod('pc-0006.png', 108) + '<img src="img/pc-0105.png" style="height:64px;margin-left:-10px">' + SHAKER.format(h=88), '4 item', bonus=True)
 print('ok')
