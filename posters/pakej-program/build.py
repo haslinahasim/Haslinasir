@@ -11,7 +11,7 @@ ITEMS = [
  ('APLIKASI SENAMAN', 'Nak buat boleh, tak nak buat pun boleh.'),
  ('KELAS SETIAP MALAM', 'Topik diet &amp; kesihatan dalam WhatsApp.'),
  ('HADIAH 3 TERBAIK', 'Untuk 3 peserta turun paling banyak. Ada papan markah.'),
- ('BIMBINGAN 1-KE-1', 'Peribadi + bimbingan berkumpulan bersistem.'),
+ ('BIMBINGAN 1 TO 1', 'Peribadi + bimbingan berkumpulan bersistem.'),
 ]
 SHAKER = '<img src="img/shaker.png" style="height:{h}px">'
 def prod(src, h): return f'<img src="img/{src}" style="height:{h}px">'
