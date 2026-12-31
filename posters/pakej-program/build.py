@@ -11,7 +11,7 @@ ITEMS = [
  ('APLIKASI SENAMAN', 'Nak buat boleh, tak nak buat pun boleh.'),
  ('KELAS SETIAP MALAM', 'Topik diet &amp; kesihatan dalam WhatsApp.'),
  ('HADIAH 3 TERBAIK', 'Untuk 3 peserta turun paling banyak. Ada papan markah.'),
- ('JAMINAN WANG KEMBALI', 'Jika tak turun langsung walaupun ikut semua arahan.'),
+ ('JAMINAN WANG KEMBALI', 'Tak turun langsung walau ikut semua arahan.'),
 ]
 SHAKER = '<img src="img/shaker.svg" style="height:{h}px">'
 def prod(src, h): return f'<img src="img/{src}" style="height:{h}px">'
@@ -25,7 +25,7 @@ def poster(name, bg, band, card, title, turun, tag, price, sub, products, nutri,
 .it{{display:flex;gap:18px;align-items:center;padding:16px 20px;border-radius:20px;background:{card};border:1.5px solid rgba(255,194,26,.45)}}
 .n{{flex:none;width:62px;height:62px;border-radius:50%;background:{Y};color:#111;font-family:'Bebas Neue';font-size:46px;display:flex;align-items:center;justify-content:center;padding-top:4px}}
 .it b{{display:block;font-family:Oswald;font-weight:700;font-size:31px;line-height:1.1;color:{Y};letter-spacing:.5px}}
-.it span{{display:block;font-size:23px;line-height:1.35;color:#f2f2f2;margin-top:4px}}
+.it span{{display:block;font-size:25px;line-height:1.35;color:#f2f2f2;margin-top:4px}}
 .pr img{{filter:drop-shadow(0 6px 8px rgba(0,0,0,.55))}}'''
     items = ''.join(f'<div class="it"><div class="n">{i+1}</div><div><b>{t}</b><span>{d}</span></div></div>' for i, (t, d) in enumerate(ITEMS))
     html = f'''<!DOCTYPE html><html><head><meta charset="utf-8">{FONTS}<style>{css}</style></head><body><div class="poster">
@@ -35,7 +35,7 @@ def poster(name, bg, band, card, title, turun, tag, price, sub, products, nutri,
  <div class="os" style="font-weight:600;font-size:38px;color:#eee">CARA TERPANTAS UNTUK</div>
  <div class="bb y" style="font-size:{title[1]}px;margin-top:6px">{title[0]}</div></div>
 <div class="band" style="position:absolute;left:0;right:0;top:330px;padding:8px 0"><div class="bb" style="font-size:66px">{turun}</div></div>
-<div class="os" style="position:absolute;left:0;right:0;top:418px;text-align:center;font-size:24px;font-weight:600;letter-spacing:3px;color:#ddd">— SECARA PURATA —</div>
+<div class="os" style="position:absolute;left:0;right:0;top:418px;text-align:center;font-size:27px;font-weight:600;letter-spacing:3px;color:#ddd">— SECARA PURATA —</div>
 
 <div class="box" style="position:absolute;left:40px;right:40px;top:478px;height:176px;display:flex;align-items:center;padding:0 40px;gap:30px">
  <div style="flex:none"><div class="bb" style="background:{band};display:inline-block;padding:6px 22px;border-radius:10px;font-size:40px">{tag}</div>
@@ -48,8 +48,8 @@ def poster(name, bg, band, card, title, turun, tag, price, sub, products, nutri,
 <div style="position:absolute;left:40px;right:40px;top:812px;display:grid;grid-template-columns:1fr 1fr;gap:16px">{items}</div>
 
 <div style="position:absolute;left:40px;right:40px;top:1262px;height:118px;display:flex;align-items:center;gap:20px;border-top:1px solid rgba(255,255,255,.18);border-bottom:1px solid rgba(255,255,255,.18)">
- <div class="os" style="font-size:24px;line-height:1.3;font-weight:500;flex:1">TERMASUK SET NUTRISI<br><span class="y" style="font-weight:700">{nutri}</span> · sarapan + makan malam</div>
- <div class="pr" style="display:flex;align-items:flex-end;gap:10px;height:104px">{products}</div></div>
+ <div class="os" style="font-size:28px;line-height:1.3;font-weight:500;flex:1">TERMASUK SET NUTRISI<br><span class="y" style="font-weight:700">{nutri}</span> · sarapan + makan malam</div>
+ <div class="pr" style="display:flex;align-items:flex-end;gap:2px;height:110px">{products}</div></div>
 
 <div class="box" style="position:absolute;left:40px;top:1404px;width:500px;height:150px;padding:12px 20px;text-align:center">
  <div class="bb y" style="font-size:38px">PILIHAN INTAKE</div>
@@ -61,7 +61,7 @@ def poster(name, bg, band, card, title, turun, tag, price, sub, products, nutri,
 <div style="position:absolute;left:570px;right:40px;top:1404px;height:150px;display:flex;flex-direction:column;justify-content:center">
  <div class="os" style="font-size:27px;font-weight:600;line-height:1.15">ADAKAH ANDA BERANI<br>MENYAHUT CABARAN?</div>
  <div class="bb y" style="font-size:82px;margin-top:4px">DAFTAR SEGERA!</div></div>
-<div class="os" style="position:absolute;left:40px;right:40px;bottom:14px;display:flex;justify-content:space-around;font-size:21px;font-weight:500;padding-top:8px;color:#ddd">
+<div class="os" style="position:absolute;left:40px;right:40px;bottom:14px;display:flex;justify-content:space-around;font-size:23px;font-weight:500;padding-top:8px;color:#ddd">
  <span>🏆 LEBIH FOKUS · LEBIH TERATUR</span><span>🏃 LEBIH SIHAT · LEBIH BERTENAGA</span><span>🛡️ LEBIH YAKIN · LEBIH HEBAT</span></div>
 </div></body></html>'''
     open(os.path.join(OUT, name + '.html'), 'w').write(html)
@@ -75,5 +75,5 @@ poster('pakej-fatloss-459', 'radial-gradient(ellipse at 50% 25%,#7a1020 0,#3a061
        SHAKER.format(h=86) + prod(F1, 96) + prod(F1C, 96), '2 item', bonus=True)
 poster('pakej-lengkap-859', 'radial-gradient(ellipse at 50% 25%,#14406a 0,#071a33 75%)', '#C8102E', 'rgba(0,0,0,.28)',
        ('KURUS &amp; SIHAT!', 126), 'TURUN <span class="y">4–5 KG</span> SEBULAN', 'PAKEJ LENGKAP', '859', 'PROGRAM LENGKAP 21 HARI',
-       prod(F1, 92) + prod(F1C, 92) + prod('pc-0006.png', 104) + SHAKER.format(h=84) + prod('pc-0105.png', 60), '4 item', bonus=True)
+       prod(F1, 96) + prod(F1C, 96) + prod('pc-0006.png', 108) + prod('pc-0105.png', 64) + '<span style="width:14px"></span>' + SHAKER.format(h=88), '4 item', bonus=True)
 print('ok')
